@@ -39,7 +39,7 @@ sof<u>a</u> /'sofə/沙发 <br>
 b<u>e</u>d /bɛd/<br>
 l<u>e</u>t  /lɛt/<br>
 p<u>e</u>n /pɛn/ <br>	
-比较 /ɪ/ 和 /ɛ/<br>
+比较 `/ɪ/` 和 `/ɛ/`<br>
 s<u>i</u>x /sɪx/ & s<u>e</u>x /sɛks/<br>
 p<u>i</u>g /pɪg/ & p<u>e</u>g /pɛg/ 木钉<br>
 s<u>i</u>t /sɪt/ & s<u>e</u>t /sɛt/<br>
@@ -48,7 +48,7 @@ s<u>i</u>t /sɪt/ & s<u>e</u>t /sɛt/<br>
 b<u>a</u>d /bæd/ <br>
 d<u>a</u>d /dæd/ <br>
 m<u>a</u>tter /'mætɚ/<br><br> 物质，物体
-比较/æ/ 和 /ɛ/<br>
+比较`/æ/` 和 `/ɛ/`<br>
 b<u>a</u>g /bæɡ/ 袋子 & b<u>e</u>g /bɛɡ/乞求<br>
 l<u>a</u>nd /lænd/ 土地 & l<u>e</u>nd /lɛnd/ 借予<br>
 b<u>a</u>d /bæd/ & b<u>e</u>d /bɛd/床<br>
@@ -69,7 +69,7 @@ m<u>o</u>ve/muv/<br>
 d<u>o</u>/du/<br>
 tr<u>ue</u>/tru/<br>
 f<u>oo</u>l/ful/ 傻子<br>
-比较/u/ 和 /ʊ/<br>
+比较`/u/` 和 `/ʊ/`<br>
 f<u>oo</u>d/fud/ & f<u>oo</u>t/fʊt/<br>
 f<u>oo</u>l/ful/ & f<u>u</u>ll/fʊl/<br>
 p<u>oo</u>l/pul/ 池子 & p<u>u</u>ll/pʊl/ 拉
@@ -80,7 +80,7 @@ l<u>o</u>ck /lɑk/<br>
 h<u>o</u>t /hɑt/<br>
 st<u>o</u>p /stɑp/<br>
 
-比较 /ɑ/和/æ/<br>
+比较 `/ɑ/`和`/æ/`<br>
 bl<u>a</u>ck /blæk/  & bl<u>o</u>ck /blɑk/<br>
 c<u>a</u>p/kæp/ 帽子 & c<u>o</u>p /kɑp/警察 <br> 
 <u>a</u>x /æks/斧头 & <u>o</u>x 公牛 /ɑks/
@@ -91,11 +91,11 @@ l<u>a</u>ke /lek/<br>
 m<u>a</u>ke /mek/<br>
 l<u>a</u>ter /'letɚ/ <br> 
 
-/e/之后若接子音/n/ 时，很容易发成/ɛn/，所以注意下面词汇的发音<br>
-pl<u>ane</u> /plen/ 飞机<br> 不要发成 /plɛn/
-m<u>ain</u> /men/<br> 不要发成 /mɛn/
-tr<u>ain</u> /tren/ 火车<br> 不要发成 /trɛn/
-s<u>ain</u>t /sent/ 圣人，圣徒<br> 不要发成 /sɛnt/
+`/e/`之后若接子音`/n/` 时，很容易发成`/ɛn/`，所以注意下面词汇的发音<br>
+pl<u>ane</u> /plen/ 飞机 不要发成 /plɛn/<br>
+m<u>ain</u> /men/ 不要发成 /mɛn/
+tr<u>ain</u> /tren/ 火车 不要发成 /trɛn/<br>
+s<u>ain</u>t /sent/ 圣人，圣徒 不要发成 /sɛnt/<br>
 
 #### 9./i/
 
@@ -105,7 +105,7 @@ th<u>ie</u>f/θif/ They caught the thief.<br>
 c<u>augh</u>t /kɔt/ catch的过去分词<br>
 c<u>a</u>tch /kætʃ/
 
-比较/i/和/ɪ/<br>
+比较`/i/`和`/ɪ/`<br>
 <u>ea</u>t /it/ & <u>i</u>t /ɪt/<br>
 h<u>ea</u>t /hit/ & h<u>i</u>t/hɪt/<br>
 sh<u>ee</u>p /ʃip/ & sh<u>i</u>p /ʃɪp/<br>
@@ -116,7 +116,7 @@ c<u>oa</u>t/kot/ 外套<br>
 s<u>oa</u>p/sop/ 肥皂<br>
 <u>o</u>pen/opən/<br>
 
-比较/o/和/ɔ/
+比较`/o/`和`/ɔ/`
  
 b<u>ow</u>l/bol/ 碗 & b<u>a</u>ll/bɔl/ 球 <br>
 c<u>oa</u>l/kol/ 煤炭 & c<u>a</u>ll/kɔl/ 呼叫<br>
@@ -129,21 +129,21 @@ h<u>a</u>ll /hɔl/大厅<br>
 c<u>o</u>ffee /'kɔfi/ <br>
 obey /oˈbe/<br>
 
-比较/ɔ/ 与o<br>
+比较`/ɔ/` 与`/o/`<br>
 s<u>aw</u> /sɔ/ & s<u>ow</u> /so/ 播种<br>
 l<u>aw</u>  /lɔ/ & l<u>ow</u> /lo/<br>
 t<u>a</u>ll /tɔl/ & t<u>o</u>ll /tol/ 过桥费<br>
 
 #### 12./ʌ/
 
-/ʌ/ 和 /ə/ 发音是完全一样的<br>
-只不过/ʌ/ 是在重音节或者单音节的词出现时才会用/ʌ/；像`study /'stʌdi/ ，cut/kʌt/，bus /bʌs/`<br>
-/ə/一般是出现在两个音节以上的词，一般是弱读的
+`/ʌ/` 和 `/ə/` 发音是完全一样的<br>
+只不过`/ʌ/` 是在重音节或者单音节的词出现时才会用`/ʌ/`；像`study /'stʌdi/ ，cut/kʌt/，bus /bʌs/`<br>
+`/ə/`一般是出现在两个音节以上的词，一般是弱读的
 
 b<u>u</u>s /bʌs/<br>
 m<u>o</u>ney/'mʌnɪ/<br>
 t<u>ou</u>gh/tʌf/ 艰难的<br>
-比较/ʌ/ 和/ɑ/<br>
+比较`/ʌ/` 和`/ɑ/`<br>
 c<u>u</u>p/kʌp/杯子 & c<u>o</u>p/kɑp/警察<br>
 color/kʌlɚ/ & collar/kɑlɚ/衣领<br>
 h<u>u</u>t/hʌt/小木屋 & h<u>o</u>t/hɑt/热的<br>
@@ -158,13 +158,13 @@ Th<u>ur</u>sday/'θɝzdɪ/<br>
 
 #### 14./ɚ/ 
 
-/ɚ/ 和 /ɝ/ 发音完全一样；但是在弱音节中使用 /ɚ/来表示，在重音节中用/ɝ/来表示
+`/ɚ/` 和 `/ɝ/` 发音完全一样；但是在弱音节中使用 `/ɚ/`来表示，在重音节中用`/ɝ/`来表示
 
 lett<u>er</u>/'lɛtɚ/ 信件<br>
 temp<u>er</u>/tɛmpɚ/ 脾气<br>
 nat<u>ure</u>/'netʃɚ/ 大自然<br>
 
-/ɚ/ 和 /ɝ/ 发音比较，/ɝ/ 发音较强，/ɚ/发音较弱
+`/ɚ/` 和 `/ɝ/` 发音比较，`/ɝ/` 发音较强，`/ɚ/`发音较弱
 
 fut<u>ure</u>/'fjʊtʃɚ/<br>
 teach<u>er</u>/'titʃɚ/<br>
@@ -181,6 +181,28 @@ n<u>ur</u>se/nɝs/<br>
 w<u>or</u>ld/wɝld/<br>
 
 ### 1.2 双元音
+
+#### 1./aʊ/
+
+h<u>ow</u>/haʊ/<br>
+h<u>ou</u>se/haʊs/<br>
+d<u>ow</u>n/daʊn/<br>
+
+#### 2./aɪ/
+
+l<u>i</u>fe/laɪf/<br>
+ch<u>i</u>ld/tʃaɪld/<br>
+<u>i</u>dea/aɪ'diə/<br>
+
+#### 3./ɔɪ/
+
+第1种是 `oi`<br>
+c<u>oi</u>n /kɔɪn/<br>
+n<u>oi</u>se /nɔɪz/<br>
+p<u>oi</u>nt /pɔɪnt/<br>
+第2种是 `oy`<br>
+b<u>oy</u> /bɔɪ/<br>
+j<u>oy</u> /dʒɔɪ/ 欢乐，快乐<br> 
 
 ## 二、辅音
 
