@@ -30,5 +30,21 @@
 * 寒窗苦读的意义 https://www.bilibili.com/video/BV1bm4y1o7eT
 
 ## ✅ 韩国语学习整理
+#### ➡️ 发音(Pronunciation)
+* 金胖东的发音教学系列 https://www.youtube.com/watch?v=qJJezzpa4g0&list=PLQe2AhuuL-6mMusizHjJayqMQdq1JDxVn
+* 金胖东的发音 B站搬运版 https://www.bilibili.com/video/BV1ab411v72g?spm_id_from=333.1007.top_right_bar_window_history.content.click
+* 韩国播音员小姐姐的发音教学  https://www.youtube.com/watch?v=7JQhNtBWwMo
+* 韩国播音员小姐姐的发音B站搬运版 https://www.bilibili.com/video/BV1WP4y177BZ?spm_id_from=333.1007.top_right_bar_window_history.content.click 
+* 韩国发音口诀儿歌 https://www.bilibili.com/video/BV1wg4y1i7Au
+
+#### ➡️ 影子跟读(Shadow)
+韩语影子跟读素材 Easy_Korean_Reading 视频资料 https://www.bilibili.com/video/BV12q4y1q7aW?spm_id_from=333.1007.top_right_bar_window_history.content.click
 
 ## ✅ 日本语学习整理
+#### ➡️ 发音(Pronunciation)
+* 中国老师发音教学系列  https://www.bilibili.com/video/BV1t44y1Y7HL?spm_id_from=333.1007.top_right_bar_window_history.content.click
+* 日本小姐姐发音教学系列 https://www.bilibili.com/video/BV13p4y1x7rD?spm_id_from=333.1007.top_right_bar_window_history.content.click
+* 日语五十音助记儿歌 https://www.bilibili.com/video/BV1g4411G7Ys
+* 日本小孩子都是这样魔性洗脑学五十音的 https://www.bilibili.com/video/BV1RK4y1Q7Ak
+* 日语声调的规则 https://www.bilibili.com/video/BV1mg4y1q7yx
+
