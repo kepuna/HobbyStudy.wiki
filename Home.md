@@ -20,8 +20,8 @@
 
 #### ➡️ 口语(Spoken)
 
-励志演讲超燃短片 https://www.bilibili.com/video/BV16Q4y1X7Kb
-励志演讲时间 https://www.bilibili.com/video/BV14v41157n3
+* 励志演讲超燃短片 https://www.bilibili.com/video/BV16Q4y1X7Kb
+* 励志演讲时间 https://www.bilibili.com/video/BV14v41157n3
 
 #### ➡️ 听力(Listen)
 * 寒窗苦读的意义 https://www.bilibili.com/video/BV1bm4y1o7eT
