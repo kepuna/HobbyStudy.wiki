@@ -27,7 +27,7 @@ s<u>i</u>x /sɪks/<br>
 k<u>i</u>ss /kɪs/<br>
 h<u>i</u>m /hɪm/<br>
 l<u>i</u>ve /lɪv/<br>
-
+l<u>i</u>tter /'lɪtɚ/ 垃圾； 注意这里有人习惯将`t`发成`d` <br>
 注意：<br>
 * 在下列情况下要发 `/i/`的音
 city /'sɪti/ <br>
@@ -58,7 +58,8 @@ sof<u>a</u> /'sofə/沙发 <br>
 
 b<u>e</u>d /bɛd/<br>
 l<u>e</u>t  /lɛt/<br>
-p<u>e</u>n /pɛn/ <br>	
+p<u>e</u>n /pɛn/ <br>
+l<u>e</u>tter/'lɛtɚ/ 信件；注意这里有人习惯将`t`发成`d` <br>	
 比较 `/ɪ/` 和 `/ɛ/`<br>
 s<u>i</u>x /sɪx/ & s<u>e</u>x /sɛks/ 性别<br>
 p<u>i</u>g /pɪg/ & p<u>e</u>g /pɛg/ 木钉<br>
