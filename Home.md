@@ -12,6 +12,8 @@
 最后，是我学习过程中的个人总结方便记忆和复习。
 
 #### ➡️ 影子跟读(Shadow)
+* 美音短文跟读1 https://www.bilibili.com/video/BV1Hp4y1i7sg
+* 美音短文跟读2 https://www.bilibili.com/video/BV1tA411v7QG
 
 #### ➡️ 词汇(Vocabulary)
 *【Level1-6全】高频词 Sight Words https://www.bilibili.com/video/BV1954y1y72F?p=5
