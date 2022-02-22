@@ -53,6 +53,7 @@ international/ˌɪntɚ'næʃnəl/；interrogation/ɪn,tɛrə'geʃən/<br>
 <u>a</u>go /ə'ɡo/<br>
 sof<u>a</u> /'sofə/沙发 <br>
 <u>a</u>bove /ə'bʌv/<br>
+冠词`a`或`an`，介词`of`，连词`and`的元音部分通常也会念成`/ə/`
 
 #### 3./ɛ/
 
