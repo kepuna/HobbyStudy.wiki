@@ -42,8 +42,13 @@ sleepy /'slipi/ 想睡的 <br>
     * 含有4个音节的词 dictionary/'dɪkʃə'nɛri/ ；development/dɪ'vɛləpmənt/
     * 含有5个音节的词 international/ˌɪntɚ'næʃnəl/ 国际的；interrogation/ɪn,tɛrə'geʃən/ 审问
 * 何为重音(accent)？
-两个音节以上的词就有重音符号(`'`)，凡音节上有此符号时，该音节发重音。念起来蛮像汉语的第一声。<br>
+两个音节以上的词就有重音符号(`'`)，凡音节上有此符号时，该音节发重音。念起来蛮像汉语的第一声.<br>
 tidy/'taɪdi/；baby/'bebi/；teacher/'titʃɚ/；romantic/ro'mæntɪk/
+* 次重音符号？
+四个音节以上的词一般会有两个重音符号，除了一个(`'`)符号外，还有一个 (`ˌ`)符号，此符号称为次重音符号，念起来很像汉语的轻音.<br>
+international/ˌɪntɚ'næʃnəl/；interrogation/ɪn,tɛrə'geʃən/
+
+
 
 #### 2./ə/
 <u>a</u>go /ə'ɡo/<br>
