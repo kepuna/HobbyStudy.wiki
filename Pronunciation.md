@@ -19,15 +19,31 @@
 /ɚ/ 和 /ɝ/ 发音完全一样， 只是/ɝ/ 发音较强，/ɚ/发音较弱 ，在弱音节中使用 /ɚ/来表示，在重音节中用/ɝ/来表示
 ```
 
-
 #### 1./ɪ/
-s<u>it</u> /sɪt/<br>
-f<u>i</u>t /fɪt/<br>
+s<u>it</u> /sɪt/ 坐<br>
+f<u>i</u>t /fɪt/ 适合<br>
 g<u>i</u>ve /gɪv/<br>
 s<u>i</u>x /sɪks/<br>
 k<u>i</u>ss /kɪs/<br>
 h<u>i</u>m /hɪm/<br>
 l<u>i</u>ve /lɪv/<br>
+
+注意：<br>
+* 在下列情况下要发 `/i/`的音
+city /'sɪti/ <br>
+sleepy /'slipi/ 想睡的 <br>
+只要有两个音节以上的词，词尾有 `/ɪ/` 的音标时，均要变成 `/i/` 的音标，而非`/ɪ/`
+
+* 何为音节(syllable/'sɪləbl/)?
+发音的音节中必须含有元音和辅音。一个词若含有一个元音，便算是一个音节，若含有两个元音，便算是两个音节，以此类推...<br>
+    * 含有1个音节的词 sit/sɪt/； make/mek/； meet/mit/
+    * 含有2个音节的词 tidy/'taɪdi/ 整洁的； baby/'bebi/； sister/'sɪstɚ/
+    * 含有3个音节的词 Germany/'dʒə:məni/ 德国；Symphony/'sɪmfəni/ 交响乐
+    * 含有4个音节的词 dictionary/'dɪkʃə'nɛri/ ；development/dɪ'vɛləpmənt/
+    * 含有5个音节的词 international/ˌɪntɚ'næʃnəl/ 国际的；interrogation/ɪn,tɛrə'geʃən/ 审问
+* 何为重音(accent)？
+两个音节以上的词就有重音符号(`'`)，凡音节上有此符号时，该音节发重音。念起来蛮像汉语的第一声。<br>
+tidy/'taɪdi/；baby/'bebi/；teacher/'titʃɚ/；romantic/ro'mæntɪk/
 
 #### 2./ə/
 <u>a</u>go /ə'ɡo/<br>
@@ -40,7 +56,7 @@ b<u>e</u>d /bɛd/<br>
 l<u>e</u>t  /lɛt/<br>
 p<u>e</u>n /pɛn/ <br>	
 比较 `/ɪ/` 和 `/ɛ/`<br>
-s<u>i</u>x /sɪx/ & s<u>e</u>x /sɛks/<br>
+s<u>i</u>x /sɪx/ & s<u>e</u>x /sɛks/ 性别<br>
 p<u>i</u>g /pɪg/ & p<u>e</u>g /pɛg/ 木钉<br>
 s<u>i</u>t /sɪt/ & s<u>e</u>t /sɛt/<br>
 
@@ -207,6 +223,48 @@ j<u>oy</u> /dʒɔɪ/ 欢乐，快乐<br>
 ## 二、辅音
 
 辅音发音相对比原因要容易一些
+
+#### 1. /p/
+<u>p</u>eak/pik/ 山顶<br>
+<u>p</u>ay/pe/ 支付<br>
+cu<u>p</u>/kʌp/<br>
+to<u>p</u>/tɑp/<br>
+
+#### 2. /b/
+<u>b</u>eat/bit/<br>
+mo<u>b</u>/mɑb/<br>
+
+#### 3./t/
+fi<u>t</u>/fɪt/<br>
+hi<u>t</u>/hɪt/<br>
+<u>t</u>ake/tek/<br>
+<u>t</u>eacher/'titʃɚ/<br>
+
+#### 4./d/
+<u>d</u>ay/de/<br>
+un<u>d</u>er/'ʌndɚ/<br>
+re<u>d</u>/rɛd/<br>
+goo<u>d</u>/ɡʊd/<br>
+
+英文动词以 t 结尾，之后加 -ed 形成过去式或过去分词时，-ted 音标为 /tid/，正常交谈中结尾的 d 也不会发出来<br>
+
+慢速 wanted/'wɔntid/ & 正常/快速 wanted /'wɔnti/<br>
+
+#### 5./k/
+<u>k</u>ey/ki/<br>
+ca<u>k</u>e/kek/<br>
+boo<u>k</u>/bʊk/<br>
+
+#### 6./g/
+<u>g</u>et/ɡɛt/<br>
+ba<u>g</u>/bæɡ/<br>
+mu<u>g</u>/mʌɡ/ 抢劫<br>
+
+#### 7./s/
+<u>s</u>ee<br>
+a<u>s</u>k<br>
+cla<u>ss</u>/klæs/<br>
+
 
 ### 2.1 清辅音
 
