@@ -230,48 +230,165 @@ j<u>oy</u> /dʒɔɪ/ 欢乐，快乐<br>
 
 辅音发音相对比原因要容易一些
 
+### 2.1 清辅音
+
 #### 1. /p/
 <u>p</u>eak/pik/ 山顶<br>
 <u>p</u>ay/pe/ 支付<br>
 cu<u>p</u>/kʌp/<br>
 to<u>p</u>/tɑp/<br>
 
-#### 2. /b/
-<u>b</u>eat/bit/<br>
-mo<u>b</u>/mɑb/<br>
-
-#### 3./t/
+#### 2./t/
 fi<u>t</u>/fɪt/<br>
 hi<u>t</u>/hɪt/<br>
 <u>t</u>ake/tek/<br>
 <u>t</u>eacher/'titʃɚ/<br>
 
-#### 4./d/
-<u>d</u>ay/de/<br>
-un<u>d</u>er/'ʌndɚ/<br>
-re<u>d</u>/rɛd/<br>
-goo<u>d</u>/ɡʊd/<br>
-
-英文动词以 t 结尾，之后加 -ed 形成过去式或过去分词时，-ted 音标为 /tid/，正常交谈中结尾的 d 也不会发出来<br>
-
-慢速 wanted/'wɔntid/ & 正常/快速 wanted /'wɔnti/<br>
-
-#### 5./k/
+#### 3./k/
 <u>k</u>ey/ki/<br>
 ca<u>k</u>e/kek/<br>
 boo<u>k</u>/bʊk/<br>
 
-#### 6./g/
-<u>g</u>et/ɡɛt/<br>
-ba<u>g</u>/bæɡ/<br>
-mu<u>g</u>/mʌɡ/ 抢劫<br>
+#### 4./f/
+<u>f</u>ood/fud/<br>
+le<u>f</u>t/lɛft/<br>
+wi<u>f</u>e/waɪf/<br>
 
-#### 7./s/
+#### 5./s/
 <u>s</u>ee<br>
 a<u>s</u>k<br>
 cla<u>ss</u>/klæs/<br>
 
+#### 6./θ/
+<u>th</u>ank/θæŋk/<br>
+heal<u>th</u>y/'hɛlθi/<br>
+bo<u>th</u>/boθ/<br>
 
-### 2.1 清辅音
+比较`/θ/` 和 `/s/`的区别
+
+<u>th</u>ick/θɪk/ 厚的 & <u>s</u>ick/sɪk/ 生病的<br>
+<u>th</u>ink 思考 & <u>s</u>ink 下沉<br>
+mou<u>th</u> 嘴巴 & mou<u>se</u> 老鼠<br>
+
+#### 7./ʃ/
+<u>sh</u>ip/ʃɪp/ 船<br>
+<u>sh</u>ow/ʃo/ 展示<br>
+<u>s</u>ure/ʃʊr/ 确定<br>
+<u>sh</u>ake/ʃek/ 摇动<br>
+na<u>t</u>ion/'neʃən/ 国家<br>
+ma<u>ch</u>ine/mə'ʃin/ 机器<br>
+sta<u>t</u>ion/'steʃən/ 车站<br>
+wi<u>sh</u>/wɪʃ/ 希望<br>
+a<u>sh</u>/æʃ/ 灰烬<br>
+
+#### 8./tʃ/
+<u>ch</u>urch/tʃɝtʃ/ 教堂<br>
+<u>ch</u>ase/tʃes/ 追求<br>
+tea<u>ch</u>/titʃ/<br>
+<u>ch</u>eat/tʃit/ 欺骗<br> 
+na<u>t</u>ure/'netʃɚ/ 大自然<br>
+ma<u>t</u>ure/mə'tʃʊr/ 成熟的<br>
+tea<u>ch</u>er/'titʃɚ/<br>
+ri<u>ch</u>/rɪtʃ/ 富有的<br>
+wat<u>ch</u>/wɔtʃ/ 手表<br>
+dit<u>ch</u>/dɪtʃ/ 水沟<br>
+
+#### 9./h/
+<u>h</u>i/haɪ/<br>
+<u>h</u>ate/heɪt/ <br>
 
 ### 2.2 浊辅音
+
+#### 1. /b/
+<u>b</u>eat/bit/<br>
+mo<u>b</u>/mɑb/<br>
+
+#### 2./d/
+<u>d</u>ay/de/<br>
+un<u>d</u>er/'ʌndɚ/<br>
+re<u>d</u>/rɛd/<br>
+goo<u>d</u>/ɡʊd/<br>
+英文动词以 `t` 结尾，之后加 `-ed` 形成过去式或过去分词时，`-ted` 音标为 `/tid/`，正常交谈中结尾的 `d` 也不会发出来<br>
+慢速 wanted/'wɔntid/ & 正常/快速 wanted /'wɔnti/<br>
+
+#### 3./g/
+<u>g</u>et/ɡɛt/<br>
+ba<u>g</u>/bæɡ/<br>
+mu<u>g</u>/mʌɡ/ 抢劫<br>
+
+#### 4./v/
+<u>v</u>ery/ˈvɛri/<br>
+ne<u>v</u>er/'nɛvɚ/<br>
+gi<u>v</u>e/ɡɪv/<br>
+
+#### 5./z/
+<u>z</u>ebra/ˈzibrə/ 斑马<br>
+bu<u>s</u>y/'bɪzi/<br>
+i<u>s</u>/ɪz/<br>
+
+比较`/z/` 和 `/s/`<br>
+
+i<u>ce</u>/aɪs/ & eye<u>s</u>/aɪz/<br>
+pla<u>ce</u>/ples/ & play<u>s</u>/plez/<br>
+loo<u>se</u>/lus/ 松的 & lo<u>se</u>/luz/ 失去<br>
+
+#### 6./ð/
+<u>th</u>at/ðæt/<br>
+fa<u>th</u>er/'fɑðɚ/<br>
+wi<u>th</u>/wɪð/<br>
+
+#### 7./ʒ/
+plea<u>s</u>ure/ˈplɛʒər/<br>
+u<u>s</u>ual/'juʒuəl/<br>
+televi<u>s</u>ion/'tɛlɪvɪʒn/<br>
+
+#### 8./dʒ/
+ju<u>dge</u>/dʒʌdʒ/ 法官<br>
+pa<u>ge</u>/pedʒ/<br>
+<u>j</u>oke/dʒok/<br>
+dan<u>g</u>er/'dendʒɚ/<br>
+stran<u>ge</u>/strendʒ/ 奇怪的<br>
+
+#### 9./m/
+<u>M</u>ay/me/<br>
+<u>m</u>eat/mit/<br>
+
+#### 10./n/
+<u>n</u>ight/naɪt/<br>
+<u>n</u>o/no/<br>
+<u>n</u>ame/nem/<br>
+so<u>n</u>/sʌn/<br>
+pho<u>ne</u>/fon/<br>
+
+#### 11./ŋ/
+* `-ing`
+s<u>ing</u>/sɪŋ/ 唱歌<br>
+w<u>ing</u>/wɪŋ/ 翅膀<br>
+* `-ink`
+l<u>ink</u>/lɪŋk/ 连接<br>
+s<u>ink</u>/sɪŋk/ 沉没<br>
+* 其他
+bri<u>ng</u>/brɪŋ/<br>
+dri<u>n</u>k/drɪŋk/<br>
+thi<u>n</u>k/θɪŋk/<br>
+
+#### 12./l/
+<u>l</u>ake/lek/<br>
+a<u>ll</u>/ɔl/<br>
+se<u>ll</u>/sɛl/<br>
+
+#### 13./r/
+<u>r</u>ight/raɪt/<br>
+ea<u>r</u>/ɪr/<br>
+poo<u>r</u>/pʊr/<br>
+
+#### 14./j/
+<u>y</u>ard/jɑrd/ 院子<br>
+<u>y</u>et/jɛt/ 但是<br>
+<u>y</u>ou/jə/<br>
+
+#### 15./w/
+<u>w</u>e/wi/<br>
+<u>w</u>ood/wʊd/<br>
+<u>w</u>ork/wɝk/<br>
+<u>wh</u>at/wɑt/
