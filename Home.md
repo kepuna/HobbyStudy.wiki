@@ -17,7 +17,7 @@
 * 美音短文跟读2 https://www.bilibili.com/video/BV1tA411v7QG
 
 #### ➡️ 词汇(Vocabulary)
-*【Level1-6全】高频词 Sight Words https://www.bilibili.com/video/BV1954y1y72F?p=5
+*【Sight Words Level1-6全】 https://www.bilibili.com/video/BV1954y1y72F?p=5
 
 #### ➡️ 语法(Grammer)
 
