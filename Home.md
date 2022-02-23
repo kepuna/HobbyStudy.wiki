@@ -16,8 +16,16 @@
 * 美音短文跟读1 https://www.bilibili.com/video/BV1Hp4y1i7sg
 * 美音短文跟读2 https://www.bilibili.com/video/BV1tA411v7QG
 
+***
+
+* 跟读素材PDF(方便打印)https://github.com/kepuna/EnglishStudy/tree/master/2-Shadow
+
 #### ➡️ 词汇(Vocabulary)
-*【Sight Words Level1-6全】 https://www.bilibili.com/video/BV1954y1y72F?p=5
+* Sight Words Level1-6全 https://www.bilibili.com/video/BV1954y1y72F?p=5
+
+***
+
+* Sight Words PDF(方便打印) https://github.com/kepuna/EnglishStudy/tree/master/3-Vocabulary/Sight%20Words%20Level1
 
 #### ➡️ 语法(Grammer)
 
