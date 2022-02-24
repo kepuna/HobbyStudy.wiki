@@ -20,11 +20,10 @@
 
 ***
 * 美音短文跟读wiki https://github.com/kepuna/EnglishStudy/wiki/Shadow-English
-* 美音短文跟读PDF(方便打印)https://github.com/kepuna/EnglishStudy/tree/master/2-Shadow
+* 美音短文跟读PDF https://github.com/kepuna/EnglishStudy/tree/master/2-Shadow
 
 #### ➡️ 词汇(Vocabulary)
 * Sight Words Level1 https://www.bilibili.com/video/BV1954y1y72F?p=1
-* Sight Words Level2 https://www.bilibili.com/video/BV1954y1y72F?p=21
 
 ***
 * Sight Words Level1 wiki https://github.com/kepuna/EnglishStudy/wiki/Sight-Words-Level1
