@@ -1,6 +1,6 @@
-## Lesson1
+## 📖Lesson1
 
-#### Vocabulary /və'kæbjəlɛri/
+**Vocabulary /və'kæbjəlɛri/**
 
 ```
  a，about，all，an，and
@@ -15,14 +15,16 @@ Next we have `an`. Do you remember `a `. We use a in front of nouns/naʊn/ or th
 
 Finally, we have `and`. We use and when we have more than one thing. If we have two things we can use and . For example:  I buy milk/mɪlk/ and bread/brɛd/.
 
-#### Practice/'præktɪs/ and Repeat/rɪ'pit/
+**Practice/'præktɪs/ and Repeat/rɪ'pit/**
 
 Ok. Let's do practice and repeat .Are you ready? Repeat the sentences after me. Let's begin...
 
-#### Review
+**Review**
+
 Ok. Let's review. But wait,some words are missing. What words go into the blanks/blæŋks/. Let's take a look...
 
-#### Sigh Word Story
+**Sigh Word Story**
+
 Let's read the sight word story together. Are you ready? Let's begin.
 I like dogs. I buy a book about a dog. My friend likes owls. He buys a book about an owl/aʊl/. We like the bookstore/'bʊk,stor/. There are books about all the animals/'ænɪml/.
 There are books about cats and horses and even elephants/'ɛlɪfənt/. Let's all go to the bookstore together/tə'ɡɛðɚ/.
