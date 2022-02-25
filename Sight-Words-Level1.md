@@ -31,4 +31,42 @@ There are books about cats and horses and even elephants/'ɛlɪfənt/. Let's all
 
 Okay,Good job. Thank you for studying together. That's it for today.  We'll see you next time .
 
+## 📖Lesson2
 
+```
+are, as, at, be, been
+```
+### are
+We use `are` to talk about what many things or many people are.
+```
+We are dancers.
+They are firemen.
+```
+### as
+We use `as` to talk about what things or people are like.
+```
+I dress as a princess.
+We dress as firemen!
+```
+### at
+We use at to talk about where things are.
+```
+We are at the park or we are at school.
+```
+### be
+We use `be` when we can talk about the future
+When we talk about the future we can use be.
+```
+I want to be a teacher
+I want to be a fireman
+```
+### been
+We can use `been` to talk about the past.
+```
+It has been raining all day or I have been dreaming.
+```
+**Sight word story**
+```
+We are at a play. We are dressed as dancers. They are dressed as firemen. They want to be heroes/'hɪros/.
+Wait! I am at home ! I am in bed ! I have been dreaming!
+```
