@@ -10,8 +10,9 @@ I think he did that job for more than thirty years, but he`d already retired by 
 **Vocabulary /vǝ'kæbjǝlɛri/**
 ```
 painter /'pentɚ/
-eventually /ɪ'vɛntʃuǝli/ adv. 最后，终于
 hobby /'hɑbi/
+eventually /ɪ'vɛntʃuǝli/ adv. 最后，终于
+hired/haird/ v. 租用；雇用（hire的过去式及过去分词形式）
 enormous /ɪ'nɔrmǝs/ adj. 巨大的，极大的，庞大的
 feet /fit/ foot的复数形式
 ten feet tall 十英尺高
@@ -20,4 +21,17 @@ towns /taʊns/
 took /tʊk/ take的过去式
 born /bɔrn/
 ```
-## 2-
+## 2- Public Transport
+
+The cost of public transport is definitely important. I believe that cities should subsidize public transport to make it as cheap as possible, or even free in some cases. 
+ If they do that, people without cars could easily get to the other side of town without worrying about the cost. That way they could get access to new 
+job opportunities or just spend money outside their own neighborhoods. Even people with cars might take public transport when it fits their schedules. That would be great for the environment.
+```
+cost /kɔst/ n. 价格，成本，费用
+believe /bɪ'liv/
+subsidize /'sʌbsə'daɪz/ vt. 给…津贴或补贴；资助或补助…
+opportunity /ˌɑpɚ'tunəti/ n. 机会, 时机
+spend /spɛnd/ vi. 花钱；用尽，耗尽 n. 预算
+neighborhoods /'nebɚ,hʊd/ n. 地区;某地区的人;与某处邻近的地区
+environment /ɪn'vaɪrənmənt/ n. 环境, 周围状况, 自然环境
+```
