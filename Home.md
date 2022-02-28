@@ -15,21 +15,25 @@
 最后，是我学习过程中的个人总结方便记忆和复习。
 
 #### ➡️ 影子跟读(Shadow)
-* 美音短文跟读1 https://www.bilibili.com/video/BV1Hp4y1i7sg
-* 美音短文跟读2 https://www.bilibili.com/video/BV1tA411v7QG
+* 美音发音跟读系列 https://www.bilibili.com/video/BV1SX4y157xB?p=1
+
 
 ***
 * 美音短文跟读wiki https://github.com/kepuna/EnglishStudy/wiki/Shadow-English
 * 美音短文跟读PDF https://github.com/kepuna/EnglishStudy/tree/master/2-Shadow
 
 #### ➡️ 词汇(Vocabulary)
-* Sight Words Level1 https://www.bilibili.com/video/BV1954y1y72F?p=1
+* 常见词汇Level1-6 https://www.bilibili.com/video/BV1954y1y72F?p=1
+* English Top Words(88集全) https://www.bilibili.com/video/BV1YE411B75z?spm_id_from=333.788.top_right_bar_window_history.content.click
+* 美国中小学词汇 https://www.bilibili.com/video/BV1DT4y1u71E?spm_id_from=333.1007.top_right_bar_window_history.content.click
 
 ***
-* Sight Words Level1 wiki https://github.com/kepuna/EnglishStudy/wiki/Sight-Words-Level1
-* Sight Words Level1 PDF https://github.com/kepuna/EnglishStudy/tree/master/3-Vocabulary/Sight%20Words%20Level1
+* Sight Words Level1-6 wiki https://github.com/kepuna/EnglishStudy/wiki/Sight-Words-Level1
+* Sight Words Level1-6 PDF https://github.com/kepuna/EnglishStudy/tree/master/3-Vocabulary/Sight%20Words%20Level1
 
 #### ➡️ 语法(Grammer)
+* 重塑完整英语语法体系 https://github.com/kepuna/EnglishStudy/wiki/%E9%87%8D%E5%A1%91%E5%AE%8C%E6%95%B4%E8%8B%B1%E8%AF%AD%E8%AF%AD%E6%B3%95%E4%BD%93%E7%B3%BB
+* 句子成分&句子分类 https://github.com/kepuna/EnglishStudy/wiki/%E5%8F%A5%E5%AD%90%E6%88%90%E5%88%86&%E5%8F%A5%E5%AD%90%E5%88%86%E7%B1%BB
 
 #### ➡️ 口语(Spoken)
 
@@ -38,6 +42,9 @@
 
 #### ➡️ 听力(Listen)
 * 寒窗苦读的意义 https://www.bilibili.com/video/BV1bm4y1o7eT
+
+#### ➡️ 写作(Writing)
+* 美国人教你培养英文写作思维 https://www.bilibili.com/video/BV1tV411i7Df?p=1
 
 ## ✅ 韩国语学习整理
 #### ➡️ 发音(Pronunciation)
