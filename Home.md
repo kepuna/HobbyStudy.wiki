@@ -86,7 +86,6 @@
 
 #### ➡️ 发音(Pronunciation)
 
-* 中国老师发音教学系列  https://www.bilibili.com/video/BV1t44y1Y7HL?spm_id_from=333.1007.top_right_bar_window_history.content.click
 * 日本Risa姐教你50音（JapanesePod101）https://www.bilibili.com/video/BV11x411R7a9
 * 五十音滑舌練習日语发音 https://www.bilibili.com/video/BV1EL411t7A1
 * 日语五十音助记儿歌 https://www.bilibili.com/video/BV1g4411G7Ys
