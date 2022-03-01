@@ -1,30 +1,189 @@
-## 📖Lesson3
+## 📖Lesson7 he, her, him, his, how
+
+* he
+When you talk about a boy or a man . You can say `he`.
 ```
-but, by, called, can ,come
+He is my father/'fɑðɚ/. 
 ```
-### but
+
+* her
+When you talk about doing something for or to a girl or a women, you can use `her`.
+```
+I give her a flower. 
+Look at her.
+```
+* him
+In the same way. When we talk about doing something for or to a boy or man we use `him`.
+```
+I sit next to him.
+We see him playing basketball.
+```
+* his
+When we say that something belongs to a boy or man we can use the word `his`. 
+```
+It is his water gun. 
+He lost his bag. 
+```
+* how
+When we want to know the way to do something we can use `how`. 
+```
+We know how to ride a bike. 
+How do you spell your name. 
+```
+**Sight word story**
+
+We learn how to ride a bike. Then, we have a water fight. 
+My brother is tired. He doesn’t play. I use his water gun. 
+Jenny doesn’t have a water gun. 
+I give her my brother’s water gun. 
+I see my brother. I sit next to him. 
+
+
+## 📖Lesson6 get, go, had, has, have
+
+* get
+```
+Can I get a candy bar?
+Candy bar 单独包装的块状糖
+```
+* had 
+This means you don’t have something anymore. 
+```
+She had a cat.
+```
+If you still have something then use `has` or `have`.
+```
+She has a cat or I have a cat.
+```
+
+* has
+We use `has` with she、he and it.
+We use `have` with I ,you ,we and they.
+```
+I have a toy car.
+or We have marbles/'mɑrbls/.  // n. (在地上玩的)弹子游戏
+```
+
+**Sight word story**
+```
+I have a cat. I give it to Susan. Now Susan has the cat. 
+I had the cat. Susan wants to give me something . 
+We go to the store together .
+I say “Can I get a candy bar “?
+Susan buys a candy bar for me.
+```
+
+## 📖Lesson5 each, find, first, for, from
+
+* each
+We use `each` to talk about every part or thing in a group.
+```
+Each marble is different. // 每个弹珠都不一样
+```
+
+* find
+We use `find` when we see something.
+```
+I find a teddy bear.
+or What did you find ？
+```
+
+* first
+We use `first` to say that something or someone came before everyone else.
+```
+She came first. // 她是第一名
+```
+* for
+We can use `for` when we give something to someone else and we tell them that
+```
+This is for you.
+oh that's nice.
+or Who is this for?
+```
+
+* from
+Use `from` to say where a person came from.
+```
+He came from inside the lamp/læmp/. // 他从灯里走出来
+or Where do you come from?
+```
+
+**Sight word story**
+```
+A girl came first. 
+A man came from inside the lamp.
+He gives marbles. He said this is for you.
+Each marble is different. 
+I find a teddy/'tɛdi/ bear/bɛr/. // 我发现一只泰迪熊
+A man comes from inside the lamp.
+```
+
+## 📖Lesson4 could, day, did, do, down
+
+* could
+We use `could` to ask people nicely.
+```
+Could you help me?
+```
+* day
+We use `day` to talk about the time when the sun is up.
+```
+It is a sunny day
+or I have a good day
+```
+*  did
+We use `did` to talk about a past action what somebody did in the past.
+```
+He did his best. // 他尽力了
+or What did you do ? // 你做了什么？
+```
+* do
+We use `do` to ask about people or things.
+```
+Do they play football? //他们踢足球吗？
+or Do apples taste good? // 苹果好吃吗？
+Yes ,they do.
+```
+* down
+We use `down` to talk about this direction.
+```
+He goes down the slide.
+```
+**Sight word story**
+
+```
+It is a sunny day. Could you help me?
+It is a windy day. Do they play football?
+It is a sunny day. A boy goes down the slide.
+It is a windy day. A boy runs hard. He did his best.
+I'm sure you do your best every day. // 我相信你每天都在努力
+```
+
+## 📖Lesson3 but, by, called, can ,come
+
+* but
 We use `but` to show difference or things that are opposite.
 ```
 The girl is sad but I'm happy.
 ```
-### by
+* by
 We  use `by` to show things that are close together.
 ```
 My bag is by the desk or The car is by the shop.
 ```
-### called
+* called
 We use called when we say someone's name.
 ```
 Hey jim!
 I called jim or I called him.
 ```
-### can
+* can
 We use can to say we are able to do something.
 ```
 Can you dance?
 Yes, I can dance.
 ```
-### come
+* come
 Come means to go somewhere.
 ```
 I could call my dog.
@@ -42,36 +201,33 @@ The girl is by my dog.
 I call my dog. Come here, dog.
 ```
 
-## 📖Lesson2
+## 📖Lesson2 are, as, at, be, been
 
-```
-are, as, at, be, been
-```
-### are
+* are
 We use `are` to talk about what many things or many people are.
 ```
 We are dancers.
 They are firemen.
 ```
-### as
+* as
 We use `as` to talk about what things or people are like.
 ```
 I dress as a princess.
 We dress as firemen!
 ```
-### at
+* at
 We use at to talk about where things are.
 ```
 We are at the park or we are at school.
 ```
-### be
+* be
 We use `be` when we can talk about the future
 When we talk about the future we can use be.
 ```
 I want to be a teacher
 I want to be a fireman
 ```
-### been
+* been
 We can use `been` to talk about the past.
 ```
 It has been raining all day or I have been dreaming.
@@ -85,26 +241,23 @@ Wait! I am at home ! I am in bed !
 I have been dreaming!
 ```
 
-## 📖Lesson1
+## 📖Lesson1 a，about，all，an，and
 
 **Vocabulary /və'kæbjəlɛri/**
 
-```
- a，about，all，an，and
-```
-### a
+* a
 Let's begin with `a`. We use a before things. For example: a bird ,a dog, or in the sentence/'sɛntəns/ :"I see a bird".
 
-### about
+* about
 Next we have `about`. When do we use about? We use about when we think about ideas. For example : We can say this story is about a bird or What is this book about? 
 
-### all
+* all
 Next we have `all`. All means everything. We use all to describe/dɪ'skraɪb/ everything like : I have all the books or all of us like football/'fʊtbɔl/.
 
-### an
+* an
 Next we have `an`. Do you remember `a `. We use a in front of nouns/naʊn/ or things . But we use `an` when the thing starts with a vowel/'vaʊəl/ sound/saʊnd/.  Vowel  `a， e， y，o，u`. When the thing starts with the vowel sound we say `an`. For example: I need an umbrella/ʌm'brɛlə/.
 
-### and
+* and
 Finally, we have `and`. We use and when we have more than one thing. If we have two things we can use and . For example:  I buy milk/mɪlk/ and bread/brɛd/.
 
 **Practice/'præktɪs/ and Repeat/rɪ'pit/**
