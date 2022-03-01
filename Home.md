@@ -88,9 +88,15 @@
 
 * 中国老师发音教学系列  https://www.bilibili.com/video/BV1t44y1Y7HL?spm_id_from=333.1007.top_right_bar_window_history.content.click
 * 日本Risa姐教你50音（JapanesePod101）https://www.bilibili.com/video/BV11x411R7a9
-* 日本小姐姐发音教学系列 https://www.bilibili.com/video/BV13p4y1x7rD?spm_id_from=333.1007.top_right_bar_window_history.content.click
 * 五十音滑舌練習日语发音 https://www.bilibili.com/video/BV1EL411t7A1
 * 日语五十音助记儿歌 https://www.bilibili.com/video/BV1g4411G7Ys
 * 日语声调的规则 https://www.bilibili.com/video/BV1mg4y1q7yx
 
+* 日本小姐姐从发音到精通日语系列(英文字幕) https://www.bilibili.com/video/BV13p4y1x7rD?spm_id_from=333.1007.top_right_bar_window_history.content.click
+
 #### ➡️ 影子跟读(Shadow)
+* Risa教你情景对话[全19集]（JapanesePod101）https://www.bilibili.com/video/BV1XJ411u744?spm_id_from=333.788.top_right_bar_window_history.content.click
+* Risa日常词汇和口语 https://www.bilibili.com/video/BV1P4411V7zH?p=2&spm_id_from=pageDriver
+
+#### ➡️ 语法(Grammer)
+每天十分钟-日语语法合集(中文) https://www.bilibili.com/video/BV1U54y157yn
