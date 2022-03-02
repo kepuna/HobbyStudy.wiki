@@ -36,6 +36,8 @@
 * 句子成分&句子分类 https://github.com/kepuna/EnglishStudy/wiki/%E5%8F%A5%E5%AD%90%E6%88%90%E5%88%86&%E5%8F%A5%E5%AD%90%E5%88%86%E7%B1%BB
 * 英语从句原理 & 从句分类 
 https://github.com/kepuna/EnglishStudy/wiki/%E8%8B%B1%E8%AF%AD%E4%BB%8E%E5%8F%A5%E5%8E%9F%E7%90%86-&-%E4%BB%8E%E5%8F%A5%E5%88%86%E7%B1%BB
+* 名词从句 https://github.com/kepuna/EnglishStudy/wiki/%E5%90%8D%E8%AF%8D%E4%BB%8E%E5%8F%A5
+* 形容词从句 https://github.com/kepuna/EnglishStudy/wiki/%E5%BD%A2%E5%AE%B9%E8%AF%8D%E4%BB%8E%E5%8F%A5(or%E5%AE%9A%E8%AF%AD%E4%BB%8E%E5%8F%A5)
 
 #### ➡️ 口语专项练习(Spoken)
 
