@@ -11,18 +11,15 @@
 * 个人总结音标wiki https://github.com/kepuna/EnglishStudy/wiki/Pronunciation
 * 个人总结音标PDF https://github.com/kepuna/EnglishStudy/tree/master/Pronunciation
 
-学习音标发音是参考的视频教程，后两个系列是American教的，最后一个原视频需要翻墙，B站也有搬运版可搜
-最后，是我学习过程中的个人总结方便记忆和复习。
-
 #### ➡️ 影子跟读(Shadow)
-* 美音发音跟读系列 https://www.bilibili.com/video/BV1SX4y157xB?p=1
+* 美音短文跟读系列 https://www.bilibili.com/video/BV1SX4y157xB?p=1
 * 英语连读、语音语调系列课程 https://www.bilibili.com/video/BV1H3411k7Y1?spm_id_from=333.788.top_right_bar_window_history.content.click
 * 单词在句子中的重读语调学习 https://www.bilibili.com/video/BV1EL411E7Mo?spm_id_from=333.788.top_right_bar_window_history.content.click
 * 英语中的单词弱读技巧 https://www.bilibili.com/video/BV1fr4y1S7Sv?spm_id_from=333.788.top_right_bar_window_history.content.click
 
 ***
-* 美音短文跟读wiki https://github.com/kepuna/EnglishStudy/wiki/Shadow-English
-* 美音短文跟读PDF https://github.com/kepuna/EnglishStudy/tree/master/2-Shadow
+* 美音短文跟读系列wiki https://github.com/kepuna/EnglishStudy/wiki/Shadow-English
+* 美音短文跟读系列PDF https://github.com/kepuna/EnglishStudy/tree/master/2-Shadow
 
 #### ➡️ 词汇(Vocabulary)
 * 常见词汇Level(1-6级) https://www.bilibili.com/video/BV1954y1y72F?p=1
@@ -100,4 +97,4 @@ https://github.com/kepuna/EnglishStudy/wiki/%E8%8B%B1%E8%AF%AD%E4%BB%8E%E5%8F%A5
 * Risa日常词汇和口语 https://www.bilibili.com/video/BV1P4411V7zH?p=2&spm_id_from=pageDriver
 
 #### ➡️ 语法(Grammer)
-每天十分钟-日语语法合集(中文) https://www.bilibili.com/video/BV1U54y157yn
+日语语法合集(中文) https://www.bilibili.com/video/BV1U54y157yn
