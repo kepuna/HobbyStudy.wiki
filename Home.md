@@ -8,7 +8,7 @@
 * 赖世雄老师美音教学系列 https://www.bilibili.com/video/BV13f4y1u7kE?p=1
 * 美国女教师教学系列(注意口型) https://www.bilibili.com/video/BV1qF411p7oA?spm_id_from=333.1007.top_right_bar_window_history.content.click
 
-➡️ 强化练习(Shadow)
+➡️ 强化跟读练习(Shadow)
 * 美音短文跟读系列 https://www.bilibili.com/video/BV1SX4y157xB?p=1
 
 学习跟读的过程中，可以看看下面的视频了解下英语的一些发音技巧
@@ -27,7 +27,9 @@
 * Sight Words Level1-6 wiki https://github.com/kepuna/EnglishStudy/wiki/Sight-Words-Level1
 * Sight Words Level1-6 PDF https://github.com/kepuna/EnglishStudy/tree/master/3-Vocabulary/Sight%20Words%20Level1
 
-## 第二阶段：专项练习资料
+### 第二阶段：专项练习资料
+
+这个阶段着重练习的是口语和听力，穿插着学习一些必要的语法知识。
 
 ➡️ 口语(Spoken)
 
@@ -45,8 +47,9 @@
 ➡️ 听力(Listen)
 * 每天一个英语听力小练习(107集) https://www.bilibili.com/video/BV1qv411a7m5?spm_id_from=333.788.top_right_bar_window_history.content.click
 
-## 第三阶段：写作练习资料
+### 第三阶段：写作练习资料
 
+这个阶段主要练习写作，为了写出更流畅漂亮的句子，这个阶段可以系统的学习一下语法知识.
 ➡️ 写作思维(Writing)
 * 美国人教你培养英文写作思维 https://www.bilibili.com/video/BV1tV411i7Df?p=1
 
@@ -60,37 +63,66 @@ https://github.com/kepuna/EnglishStudy/wiki/%E8%8B%B1%E8%AF%AD%E4%BB%8E%E5%8F%A5
 * 副词从句 https://github.com/kepuna/EnglishStudy/wiki/%E5%89%AF%E8%AF%8D%E4%BB%8E%E5%8F%A5
 
 ## ✅ 韩国语学习整理
-#### ➡️ 发音(Pronunciation)
-* 金胖东的发音教学系列 https://www.youtube.com/watch?v=qJJezzpa4g0&list=PLQe2AhuuL-6mMusizHjJayqMQdq1JDxVn
-* 金胖东的发音 B站搬运版 https://www.bilibili.com/video/BV1ab411v72g?spm_id_from=333.1007.top_right_bar_window_history.content.click
+
+### 第一阶段：入门资料
+
+➡️ 发音(Pronunciation)
+
+* 金胖东的发音教学 https://www.bilibili.com/video/BV1ab411v72g?spm_id_from=333.1007.top_right_bar_window_history.content.click
 * 韩国播音员小姐姐的发音教学  https://www.youtube.com/watch?v=7JQhNtBWwMo
 * 韩国播音员小姐姐的发音B站搬运版 https://www.bilibili.com/video/BV1WP4y177BZ?spm_id_from=333.1007.top_right_bar_window_history.content.click 
-* 韩国发音口诀儿歌 https://www.bilibili.com/video/BV1wg4y1i7Au
 
-#### ➡️ 影子跟读(Shadow)
+➡️ 强化跟读练习(Shadow)
 
 * 韩语影子跟读素材 Easy_Korean_Reading https://www.bilibili.com/video/BV12q4y1q7aW?spm_id_from=333.1007.top_right_bar_window_history.content.click
-* 韩语影子跟读素材 Real-Life_Korean_Conversations https://www.bilibili.com/video/BV1uT4y1m75w?spm_id_from=333.788.top_right_bar_window_history.content.click
 * 韩国新闻跟读练习01 https://www.bilibili.com/video/BV1mR4y1n7NL?spm_id_from=333.788.top_right_bar_window_history.content.click
 * 韩国新闻跟读练习02 https://www.bilibili.com/video/BV1Xq4y1V7fz?spm_id_from=333.788.top_right_bar_window_history.content.click
 
-#### ➡️ 口语专项练习
-* 韩国影视剧练口语 https://www.bilibili.com/video/BV11V411r77K?spm_id_from=333.788.top_right_bar_window_history.content.click
+➡️ 词汇(Vocabulary)
+* My_Daily_Routine_In_Korean日常词汇 https://www.bilibili.com/video/BV12Z4y1f71k?p=29
+* 生活中一些常见口语句子 https://space.bilibili.com/283802621/channel/seriesdetail?sid=1749172
+
+### 第二阶段：专项练习
+
+这个阶段着重练习的是口语和听力，穿插着学习一些必要的语法知识。
+
+➡️ 口语(Spoken)
+
+通过韩国影视剧练口语
+* 韩国动漫网剧 https://www.bilibili.com/video/BV11V411r77K?spm_id_from=333.788.top_right_bar_window_history.content.click
+* 鬼怪(中韩双语字幕) CUT 1 https://www.bilibili.com/video/BV18v411W7mB/?p=3&spm_id_from=pageDriver
+* 鬼怪(中韩双语字幕) CUT 2 https://www.bilibili.com/video/BV1554y1s7Ny/?p=2&spm_id_from=pageDriver
+
+➡️ 听力(Listen)
+
+* [改变世界的时间-15min 韩语演讲系列]韩语字幕 https://space.bilibili.com/436035591/channel/seriesdetail?sid=296310
+一个韩语介绍韩国电影的Youtube频道，有韩文字幕可以练习听力和口述
+* 드림텔러(DreamTeller) https://www.youtube.com/channel/UCpCiIDf9UrfRqte55FHWlYQ
+
+### 第三阶段：写作练习资料
+买一套Topik书籍，做一做学习下语法和高级写作，把一套Topik书籍都学完后，可以尝试参加下Topik高级考试验证下学习成果，哈哈哈....
 
 ## ✅ 日本语学习整理
 
-#### ➡️ 发音(Pronunciation)
+### 第一阶段：入门资料
+➡️ 发音(Pronunciation)
 
 * 日本Risa姐教你50音（JapanesePod101）https://www.bilibili.com/video/BV11x411R7a9
+
+一些练习发音的辅助资料
 * 五十音滑舌練習日语发音 https://www.bilibili.com/video/BV1EL411t7A1
-* 日语五十音助记儿歌 https://www.bilibili.com/video/BV1g4411G7Ys
 * 日语声调的规则 https://www.bilibili.com/video/BV1mg4y1q7yx
 
-* 日本小姐姐从发音到精通日语系列(英文字幕) https://www.bilibili.com/video/BV13p4y1x7rD?spm_id_from=333.1007.top_right_bar_window_history.content.click
+➡️ 强化跟读练习(Shadow)
 
-#### ➡️ 影子跟读(Shadow)
 * Risa教你情景对话[全19集]（JapanesePod101）https://www.bilibili.com/video/BV1XJ411u744?spm_id_from=333.788.top_right_bar_window_history.content.click
-* Risa日常词汇和口语 https://www.bilibili.com/video/BV1P4411V7zH?p=2&spm_id_from=pageDriver
 
-#### ➡️ 语法(Grammer)
+## 第二阶段 专项练习
+
+这个阶段着重练习的是口语和听力，穿插着学习一些必要的语法知识。
+
+* 日语从发音到精通系列(英文字幕) https://www.bilibili.com/video/BV13p4y1x7rD?spm_id_from=333.1007.top_right_bar_window_history.content.click
+* Risa用英文教日语 https://www.bilibili.com/video/BV1P4411V7zH?p=2&spm_id_from=pageDriver
+
+➡️ 语法(Grammer)
 日语语法合集(中文) https://www.bilibili.com/video/BV1U54y157yn
