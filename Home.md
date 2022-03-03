@@ -117,7 +117,7 @@ https://github.com/kepuna/EnglishStudy/wiki/%E8%8B%B1%E8%AF%AD%E4%BB%8E%E5%8F%A5
 
 * Risa教你情景对话[全19集]（JapanesePod101）https://www.bilibili.com/video/BV1XJ411u744?spm_id_from=333.788.top_right_bar_window_history.content.click
 
-## 第二阶段 专项练习
+### 第二阶段 专项练习
 
 这个阶段着重练习的是口语和听力，穿插着学习一些必要的语法知识。
 
@@ -126,3 +126,7 @@ https://github.com/kepuna/EnglishStudy/wiki/%E8%8B%B1%E8%AF%AD%E4%BB%8E%E5%8F%A5
 
 ➡️ 语法(Grammer)
 日语语法合集(中文) https://www.bilibili.com/video/BV1U54y157yn
+
+### 第三阶段 NHK
+
+NHK Easy News https://www3.nhk.or.jp/news/easy/
