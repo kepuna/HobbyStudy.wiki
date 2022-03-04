@@ -94,8 +94,8 @@ https://github.com/kepuna/EnglishStudy/wiki/%E8%8B%B1%E8%AF%AD%E4%BB%8E%E5%8F%A5
 ➡️ 听力(Listen)
 
 即复习发音又练习听力
-* 韩国播音员小姐姐的发音教学  https://www.youtube.com/watch?v=7JQhNtBWwMo
-* 韩国播音员小姐姐的发音B站搬运版 https://www.bilibili.com/video/BV1WP4y177BZ?spm_id_from=333.1007.top_right_bar_window_history.content.click 
+* Youtube韩国播音员SoyoungAnnouncer发音教学  https://www.youtube.com/watch?v=7JQhNtBWwMo
+* 小姐姐SoyoungAnnouncer发音B站搬运版 https://www.bilibili.com/video/BV1WP4y177BZ?spm_id_from=333.1007.top_right_bar_window_history.content.click 
 
 * [改变世界的时间-15min 韩语演讲系列]韩语字幕 https://space.bilibili.com/436035591/channel/seriesdetail?sid=296310
 
