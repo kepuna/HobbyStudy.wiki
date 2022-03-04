@@ -1,18 +1,16 @@
 
 ## ✅ 英语学习整理
 
-### 第一阶段：入门资料
+### 第一阶段：入门(2-3个月)
+
+学习完第一阶段的目标是可以进行简单的对话。
 
 ➡️ 发音(Pronunciation)
 * 音标 `/ɪ/，/ə/`  英语中使用频率最高的两个音，也是不容易发的两个音;`/ɛ/，/æ/，/ʊ/，/u/`  不容易区分发音的几个音
 * 赖世雄老师美音教学系列 https://www.bilibili.com/video/BV13f4y1u7kE?p=1
-* 美国女教师教学系列(注意口型) https://www.bilibili.com/video/BV1qF411p7oA?spm_id_from=333.1007.top_right_bar_window_history.content.click
 
 ➡️ 强化跟读练习(Shadow)
-* 美音短文跟读系列 https://www.bilibili.com/video/BV1SX4y157xB?p=1
-
-学习跟读的过程中，可以看看下面的视频了解下英语的一些发音技巧
-* 英语连读、语音语调系列课程 https://www.bilibili.com/video/BV1H3411k7Y1?spm_id_from=333.788.top_right_bar_window_history.content.click
+* AlexTomas 美音短文跟读系列 https://www.bilibili.com/video/BV1SX4y157xB?p=1
 
 ➡️ 词汇(Vocabulary)
 * 常见词汇Level(1-6级) https://www.bilibili.com/video/BV1954y1y72F?p=1
@@ -21,31 +19,33 @@
 ***
 
 * 个人总结音标wiki https://github.com/kepuna/EnglishStudy/wiki/Pronunciation
-* 个人总结音标PDF https://github.com/kepuna/EnglishStudy/tree/master/Pronunciation
-* 美音短文跟读系列wiki https://github.com/kepuna/EnglishStudy/wiki/Shadow-English
-* 美音短文跟读系列PDF https://github.com/kepuna/EnglishStudy/tree/master/2-Shadow
+* AlexTomas 美音短文跟读系列wiki https://github.com/kepuna/EnglishStudy/wiki/Shadow-English
 * Sight Words Level1-6 wiki https://github.com/kepuna/EnglishStudy/wiki/Sight-Words-Level1
-* Sight Words Level1-6 PDF https://github.com/kepuna/EnglishStudy/tree/master/3-Vocabulary/Sight%20Words%20Level1
 
-### 第二阶段：专项练习资料
+### 第二阶段：专项练习(4-5个月)
 
-这个阶段着重练习的是口语和听力，穿插着学习一些必要的语法知识。
+这个阶段着重练习的是口语和听力，穿插着学习一些必要的语法知识。学习完这个阶段的目标是日常交流、聊天。
 
 ➡️ 口语(Spoken)
 
 * 生活情景英语系列(40集) https://www.bilibili.com/video/BV1hq4y1L7d1?spm_id_from=333.788.top_right_bar_window_history.content.click
 * 外企上班族必备商务英语(40集) https://www.bilibili.com/video/BV1PL4y1v7fd?spm_id_from=333.788.top_right_bar_window_history.content.click
 
-英文学习两个不错的Youtube频道
+学习完上面的口语后，可以通过下面的资料复习下发音，学习下英语中的一些发音技巧，顺便可以练习听力，把听不懂的词汇记录下来.
+
+* Rachels 英语连读、语音语调教程 https://www.bilibili.com/video/BV1H3411k7Y1?spm_id_from=333.788.top_right_bar_window_history.content.click
+* Rachels 发音教程(注意口型) https://www.bilibili.com/video/BV1qF411p7oA?spm_id_from=333.1007.top_right_bar_window_history.content.click
+
+➡️ 听力(Listen)
+* 每天一个英语听力小练习(107集) https://www.bilibili.com/video/BV1qv411a7m5?spm_id_from=333.788.top_right_bar_window_history.content.click
+
+下面是两个学习英文不错的Youtube频道，可关注持续学习...
 
 * C’s English Corner 英文角落 https://www.youtube.com/channel/UCDHFwAm3jNzA1jyL8_Fb25w
 影片内容多元化，包含：英文习惯养成、语法，发音，口语以及旅游英语等内容，偶尔也会和外国朋友一起在影片中聊起各国的趣闻轶事，内容深入浅出，非常生活化
 
 * Learn English With TV Series https://www.youtube.com/c/LearnEnglishWithTVSeries/featured
 通过影视片段学习英语，每支影片 10 – 20分钟，包含了英文字幕讲解，实用词句会用不同的颜色标示出来，之后会讲解。讲解时提供更多的情景范例，让学习者知道一个词汇或短语如何使用。以这种方式学习一段时间后，会有明显提高。
-
-➡️ 听力(Listen)
-* 每天一个英语听力小练习(107集) https://www.bilibili.com/video/BV1qv411a7m5?spm_id_from=333.788.top_right_bar_window_history.content.click
 
 ### 第三阶段：写作练习资料
 
@@ -64,13 +64,11 @@ https://github.com/kepuna/EnglishStudy/wiki/%E8%8B%B1%E8%AF%AD%E4%BB%8E%E5%8F%A5
 
 ## ✅ 韩国语学习整理
 
-### 第一阶段：入门资料
+### 第一阶段：入门(2-3个月)
 
 ➡️ 发音(Pronunciation)
 
 * 金胖东的发音教学 https://www.bilibili.com/video/BV1ab411v72g?spm_id_from=333.1007.top_right_bar_window_history.content.click
-* 韩国播音员小姐姐的发音教学  https://www.youtube.com/watch?v=7JQhNtBWwMo
-* 韩国播音员小姐姐的发音B站搬运版 https://www.bilibili.com/video/BV1WP4y177BZ?spm_id_from=333.1007.top_right_bar_window_history.content.click 
 
 ➡️ 强化跟读练习(Shadow)
 
@@ -82,7 +80,7 @@ https://github.com/kepuna/EnglishStudy/wiki/%E8%8B%B1%E8%AF%AD%E4%BB%8E%E5%8F%A5
 * My_Daily_Routine_In_Korean日常词汇 https://www.bilibili.com/video/BV12Z4y1f71k?p=29
 * 生活中一些常见口语句子 https://space.bilibili.com/283802621/channel/seriesdetail?sid=1749172
 
-### 第二阶段：专项练习
+### 第二阶段：专项练习(4-6个月)
 
 这个阶段着重练习的是口语和听力，穿插着学习一些必要的语法知识。
 
@@ -95,8 +93,13 @@ https://github.com/kepuna/EnglishStudy/wiki/%E8%8B%B1%E8%AF%AD%E4%BB%8E%E5%8F%A5
 
 ➡️ 听力(Listen)
 
+即复习发音又练习听力
+* 韩国播音员小姐姐的发音教学  https://www.youtube.com/watch?v=7JQhNtBWwMo
+* 韩国播音员小姐姐的发音B站搬运版 https://www.bilibili.com/video/BV1WP4y177BZ?spm_id_from=333.1007.top_right_bar_window_history.content.click 
+
 * [改变世界的时间-15min 韩语演讲系列]韩语字幕 https://space.bilibili.com/436035591/channel/seriesdetail?sid=296310
-一个韩语介绍韩国电影的Youtube频道，有韩文字幕可以练习听力和口述
+
+一个韩语介绍韩国电影的Youtube频道，有韩文字幕可以练习听力和口述，可关注持续学习...
 * 드림텔러(DreamTeller) https://www.youtube.com/channel/UCpCiIDf9UrfRqte55FHWlYQ
 
 ### 第三阶段：写作练习资料
