@@ -1,3 +1,50 @@
+## 📖Lesson8 I if in into is
+```
+I am an artist 
+I am happy to see you 
+```
+* if
+We use `if` when we imagine things.
+``` 
+If it’s sunny I can go out.
+If it’s rainy I will stay inside. 
+```
+* in
+We use `in` to say where something or someone is.
+```
+The monkey is in the box. 
+```
+* into
+We use `into` to say where something is going. 
+```
+She jumps into the water. 
+Let’s go into the theater. 
+```
+* is
+```
+This is a parrot/'pærət/(n. 鹦鹉). 
+```
+**Sight word story**
+```
+I am an artist. I paint a picture. 
+A girl is by a pond/pɑnd/. 
+She jumps into the water. 
+A box is on the shore/ʃɔr/. 
+A monkey is in the box. 
+What is in the tree？
+This is a parrot/'pærət/. 
+I finish my painting. 
+If it’s sunny I can go out. 
+
+// 词汇
+* pond/pɑnd/
+n. 池塘；(the pond) （非正式）大西洋
+v. 拦截（流水等液体）形成小湖
+
+* on the shore
+在岸边
+```
+
 ## 📖Lesson7 he, her, him, his, how
 
 * he
