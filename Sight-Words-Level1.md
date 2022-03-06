@@ -47,31 +47,31 @@ v. 拦截（流水等液体）形成小湖
 
 ## 📖Lesson7 he, her, him, his, how
 
-* he
+* he<br>
 When you talk about a boy or a man . You can say `he`.
 ```
 He is my father/'fɑðɚ/. 
 ```
 
-* her
+* her<br>
 When you talk about doing something for or to a girl or a women, you can use `her`.
 ```
 I give her a flower. 
 Look at her.
 ```
-* him
+* him<br>
 In the same way. When we talk about doing something for or to a boy or man we use `him`.
 ```
 I sit next to him.
 We see him playing basketball.
 ```
-* his
+* his<br>
 When we say that something belongs to a boy or man we can use the word `his`. 
 ```
 It is his water gun. 
 He lost his bag. 
 ```
-* how
+* how<br>
 When we want to know the way to do something we can use `how`. 
 ```
 We know how to ride a bike. 
@@ -88,12 +88,12 @@ I see my brother. I sit next to him.
 
 ## 📖Lesson6 get, go, had, has, have
 
-* get
+* get<br>
 ```
 Can I get a candy bar?
 Candy bar 单独包装的块状糖
 ```
-* had 
+* had<br> 
 This means you don’t have something anymore. 
 ```
 She had a cat.
@@ -103,7 +103,7 @@ If you still have something then use `has` or `have`.
 She has a cat or I have a cat.
 ```
 
-* has
+* has<br>
 We use `has` with she、he and it.
 We use `have` with I ,you ,we and they.
 ```
@@ -122,25 +122,25 @@ Susan buys a candy bar for me.
 
 ## 📖Lesson5 each, find, first, for, from
 
-* each
+* each<br>
 We use `each` to talk about every part or thing in a group.
 ```
 Each marble is different. // 每个弹珠都不一样
 ```
 
-* find
+* find<br>
 We use `find` when we see something.
 ```
 I find a teddy bear.
 or What did you find ？
 ```
 
-* first
+* first<br>
 We use `first` to say that something or someone came before everyone else.
 ```
 She came first. // 她是第一名
 ```
-* for
+* for<br>
 We can use `for` when we give something to someone else and we tell them that
 ```
 This is for you.
@@ -148,7 +148,7 @@ oh that's nice.
 or Who is this for?
 ```
 
-* from
+* from<br>
 Use `from` to say where a person came from.
 ```
 He came from inside the lamp/læmp/. // 他从灯里走出来
@@ -167,31 +167,31 @@ A man comes from inside the lamp.
 
 ## 📖Lesson4 could, day, did, do, down
 
-* could
+* could<br>
 We use `could` to ask people nicely.
 ```
 Could you help me?
 ```
-* day
+* day<br>
 We use `day` to talk about the time when the sun is up.
 ```
 It is a sunny day
 or I have a good day
 ```
-*  did
+* did<br>
 We use `did` to talk about a past action what somebody did in the past.
 ```
 He did his best. // 他尽力了
 or What did you do ? // 你做了什么？
 ```
-* do
+* do<br>
 We use `do` to ask about people or things.
 ```
 Do they play football? //他们踢足球吗？
 or Do apples taste good? // 苹果好吃吗？
 Yes ,they do.
 ```
-* down
+* down<br>
 We use `down` to talk about this direction.
 ```
 He goes down the slide.
@@ -208,29 +208,29 @@ I'm sure you do your best every day. // 我相信你每天都在努力
 
 ## 📖Lesson3 but, by, called, can ,come
 
-* but
+* but<br>
 We use `but` to show difference or things that are opposite.
 ```
 The girl is sad but I'm happy.
 ```
-* by
+* by<br>
 We  use `by` to show things that are close together.
 ```
 My bag is by the desk or The car is by the shop.
 ```
-* called
+* called<br>
 We use called when we say someone's name.
 ```
 Hey jim!
 I called jim or I called him.
 ```
-* can
+* can<br>
 We use can to say we are able to do something.
 ```
 Can you dance?
 Yes, I can dance.
 ```
-* come
+* come<br>
 Come means to go somewhere.
 ```
 I could call my dog.
@@ -250,31 +250,31 @@ I call my dog. Come here, dog.
 
 ## 📖Lesson2 are, as, at, be, been
 
-* are
+* are<br>
 We use `are` to talk about what many things or many people are.
 ```
 We are dancers.
 They are firemen.
 ```
-* as
+* as<br>
 We use `as` to talk about what things or people are like.
 ```
 I dress as a princess.
 We dress as firemen!
 ```
-* at
+* at<br>
 We use at to talk about where things are.
 ```
 We are at the park or we are at school.
 ```
-* be
+* be<br>
 We use `be` when we can talk about the future
 When we talk about the future we can use be.
 ```
 I want to be a teacher
 I want to be a fireman
 ```
-* been
+* been<br>
 We can use `been` to talk about the past.
 ```
 It has been raining all day or I have been dreaming.
@@ -292,19 +292,19 @@ I have been dreaming!
 
 **Vocabulary /və'kæbjəlɛri/**
 
-* a
+* a<br>
 Let's begin with `a`. We use a before things. For example: a bird ,a dog, or in the sentence/'sɛntəns/ :"I see a bird".
 
-* about
+* about<br>
 Next we have `about`. When do we use about? We use about when we think about ideas. For example : We can say this story is about a bird or What is this book about? 
 
-* all
+* all<br>
 Next we have `all`. All means everything. We use all to describe/dɪ'skraɪb/ everything like : I have all the books or all of us like football/'fʊtbɔl/.
 
-* an
+* an<br>
 Next we have `an`. Do you remember `a `. We use a in front of nouns/naʊn/ or things . But we use `an` when the thing starts with a vowel/'vaʊəl/ sound/saʊnd/.  Vowel  `a， e， y，o，u`. When the thing starts with the vowel sound we say `an`. For example: I need an umbrella/ʌm'brɛlə/.
 
-* and
+* and<br>
 Finally, we have `and`. We use and when we have more than one thing. If we have two things we can use and . For example:  I buy milk/mɪlk/ and bread/brɛd/.
 
 **Practice/'præktɪs/ and Repeat/rɪ'pit/**
