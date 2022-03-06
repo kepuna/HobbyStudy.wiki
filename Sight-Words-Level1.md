@@ -3,24 +3,24 @@
 I am an artist 
 I am happy to see you 
 ```
-* if
+* if<br>
 We use `if` when we imagine things.
 ``` 
 If it’s sunny I can go out.
 If it’s rainy I will stay inside. 
 ```
-* in
+* in<br>
 We use `in` to say where something or someone is.
 ```
 The monkey is in the box. 
 ```
-* into
+* into<br>
 We use `into` to say where something is going. 
 ```
 She jumps into the water. 
 Let’s go into the theater. 
 ```
-* is
+* is<br>
 ```
 This is a parrot/'pærət/(n. 鹦鹉). 
 ```
