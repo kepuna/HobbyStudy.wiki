@@ -1,4 +1,107 @@
 
+## 📖Lesson13 out part people said see 
+
+* out
+
+We use `out` to say something or someone comes outside from a container.
+```
+The ladybug came out. 
+Or I get out of the water. 
+```
+* part
+
+We use this word to talk about the different things that make a whole thing. 
+```
+Every part of the robot is important. 
+```
+* people
+
+``` 
+I see some people walk. 
+```
+* said
+ 
+We use `said` to talk about the words that a person speaks. 
+```
+She said “I like flowers “. 
+```
+* see 
+
+```
+I see my brother. 
+```
+**Sight word story**
+
+```
+Mom came out of her house. 
+Her two children were with her. 
+She saw many people driving on the street. 
+She said,”We can cross at this part of the street.“
+Do you see the white lines?
+Be careful! Let’s be safe. 
+```
+## 📖Lesson12 oil on one or other
+
+* oil
+
+`Oil` is like water ,but it is heavier and more slippery than water. 
+```
+Put some oil in the frying pan.
+
+frying /'fraiiŋ/ 
+v. 油炸；煎（fry的ing形式）
+n. 油炸，油煎 
+
+pan/pæn/ n. 平底锅；盘子
+slippery /'slɪpəri/ adj. 滑的；狡猾的；不稳定的
+```
+
+* on
+
+We can use `on` to say where someone or something is. 
+```
+My pencil is on the desk. 
+```
+
+* or
+
+When you have a choice you can use the word `or`. 
+```
+Do you want milk or juice. 
+```
+* other
+
+We can use `other` to talk about different things in a group. 
+```
+They like each other. 
+```
+
+**Sight word story**
+
+```
+Mom is making a cake. 
+She has only one baking pan. 
+She puts some oil in the pan. 
+But wait!
+Do you want chocolate or vanilla cake?
+Mom have two cake mixes. 
+I like chocolate cake. Please make a chocolate cake. 
+Mom puts the chocolate cake mix on the counter. 
+She leaves the other cake mix in the cupboard. 
+
+cupboard /'kʌbɚd/ n. 柜橱
+vanilla /və'nɪlə/ 
+1. n. 香子兰;香草
+2. 香草醛；香草精
+3. adj. 香草的;香草味的
+4. 平凡的;普通的;乏味的
+
+mix/mɪks/
+1. vt. 使混和；配制；混淆；使结交
+2. vi. 相混合；交往；参与
+3. n. 混合；混乱；混合物
+```
+
 ## 📖Lesson11 no not now number of
 
 * no
