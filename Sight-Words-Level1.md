@@ -1,3 +1,99 @@
+
+## 📖Lesson11 no not now number of
+
+* no
+
+```
+She said no.
+```
+* not
+
+``` 
+I do not have to stay inside.
+``` 
+* now
+
+```
+I am brushing my teeth now. 
+```
+* number
+
+```
+Let’s add the numbers together. 
+```
+* of
+
+```
+I am a member of the music club. 
+```
+
+**Sight word story**
+
+```
+I am playing the piano now. 
+I am a member of my school band. 
+The number of band member is 22. 
+My friend Tom is not a band member. 
+Can you play music? I asked him. 
+He said no. 
+
+band /bænd/
+1.n. 带，箍
+2.条纹
+3.价值、数量等的范围；无线电的波段，频带
+4.一群，一伙
+5.乐队，乐团
+6.vt. 用带绑扎
+7.vt. & vi. 结合起来；伙同
+```
+
+## 📖Lesson10 make many may more my
+
+* make
+
+```
+My mom can make a cake. 
+I like to make pictures. 
+```
+* many
+
+```
+How many marbles do you have?
+```
+* may
+
+```
+May I sit here?
+May I go to the bathroom?
+```
+* more
+
+```
+My brother has more cake than I do. 
+```
+* my
+
+```
+This is my apartment/ə'pɑrtmənt/. 
+
+apartment
+n. 一套房间, 一户
+厅堂, 殿堂
+```
+
+**Sight word story**
+
+```
+My mom can make chocolate chip cookies. 
+My brother and I are hungry. 
+We say “May we have some?”
+My brother takes three cookies. 
+He has many cookies. 
+I take two. He has more than me. 
+I take one of his cookies. 
+He says “Hey, that is my cookie”. 
+Mom says “only two cookies each“. 
+```
 ## 📖Lesson9 It like long look made 
 
 * It<br>
