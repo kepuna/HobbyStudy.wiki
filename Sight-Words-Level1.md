@@ -1,4 +1,272 @@
 
+## 📖Lesson20 words would write you your 
+
+* words
+
+We use `words` to share ideas with each other.
+``` 
+Do you know these words?
+```
+* would
+
+We use `would` to say politely what we want to do or what we want other people to do. 
+```
+I would like to watch TV. 
+Would you help me, please?
+
+politely /pəˈlaɪtlɪ/
+adv. 客气地；委婉地；殷勤地；有礼貌地
+
+```
+* write
+
+We use the word `write` When we to talk about what the words are that we put on paper with a pen or pencil or a computer. 
+```
+I write on a card. 
+He writes his notes on a computer. 
+```
+* you
+
+When we talk about the person we are with.
+We can use `you`.
+```
+You jump very high. 
+What do you want to do next?
+```
+* your
+
+When we talk about several things that belong to the people we are with.
+We can use `your`. 
+```
+Wash your hands. 
+Where are your marbles?
+```
+
+**Sight word story**
+
+```
+It’s mom’s birthday. 
+We would like to tell her “happy birthday “. 
+We write her a birthday card. 
+What words will we write?
+“Thank you Mom for everything. We love you very much “. 
+Signed,Your children. !
+```
+
+## 📖Lesson19 when which who will with
+
+* when 
+
+We use `when` to talk about the time that we do things.
+```
+When did you get up?
+When will we watch a movie?
+```
+* which
+
+```
+Which bag is yours?
+```
+
+* who
+
+We use `who` to ask a question when we don’t know who a person is or which person will do something.
+```
+Who will go swimming with me?
+```
+
+* will
+
+We use `will` to talk about what someone or something does in the future.
+```
+She will plant a tree.
+They will finish school at 4 p.m.
+```
+* with
+
+We can use `with` to say that someone or something is together with other people or things.
+```
+I have lunch with my friends.
+Thank you for studying with me.
+```
+**Sight word story**
+
+```
+I ask Johnny about his life.
+“When do you get up?” I ask.
+“Seven o’clock!” he says.
+“Which animal do you like?” I ask.
+“Giraffes!” he says.
+“Who is your favorite person?” I ask.
+“You are” he says.
+“What will you do this afternoon?” I ask.
+“I will play a game with you!” he says.
+“Let’s go” I say.
+
+Giraffes/dʒə'ræfs/
+n. 长颈鹿（giraffe的复数）
+```
+
+## 📖Lesson18 water way we were what
+
+* water
+
+```
+May I have a glass of water, please?
+```
+* way
+
+We use `way` to talk about a direction that we can going.  
+```
+We are on the way home.
+Which way should I go?
+```
+* we
+
+```
+We go shopping today.
+```
+* were
+
+We use `were` to talk about what was true about several things or several people in the past.
+
+```
+They were happy then.
+We were going to the theater.
+```
+
+* what
+
+When we don’t know about something or have a question about it. We can use `what`.
+```
+I don’t know what’s in the box.
+What did you learn today?
+```
+**Sight word story**
+
+```
+We are on the way to the beach/bitʃ/ n. 海滩, 海滨.
+It is very hot.
+Jenny is carrying a big bag.
+“What is in your bag?” I ask.
+“I have lots of ice water,” she says.
+We stop to drink the water.
+Then we hear voices behind us.
+Our friends were following us.
+“Please give us some water, too!” they ask.
+```
+## 📖Lesson17 to two up use was
+
+* to
+
+We use this word to say which direction our actions will go.
+```
+What did he say to you?
+```
+* two
+
+more than one , less than three.
+```
+There are two pairs of shoes.
+```
+* up
+
+We used this word to talk about the direction that is opposite of down.
+```
+He is going up.
+Clouds are up in the sky.
+
+opposite /'ɑpəzət/
+1. adj. 相反的；对面的；对立的
+2. n. 对立面；反义词
+3. prep. 在…的对面
+4. adv. 在对面
+```
+
+* was
+
+We used `was` to talk about how things were in the past.
+```
+It was windy yesterday.
+That was a good lesson!
+```
+**Sight word story**
+
+```
+I say to Timmy,  “Let’s go to the toy shop.” We go together.
+Look up there! There are two model airplanes! 
+We can use glue and paint to make them. 
+We buy the airplane sets and go home. 
+“That was good idea!” says Timmy.
+
+glue /ɡlu/
+1. vt. 粘合；似胶般固着于
+2. n. 胶；各种胶合物
+super glue 强力胶；万能胶；瞬间胶
+```
+
+## 📖Lesson16 there these they this time
+* there
+
+We use `there` to talk about a place that is far away.
+```
+The picture is over there. 
+My house is there. 
+```
+* these
+
+We use `these` to talk about several things that are close to us.
+ 
+```
+These are my balloons.
+Are these your marbles?
+several 美 /'sɛvrəl/
+1. adj. 几个的；各自的
+2. pron. 几个；数个
+
+balloons 美 /bə'luns/
+1. vi. 激增；膨胀如气球
+2. n. 气球
+```
+* they
+
+We use `they` to talk about several things or people.
+```
+They are my parents. 
+They are my books. 
+```
+* this
+
+When we want to talk about only one thing , we can use `this`. 
+```
+This is my ball. 
+Who made this snowman?
+```
+* time
+
+When we want to talk about are schedule we can use the word `time`. 
+```
+It is lunch time. 
+It is time to move on. 
+```
+**Sight word story**
+
+```
+It is time for school. 
+Let’s walk to school. 
+My school is over there. 
+Do you see this girls? 
+They are my friends. 
+This is our playground. 
+These are swings. 
+Let’s play for a while!
+
+swing 美 /swɪŋ/ 
+1. n. 摇摆；秋千；摆动；音律；涨落
+2. vi. 摇摆；转向；悬挂；大摇大摆地行走
+3. vt. 挥舞；使旋转；悬挂
+4. adj. 旋转的；悬挂的；强节奏爵士音乐的
+```
 
 ## 📖Lesson15 that the their them then
 
