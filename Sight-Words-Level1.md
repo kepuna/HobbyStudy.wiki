@@ -1,4 +1,78 @@
 
+## 📖Lesson15 that the their them then
+
+* that
+
+We use that to talk about something it is a little far away. 
+```
+That is my hat. 
+```
+* the
+
+```
+The president lives in a big house. 
+```
+* their 
+
+```
+Their apartments are over there.
+``` 
+* them 
+
+```
+I like to play with them. 
+```
+* then
+
+We use then to say the one action comes after another action. 
+```
+It rained,then the sun came out. 
+I studied,then I took a test. 
+```
+
+**Sight word story**
+
+```
+Timmy and I go swimming. 
+Then we go to the gym/dʒɪm/. 
+Timmy picks up two big weights. 
+He lifts them high over his head. 
+Two bigger boys are lying down. 
+They lift their weights above their chests/tʃɛsts/. 
+That is my weight. 
+Can I lift it?
+```
+## 📖Lesson14 she sit so some than 
+
+* sit
+
+```
+May I sit here. 
+```
+* so
+
+```
+It’s so hot. 
+She is so pretty.
+``` 
+* than
+
+We use `than` when we compare two things. 
+```
+The dog is bigger than the cat. 
+This lesson is more interesting than the last one. 
+```
+**Sight word story**
+
+```
+It is so hot today. It is hotter than yesterday. 
+I see my friend, Sally. 
+I say “Sit down,Sally. It’s so hot. Are you tired? "
+She says “ I bought some cold juice. Do you want some?"
+We enjoy code juice together. 
+Now it isn’t so hot.
+``` 
+
 ## 📖Lesson13 out part people said see 
 
 * out
