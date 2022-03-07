@@ -631,7 +631,7 @@ v. 拦截（流水等液体）形成小湖
 在岸边
 ```
 
-## 📖Lesson7 he, her, him, his, how
+## 📖Lesson7 he her him his how
 
 * he<br>
 When you talk about a boy or a man . You can say `he`.
@@ -679,7 +679,7 @@ I give her my brother’s water gun.
 I see my brother. I sit next to him. 
 ```
 
-## 📖Lesson6 get, go, had, has, have
+## 📖Lesson6 get go had has have
 
 * get<br>
 ```
@@ -713,7 +713,7 @@ I say “Can I get a candy bar “?
 Susan buys a candy bar for me.
 ```
 
-## 📖Lesson5 each, find, first, for, from
+## 📖Lesson5 each find first for from
 
 * each<br>
 We use `each` to talk about every part or thing in a group.
@@ -758,7 +758,7 @@ I find a teddy/'tɛdi/ bear/bɛr/. // 我发现一只泰迪熊
 A man comes from inside the lamp.
 ```
 
-## 📖Lesson4 could, day, did, do, down
+## 📖Lesson4 could day did do down
 
 * could<br>
 We use `could` to ask people nicely.
@@ -799,7 +799,7 @@ It is a windy day. A boy runs hard. He did his best.
 I'm sure you do your best every day. // 我相信你每天都在努力
 ```
 
-## 📖Lesson3 but, by, called, can ,come
+## 📖Lesson3 but by called can come
 
 * but<br>
 We use `but` to show difference or things that are opposite.
@@ -841,7 +841,7 @@ The girl is by my dog.
 I call my dog. Come here, dog.
 ```
 
-## 📖Lesson2 are, as, at, be, been
+## 📖Lesson2 are as at be been
 
 * are<br>
 We use `are` to talk about what many things or many people are.
@@ -881,7 +881,7 @@ Wait! I am at home ! I am in bed !
 I have been dreaming!
 ```
 
-## 📖Lesson1 a，about，all，an，and
+## 📖Lesson1 a about all an and
 
 **Vocabulary /və'kæbjəlɛri/**
 
