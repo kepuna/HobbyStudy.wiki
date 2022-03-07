@@ -1,7 +1,47 @@
+## 📖Lesson9 It like long look made 
+
+* It<br>
+```
+It’s an apartment house. 
+```
+* like<br>
+```
+I like ice cream. 
+```
+* long<br>
+```
+She has long hair/hɛr/. 
+This is a long walk. 这是一条漫长的路 
+```
+* look<br>
+```
+Look at this insect. 
+
+insect/'ɪnsɛkt/
+n. 昆虫；卑鄙的人
+social insect 社会性昆虫；群居昆虫
+```
+* made<br>
+```
+I made a snowman. 
+Mom made apple pie. 
+```
+
+**Sight word story**
+
+```
+Look at this building. It is my apartment building. 
+That is my sister. She has long hair. 
+She likes winter. I like it ,too !
+Look at us play in the snow. 
+I made something. What is it? 
+I made a snowman.
+``` 
+
 ## 📖Lesson8 I if in into is
 ```
-I am an artist 
-I am happy to see you 
+I am an artist.
+I am happy to see you. 
 ```
 * if<br>
 We use `if` when we imagine things.
@@ -12,7 +52,11 @@ If it’s rainy I will stay inside.
 * in<br>
 We use `in` to say where something or someone is.
 ```
-The monkey is in the box. 
+The monkey is in the box.
+box /bɑks/
+n. 箱，盒子；包厢；一拳
+vi. 拳击
+vt. 装…入盒中；拳击；打耳光 
 ```
 * into<br>
 We use `into` to say where something is going. 
@@ -74,17 +118,24 @@ He lost his bag.
 * how<br>
 When we want to know the way to do something we can use `how`. 
 ```
-We know how to ride a bike. 
+We know how to ride/raɪd/ a bike. 
 How do you spell your name. 
+
+ride/raɪd/ 
+vi. 骑马；乘车；漂浮；依靠
+vt. 骑；乘；控制
+n. 乘坐；骑；交通工具；可供骑行的路
 ```
 **Sight word story**
-
-We learn how to ride a bike. Then, we have a water fight. 
-My brother is tired. He doesn’t play. I use his water gun. 
+```
+We learn how to ride a bike. 
+Then, we have a water fight. 
+My brother is tired. He doesn’t play. 
+I use his water gun. 
 Jenny doesn’t have a water gun. 
 I give her my brother’s water gun. 
 I see my brother. I sit next to him. 
-
+```
 
 ## 📖Lesson6 get, go, had, has, have
 
@@ -131,7 +182,7 @@ Each marble is different. // 每个弹珠都不一样
 * find<br>
 We use `find` when we see something.
 ```
-I find a teddy bear.
+I find a teddy/'tɛdi/bear/bɛr/.
 or What did you find ？
 ```
 
