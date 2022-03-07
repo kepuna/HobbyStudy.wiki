@@ -1,6 +1,4 @@
 
-![image](https://user-images.githubusercontent.com/9129983/156962950-56f35af2-21ed-4ca4-9705-a5736a9eeaa4.png)
-
 
 ## 📖Lesson15 that the their them then
 
