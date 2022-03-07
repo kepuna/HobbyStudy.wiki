@@ -2,10 +2,55 @@
 
 I’ve always thought that the public library in my hometown could be improved a little. It‘s a nice space with a good selection of books, but, for instance, there's only a few public computers, and they're pretty old. Some newer libraries have 3D printers, cameras, or musical instruments for people to rent, but our library doesn't have anything like that. If our library had more public funding, maybe they could make more improvements.
 
+```
+musical mjuzɪkl
+adj. 音乐的；悦耳的
+n. 音乐片
+
+musical instrument 乐器
+instrument /ɪnstrəmənt/
+1. n. 器具, 仪器
+2. 乐器
+3. 被外界所利用的人[物], 傀儡
+4. 正式的文件, 文书
+
+public funding 公共资助; 公共资金; 公共基金;
+
+improvement  /ɪm'prʊvmənt/
+1. n. 增加或修改
+2. 改进, 改善, 改良
+```
 ## 📖 A new public facility
 
 In my hometown, in the last couple of years somebody bought some old warehouses and turned then into a huge entertainment center. It's a really big place: they've got bowling, indoor soccer, roller skating, and laser tag, probably even more. To be honest, I think it's actually in kind of a strange location, because it's pretty far from downtown and you can't really reach it by public transportation. But it's been crowded every time I've been there, so I suppose they do good business anyway.
 
+```
+bought /bɔt/
+entertainment /'ɛntɚ'tenmənt/
+n. 款待, 请客
+娱乐, 文娱节目, 表演会
+
+center /sɛntɚ/
+warehouses /wɛrhaʊs/
+n. 仓库, 货栈
+
+bowling /bolɪŋ/
+n. 滚木球戏；保龄球戏
+v. 打保龄球（bowl的现在分词）
+
+roller/'rolɚ/ skating 滑旱冰
+laser /'lezɚ/n. 激光
+laser tag 激光枪战
+
+honest /'ɑnɪst/ 
+adj. 诚实的，实在的；可靠的；坦率的
+To be honest 说实在的
+
+suppose /sə'poz/ 
+1. vt. 料想；猜想；以为
+2. 假定，假设
+3. conj. 如果
+```
 ## 📖 My Grandfather
 
 My grandfather was a painter.
