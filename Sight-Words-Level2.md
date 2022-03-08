@@ -1,131 +1,66 @@
 
 ## 📖Lesson21 after again air also America
 
-we use this word to say that a person or thing
-comes later than another
-person or thing
-also sometimes we use it to say in which direction
-something or someone goes
-for example
-the girl goes after her mom
-or
-go to bed after
-brushing your teeth
-okay our next word is again
-when do we use again
-we use again when we say that an action is repeated
-for example we jumped again
-or let's play a game again
-okay
-next we have air
-air is all around us
-it's the gas that we breathe
-for example
-from the ground to space there is a lot of air
-our example sentence is
-the plain flies
-in the air
-or
-the air is fresh in the countryside
-our next word is also
-we use the word also to mean and
-for example she likes cats
-she also likes dogs
-I brush my teeth
-I also wash my face
-okay
-our last word is america
-this is the name of a country
-it is between Canada and Mexico
-here okay
-for example he lives in america or I am from america
-that's true okay
-those are our words for today
-now it's time for practice and repeat
-so let's practice repeat after me
-after
-the girl goes after her mom
-good
-again
-we jumped again
-alright
-air the plane flies in the air
-okay good
-also
-she likes cats
-she also likes dogs
-okay very good
-america
-he lives in america
-okay very good
-now it's time for review
-let's read some sentences but wait
-words are missing
-can we think of the missing words
-for example the plane flies in the beep hmm
-what word can we use
-well here are our study words after
-again
-air
-also
-america
-which one can we use
-yes we can use air
-the plain flies in the air
-all right good
-next one
-he lives in beep
-hmm
-ah he lives in america
-very good next she likes cats
-she beep likes dogs
-ah also
-she likes cats she also likes dogs all right
-next the girl goes beep her mom
-ah the girl goes after her mom
-okay
-last one we jumped beep
-ah we jumped again
-okay very good good job
-sight word story
-let's move on to the sight word story
-let's read the story together
-are you ready let's begin
-john lives in america
-sally lives in america also
-I want to visit them
-I get into an airplane
-the plane flies in the air
-I visit john first
-I visit sally after john
-then I come home
-but I want to see them again
-okay that's our sight words story I hope you enjoyed it
-that's all for today
-thank you for studying with me
-see you next time
+* after
 
+We use this word to say that a person or thing comes later than another person or thing.
+Also sometimes we use it to say in which direction something or someone goes.
+```
+The girl goes after her mom.
+Go to bed after brushing your teeth
+```
+* again
 
+We use again when we say that an action is repeated.
+``` 
+Let's play a game again
+```
+* air
 
+Air is all around us. It's the gas that we breathe.
+```
+From the ground to space there is a lot of air. 
+The air is fresh in the countryside.
 
+breathe/brið/
+vi. 呼吸；低语；松口气；（风）轻拂
+vt. 呼吸；流露；使喘息；低声说
 
+countryside/'kʌntrɪsaɪd/ n. 乡下, 农村
+```
 
+* also
 
+```
+She likes cats, she also likes dogs.
+I brush my teeth,I also wash my face.
+```
+* America
 
-hello everyone
-my name is brian
-welcome to world
-com edge sight words level two
-we are going to learn some easy words today
-are you ready
-today's words are
-animal
-another
-answer
-annie
-around
-let's start with animal
-animals are creatures with eyes feet and hair
+This is the name of a country. It is between Canada and Mexico.
+```
+He lives in America or I am from America.
+Mexico /'meksikəu/ n. 墨西哥
+```
+
+**sight word story**
+
+```
+John lives in America.
+Sally lives in America also.
+I want to visit them.
+I get into an airplane. 
+The plane flies in the air.
+I visit John first. I visit Sally after John.
+Then I come home.
+But I want to see them again.
+```
+
+## 📖Lesson22 animal another answer any around
+
+* animal
+
+Animals are creatures with eyes feet and hair
 unlike plants they can move around
 scientists say that we are animals
 but when most people
