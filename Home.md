@@ -1,7 +1,7 @@
 
 ## ✅ 英语学习整理
 
-### 第一阶段：入门(2-3个月)
+### 第一阶段：入门
 
 学习完第一阶段的目标是可以进行简单的对话。
 
@@ -14,20 +14,21 @@
 
 ➡️ 词汇(Vocabulary)
 * 常见词汇Level(1-6级) https://www.bilibili.com/video/BV1954y1y72F?p=1
-* 日常口语Top词汇(88集全) https://www.bilibili.com/video/BV1YE411B75z?spm_id_from=333.788.top_right_bar_window_history.content.click
 
 ***
 
 * 个人总结音标wiki https://github.com/kepuna/EnglishStudy/wiki/Pronunciation
 * AlexTomas 美音短文跟读系列wiki https://github.com/kepuna/EnglishStudy/wiki/Shadow-English
-* Sight Words Level1-6 wiki https://github.com/kepuna/EnglishStudy/wiki/Sight-Words-Level1
+* Sight Words Level1 page https://github.com/kepuna/EnglishStudy/wiki/Sight-Words-Level1
+* Sight Words Level2 page https://github.com/kepuna/EnglishStudy/wiki/Sight-Words-Level2
 
-### 第二阶段：专项练习(4-5个月)
+### 第二阶段：专项练习
 
 这个阶段着重练习的是口语和听力，穿插着学习一些必要的语法知识。学习完这个阶段的目标是日常交流、聊天。
 
 ➡️ 口语(Spoken)
 
+* 日常口语Top词汇(88集全) https://www.bilibili.com/video/BV1YE411B75z?spm_id_from=333.788.top_right_bar_window_history.content.click
 * 生活情景英语系列(40集) https://www.bilibili.com/video/BV1hq4y1L7d1?spm_id_from=333.788.top_right_bar_window_history.content.click
 * 外企上班族必备商务英语(40集) https://www.bilibili.com/video/BV1PL4y1v7fd?spm_id_from=333.788.top_right_bar_window_history.content.click
 
@@ -64,7 +65,7 @@ https://github.com/kepuna/EnglishStudy/wiki/%E8%8B%B1%E8%AF%AD%E4%BB%8E%E5%8F%A5
 
 ## ✅ 韩国语学习整理
 
-### 第一阶段：入门(2-3个月)
+### 第一阶段：入门
 
 ➡️ 发音(Pronunciation)
 
@@ -80,7 +81,7 @@ https://github.com/kepuna/EnglishStudy/wiki/%E8%8B%B1%E8%AF%AD%E4%BB%8E%E5%8F%A5
 * My_Daily_Routine_In_Korean日常词汇 https://www.bilibili.com/video/BV12Z4y1f71k?p=29
 * 生活中一些常见口语句子 https://space.bilibili.com/283802621/channel/seriesdetail?sid=1749172
 
-### 第二阶段：专项练习(4-6个月)
+### 第二阶段：专项练习
 
 这个阶段着重练习的是口语和听力，穿插着学习一些必要的语法知识。
 
