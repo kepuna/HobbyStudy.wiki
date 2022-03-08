@@ -1,23 +1,81 @@
 
+## 📖Lesson22 animal another answer any around
+
+* animal
+
+`Animals` are creatures with eyes feet and hair.
+Unlike plants they can move around.
+Scientists say that we are animals. 
+But when most people think about animals.
+They think of dogs、cats、 elephants and so on.
+
+```
+The elephant is a big animal.
+I like all kinds of animals.
+
+creature /'kritʃɚ/ n. 动物，生物；人；创造物
+scientist /saɪəntɪst/ 科学家
+```
+* another
+
+We use `another` to talk about one more thing or person.
+```
+he eats another candy.
+or Can I have another please.
+```
+* answer
+
+An `answer` is a reply/rɪ'plai/ to a question.
+So if someone asks you a question, you should answer it.
+Even if your answer is "I don't know".
+```
+They want to answer the question.
+I don't know the answer.
+```
+* any
+
+We use `any` in questions or when we talk about several things in a negative way.
+```
+She doesn't like any sport.
+Do you want any milk?
+```
+* around
+
+We use this word to talk about where the action is taking place.
+```
+The children run around the tree.
+There are many birds around the lake.
+```
+**sight words story**
+
+```
+Paul has a question.
+Can you answer it.
+What animal has a really big mouth/maʊθ/.
+Another clue is that it lives in rivers.
+It doesn't like any people to get around it.
+That's right. It is a hippopotamus/ˌhɪpəˈpɑtəməs/ 河马.
+```
+
 ## 📖Lesson21 after again air also America
 
 * after
 
-We use this word to say that a person or thing comes later than another person or thing.
+We use this word to say that a person or thing comes later than another person or thing.<br>
 Also sometimes we use it to say in which direction something or someone goes.
 ```
 The girl goes after her mom.
-Go to bed after brushing your teeth
+Go to bed after brushing your teeth.
 ```
 * again
 
-We use again when we say that an action is repeated.
+We use `again` when we say that an action is repeated.
 ``` 
-Let's play a game again
+Let's play a game again.
 ```
 * air
 
-Air is all around us. It's the gas that we breathe.
+`Air` is all around us. It's the gas that we breathe.
 ```
 From the ground to space there is a lot of air. 
 The air is fresh in the countryside.
@@ -55,94 +113,3 @@ I visit John first. I visit Sally after John.
 Then I come home.
 But I want to see them again.
 ```
-
-## 📖Lesson22 animal another answer any around
-
-* animal
-
-Animals are creatures with eyes feet and hair
-unlike plants they can move around
-scientists say that we are animals
-but when most people
-think about animals they think of dogs
-cats elephants and so on
-for example
-the elephant is a big animal
-or I like all kinds of animals
-next we have another
-we use another to talk about one more thing or person
-for example he eats another candy
-or can I have another please
-an answer is a reply to a question
-so if someone asks you a question
-you should answer it even if your answer is
-I don't know okay for example
-they want to answer the question
-or
-I don't know the answer
-we use any in questions or
-when we talk about several things in a negative way
-for example
-she doesn't like any sport
-or do you want any milk
-finally we have a round
-we use this word to talk about where the action
-is taking place
-for example the children run around the tree
-or there are many birds around the lake
-okay those are our words for today
-now it's time for practice and repeat so let's practice
-repeat after me
-animal the elephant is a big animal
-all right good
-another he eats another candy
-okay
-answer they want to answer the question
-okay
-any
-she doesn't like any sport
-okay
-around the children run around the tree
-all right very good
-now it's time for review so let's read some sentences
-but wait words are missing again
-can we think of the missing words
-for example
-she doesn't like beep sport
-hmm what word can we use
-well our study words are
-animal
-another
-answer
-annie
-around
-which one can we use
-yes we can use annie
-she doesn't like any sport
-let's move on
-he eats beep candy hmm
-he eats another candy
-next they want to beep the question hmm
-ah they want to answer the question
-all right
-next the elephant is a big beep
-ah the elephant is a big animal
-last one
-the children run peep the tree hmm
-ah the children run around
-the tree okay very good job
-sight words story
-sight words story
-let's read the sight word story together
-are you ready
-let's begin
-paul has a question
-can you answer it
-what animal has a really big mouth
-another clue is that it lives in rivers
-it doesn't like any people to get around it
-that's right it is a hippopotamus
-okay that's our story for today
-I hope you enjoyed it
-and thank you for studying with me
-we'll see you next time bye bye now
