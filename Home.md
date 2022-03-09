@@ -18,6 +18,7 @@
 ***
 
 * 个人总结音标wiki https://github.com/kepuna/EnglishStudy/wiki/Pronunciation
+* 记录有多个发音的字母 https://github.com/kepuna/EnglishStudy/wiki/%E8%AE%B0%E5%BD%95%E6%9C%89%E5%A4%9A%E4%B8%AA%E5%8F%91%E9%9F%B3%E7%9A%84%E5%AD%97%E6%AF%8D
 * AlexTomas 美音短文跟读系列wiki https://github.com/kepuna/EnglishStudy/wiki/Shadow-English
 * Sight Words Level1 page https://github.com/kepuna/EnglishStudy/wiki/Sight-Words-Level1
 * Sight Words Level2 page https://github.com/kepuna/EnglishStudy/wiki/Sight-Words-Level2
