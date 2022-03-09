@@ -22,17 +22,15 @@ improvement  /ɪm'prʊvmənt/
 ```
 ## 📖 A new public facility
 
-In my hometown, in the last couple of years somebody bought some old warehouses and turned then into a huge entertainment center. It's a really big place: they've got bowling, indoor soccer, roller skating, and laser tag, probably even more. To be honest, I think it's actually in kind of a strange location, because it's pretty far from downtown and you can't really reach it by public transportation. But it's been crowded every time I've been there, so I suppose they do good business anyway.
+In my hometown, in the last couple of years somebody bought some old warehouses and turned them into a huge entertainment center. It's a really big place: they've got bowling, indoor soccer, roller skating, and laser tag, probably even more. To be honest, I think it's actually in kind of a strange location, because it's pretty far from downtown and you can't really reach it by public transportation. But it's been crowded every time I've been there, so I suppose they do good business anyway.
 
 ```
 bought /bɔt/
 entertainment /'ɛntɚ'tenmənt/
-n. 款待, 请客
-娱乐, 文娱节目, 表演会
+n. 款待, 请客; 娱乐, 文娱节目, 表演会
 
 center /sɛntɚ/
-warehouses /wɛrhaʊs/
-n. 仓库, 货栈
+warehouses /wɛrhaʊs/ n. 仓库, 货栈
 
 bowling /bolɪŋ/
 n. 滚木球戏；保龄球戏
