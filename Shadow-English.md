@@ -1,24 +1,18 @@
-## 📖 A Public Place that Needs Improvement
-
-I’ve always thought that the public library in my hometown could be improved a little. It‘s a nice space with a good selection of books, but, for instance, there's only a few public computers, and they're pretty old. Some newer libraries have 3D printers, cameras, or musical instruments for people to rent, but our library doesn't have anything like that. If our library had more public funding, maybe they could make more improvements.
-
+## 📖 Jackie Chan
+Jackie Chan began studying martial arts and acrobatics at age seven. People thought he would be the next Bruce Lee in Hong Kong, but he instead developed his own style of martial arts mixed with comedy. He became a huge star throughout Asia and went on to have hits in the United States as well. His first "kung fu comedy" came out in 1978, and he became increasingly successful in the 1980s and beyond. His first English film, called Rush Hour, was released in the United States in 1998.
 ```
-musical mjuzɪkl
-adj. 音乐的；悦耳的
-n. 音乐片
+martial/'mɑrʃəl/ adj. 战争的；军事的；尚武的
+instead/ɪn'stɛd/ adv. 代替; 顶替 
+increasingly/ɪn'krisɪŋli/ adv. 日益, 越来越多地
+```
 
-musical instrument 乐器
-instrument /ɪnstrəmənt/
-1. n. 器具, 仪器
-2. 乐器
-3. 被外界所利用的人[物], 傀儡
-4. 正式的文件, 文书
 
-public funding 公共资助; 公共资金; 公共基金;
+## 📖 A friend's success
 
-improvement  /ɪm'prʊvmənt/
-1. n. 增加或修改
-2. 改进, 改善, 改良
+I’m gonna tell you about a friend of mine named Jon. I’ve known Jon for a long time, and he’s always been the type of person to apply himself and work hard. He was an accounting major in college. In the US, there are four main accounting firms. And it’s considered a big deal if you get an internship at one of these firms while you’re in college. Now, Jon got internships at all four of these firms, which totally blew everyone away. I’ve always been very proud of Jon’s success because he’s inspired me to work really hard for the things that I want, and he’s shown that if you manage your time well and you think about good professional connections, you can get anywhere.
+```
+internship /'ɪntɝnʃɪp/ n. 〈美〉实习医师,实习医师期
+inspired /ɪn'spaɪrd/ adj. 有灵感的；官方授意的 v. 鼓舞；激发（inspire的过去分词）
 ```
 ## 📖 A new public facility
 
@@ -49,6 +43,30 @@ suppose /sə'poz/
 2. 假定，假设
 3. conj. 如果
 ```
+
+## 📖 A Public Place that Needs Improvement
+
+I’ve always thought that the public library in my hometown could be improved a little. It‘s a nice space with a good selection of books, but, for instance, there's only a few public computers, and they're pretty old. Some newer libraries have 3D printers, cameras, or musical instruments for people to rent, but our library doesn't have anything like that. If our library had more public funding, maybe they could make more improvements.
+
+```
+musical mjuzɪkl
+adj. 音乐的；悦耳的
+n. 音乐片
+
+musical instrument 乐器
+instrument /ɪnstrəmənt/
+1. n. 器具, 仪器
+2. 乐器
+3. 被外界所利用的人[物], 傀儡
+4. 正式的文件, 文书
+
+public funding 公共资助; 公共资金; 公共基金;
+
+improvement  /ɪm'prʊvmənt/
+1. n. 增加或修改
+2. 改进, 改善, 改良
+```
+
 ## 📖 My Grandfather
 
 My grandfather was a painter.
