@@ -13,7 +13,7 @@
 * AlexTomas 美音短文跟读系列 https://www.bilibili.com/video/BV1SX4y157xB?p=1
 
 ➡️ 词汇(Vocabulary)
-* 常见词汇Level(1-6级) https://www.bilibili.com/video/BV1954y1y72F?p=1
+* Sight Words https://www.bilibili.com/video/BV1954y1y72F?p=1
 
 ***
 
