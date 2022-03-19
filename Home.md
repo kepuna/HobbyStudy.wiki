@@ -30,8 +30,8 @@
 ➡️ 口语(Spoken)
 
 * 日常口语Top词汇(88集全) https://www.bilibili.com/video/BV1YE411B75z?spm_id_from=333.788.top_right_bar_window_history.content.click
-* 生活情景英语系列(40集) https://www.bilibili.com/video/BV1hq4y1L7d1?spm_id_from=333.788.top_right_bar_window_history.content.click
 * 外企上班族必备商务英语(40集) https://www.bilibili.com/video/BV1PL4y1v7fd?spm_id_from=333.788.top_right_bar_window_history.content.click
+* 生活情景英语系列(40集) https://www.bilibili.com/video/BV1hq4y1L7d1?spm_id_from=333.788.top_right_bar_window_history.content.click
 
 学习完上面的口语后，可以通过下面的资料复习下发音，学习下英语中的一些发音技巧，顺便可以练习听力，把听不懂的词汇记录下来.
 
@@ -74,7 +74,7 @@ https://github.com/kepuna/EnglishStudy/wiki/%E8%8B%B1%E8%AF%AD%E4%BB%8E%E5%8F%A5
 
 ➡️ 强化跟读练习(Shadow)
 
-* 跟读素材 Real-Life_Korean_Conversations https://www.bilibili.com/video/BV1uT4y1m75w?p=2&spm_id_from=333.880.my_history.page.click
+* 跟读素材 Real-Life_Korean_Conversations-beginner https://www.bilibili.com/video/BV1uT4y1m75w?p=2&spm_id_from=333.880.my_history.page.click
 * 跟读素材 Easy_Korean_Reading https://www.bilibili.com/video/BV12q4y1q7aW?spm_id_from=333.1007.top_right_bar_window_history.content.click
 * 韩国新闻跟读练习01 https://www.bilibili.com/video/BV1mR4y1n7NL?spm_id_from=333.788.top_right_bar_window_history.content.click
 * 韩国新闻跟读练习02 https://www.bilibili.com/video/BV1Xq4y1V7fz?spm_id_from=333.788.top_right_bar_window_history.content.click
