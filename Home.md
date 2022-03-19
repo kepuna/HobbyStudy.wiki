@@ -1,7 +1,7 @@
 
 ## ✅ 英语学习整理
 
-### 第一阶段：入门
+### 第一阶段：初级入门
 
 学习完第一阶段的目标是可以进行简单的对话。
 
@@ -23,7 +23,7 @@
 * Sight Words Level1 page https://github.com/kepuna/EnglishStudy/wiki/Sight-Words-Level1
 * Sight Words Level2 page https://github.com/kepuna/EnglishStudy/wiki/Sight-Words-Level2
 
-### 第二阶段：专项练习
+### 第二阶段：中级进阶专项练习
 
 这个阶段着重练习的是口语和听力，穿插着学习一些必要的语法知识。学习完这个阶段的目标是日常交流、聊天。
 
@@ -66,7 +66,7 @@ https://github.com/kepuna/EnglishStudy/wiki/%E8%8B%B1%E8%AF%AD%E4%BB%8E%E5%8F%A5
 
 ## ✅ 韩国语学习整理
 
-### 第一阶段：入门
+### 第一阶段：初级入门
 
 ➡️ 发音(Pronunciation)
 
@@ -74,24 +74,23 @@ https://github.com/kepuna/EnglishStudy/wiki/%E8%8B%B1%E8%AF%AD%E4%BB%8E%E5%8F%A5
 
 ➡️ 强化跟读练习(Shadow)
 
-* 韩语影子跟读素材 Easy_Korean_Reading https://www.bilibili.com/video/BV12q4y1q7aW?spm_id_from=333.1007.top_right_bar_window_history.content.click
+* 跟读素材 Real-Life_Korean_Conversations https://www.bilibili.com/video/BV1uT4y1m75w?p=2&spm_id_from=333.880.my_history.page.click
+* 跟读素材 Easy_Korean_Reading https://www.bilibili.com/video/BV12q4y1q7aW?spm_id_from=333.1007.top_right_bar_window_history.content.click
 * 韩国新闻跟读练习01 https://www.bilibili.com/video/BV1mR4y1n7NL?spm_id_from=333.788.top_right_bar_window_history.content.click
 * 韩国新闻跟读练习02 https://www.bilibili.com/video/BV1Xq4y1V7fz?spm_id_from=333.788.top_right_bar_window_history.content.click
 
 ➡️ 词汇(Vocabulary)
 * My_Daily_Routine_In_Korean日常词汇 https://www.bilibili.com/video/BV12Z4y1f71k?p=29
-* 生活中一些常见口语句子 https://space.bilibili.com/283802621/channel/seriesdetail?sid=1749172
 
-### 第二阶段：专项练习
+### 第二阶段：中级进阶专项练习
 
-这个阶段着重练习的是口语和听力，穿插着学习一些必要的语法知识。
+这个阶段着重练习的是口语和听力，通过韩国影视剧练口语，穿插着学习一些必要的语法知识。
 
 ➡️ 口语(Spoken)
 
-通过韩国影视剧练口语
-* 韩国动漫网剧 https://www.bilibili.com/video/BV11V411r77K?spm_id_from=333.788.top_right_bar_window_history.content.click
 * 鬼怪(中韩双语字幕) CUT 1 https://www.bilibili.com/video/BV18v411W7mB/?p=3&spm_id_from=pageDriver
 * 鬼怪(中韩双语字幕) CUT 2 https://www.bilibili.com/video/BV1554y1s7Ny/?p=2&spm_id_from=pageDriver
+* 韩国动漫网剧 https://www.bilibili.com/video/BV11V411r77K?spm_id_from=333.788.top_right_bar_window_history.content.click
 
 ➡️ 听力(Listen)
 
@@ -99,7 +98,8 @@ https://github.com/kepuna/EnglishStudy/wiki/%E8%8B%B1%E8%AF%AD%E4%BB%8E%E5%8F%A5
 * Youtube韩国播音员SoyoungAnnouncer发音教学  https://www.youtube.com/watch?v=7JQhNtBWwMo
 * 小姐姐SoyoungAnnouncer发音B站搬运版 https://www.bilibili.com/video/BV1WP4y177BZ?spm_id_from=333.1007.top_right_bar_window_history.content.click 
 
-* [改变世界的时间-15min 韩语演讲系列]韩语字幕 https://space.bilibili.com/436035591/channel/seriesdetail?sid=296310
+* [韩语字幕 sellev人物采访专辑] https://space.bilibili.com/436035591/channel/seriesdetail?sid=325125
+* [韩语字幕 改变世界的时间-15min] https://space.bilibili.com/436035591/channel/seriesdetail?sid=296310
 
 一个韩语介绍韩国电影的Youtube频道，有韩文字幕可以练习听力和口述，可关注持续学习...
 * 드림텔러(DreamTeller) https://www.youtube.com/channel/UCpCiIDf9UrfRqte55FHWlYQ
