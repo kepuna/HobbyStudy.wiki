@@ -1,4 +1,11 @@
 
+## 📖 Vacation
+
+When I was fourteen, my family and I went to Italy on vacation. I had a great time. Back then I didn’t have a phone, so I’d go to internet cafes and pay a couple of euros to send emails to my friends about the places I visited. I’d just gotten a nice new camera, and I ended up taking more than three thousand photos in just three weeks. After the trip, I compiled the photos and the stories into a little book as a souvenir.
+
+## 📖 Tidepool
+
+When I was about nine years old, my teacher loved taking us on field trips. She always worked extremely hard to make the trips exciting and educational. My favorite one was when we got up really early, like four or five o’clock in the morning, and drove to the coast to look at the tidepools by the ocean. When it’s that early, the water’s super low and you can see all kinds of animals living in the rocks. We spent about two hours there learning about everything that lived in those tidepools. I think that showed how dedicated my teacher was: to wake up so early just to show her students something special.
 
 
 
