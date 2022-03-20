@@ -12,6 +12,11 @@
 ➡️ 强化跟读练习(Shadow)
 * AlexTomas 美音短文跟读系列 https://www.bilibili.com/video/BV1SX4y157xB?p=1
 
+跟读练习完后，可以通过下面的资料复习下发音，学习下英语中的一些发音技巧，顺便可以练习听力，把听不懂的词汇记录下来.
+
+* Rachels 英语连读、语音语调教程 https://www.bilibili.com/video/BV1H3411k7Y1?spm_id_from=333.788.top_right_bar_window_history.content.click
+* Rachels 发音教程(注意口型) https://www.bilibili.com/video/BV1qF411p7oA?spm_id_from=333.1007.top_right_bar_window_history.content.click
+
 ➡️ 词汇(Vocabulary)
 * Sight Words https://www.bilibili.com/video/BV1954y1y72F?p=1
 
@@ -32,11 +37,6 @@
 * 日常口语Top词汇(88集全) https://www.bilibili.com/video/BV1YE411B75z?spm_id_from=333.788.top_right_bar_window_history.content.click
 * 外企上班族必备商务英语(40集) https://www.bilibili.com/video/BV1PL4y1v7fd?spm_id_from=333.788.top_right_bar_window_history.content.click
 * 生活情景英语系列(40集) https://www.bilibili.com/video/BV1hq4y1L7d1?spm_id_from=333.788.top_right_bar_window_history.content.click
-
-学习完上面的口语后，可以通过下面的资料复习下发音，学习下英语中的一些发音技巧，顺便可以练习听力，把听不懂的词汇记录下来.
-
-* Rachels 英语连读、语音语调教程 https://www.bilibili.com/video/BV1H3411k7Y1?spm_id_from=333.788.top_right_bar_window_history.content.click
-* Rachels 发音教程(注意口型) https://www.bilibili.com/video/BV1qF411p7oA?spm_id_from=333.1007.top_right_bar_window_history.content.click
 
 ➡️ 听力(Listen)
 * 每天一个英语听力小练习(107集) https://www.bilibili.com/video/BV1qv411a7m5?spm_id_from=333.788.top_right_bar_window_history.content.click
