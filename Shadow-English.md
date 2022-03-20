@@ -1,3 +1,62 @@
+
+## 📖 Stay up late
+
+**Situations when people are tired but have to stay awake**
+
+I think most people who force themselves to stay awake are high school or college students because they tend to have lots of work that they have to complete on their own time. If they can’t manage their time well, they might leave all their work until the last minute and they stay up all night finishing it. Most adults with regular jobs don’t have to make themselves stay up late, though. Usually, they can go home after work and do other things. An exception might be people who run small businesses or freelancers. They might have to stay up late to finish their workloads as well.
+
+## 📖 Small business
+
+I’ve always been interested in making videos. For that reason, I think it would be interesting to open a small video production company. I’d probably specialize in drone videos and stock footage since I could continue selling those videos over and over to different clients. I wouldn’t need a big team of people, probably only three or four employees. The real costs would be for travel and equipment. I’d probably need to invest a few hundred thousand dollars into the business before I could make a profit by selling the videos.
+
+## 📖 Public Transport
+
+The cost of public transport is definitely important. I believe that cities should subsidize public transport to make it as cheap as possible, or even free in some cases. 
+ If they do that, people without cars could easily get to the other side of town without worrying about the cost. That way they could get access to new 
+job opportunities or just spend money outside their own neighborhoods. Even people with cars might take public transport when it fits their schedules. That would be great for the environment.
+```
+cost /kɔst/ n. 价格，成本，费用
+believe /bɪ'liv/
+subsidize /'sʌbsə'daɪz/ vt. 给…津贴或补贴；资助或补助…
+opportunity /ˌɑpɚ'tunəti/ n. 机会, 时机
+spend /spɛnd/ vi. 花钱；用尽，耗尽 n. 预算
+neighborhoods /'nebɚ,hʊd/ n. 地区;某地区的人;与某处邻近的地区
+environment /ɪn'vaɪrənmənt/ n. 环境, 周围状况, 自然环境
+```
+
+## 📖 An online article
+
+The harder your laptop is working, the faster it’ll drain your battery. That’s why, when you’re away from a power source, you should close any programs in the background that you’re not actually using. 
+
+Even if you close everything else, the browser is a bigger battery drain than you might think. Resist the temptation to have dozen of browser tabs open at once, and your laptop’s battery will thank you. When you’re browsing, avoid video streaming sites. They demand a lot of battery, both because they keep the screen constantly active and because they require a decent amount of processing power.
+
+```
+drain/dren/
+vi. 排水；流干
+vt. 喝光，耗尽；使流出；排掉水
+n. 排水；消耗；下水道，排水管
+
+battery/'bætri/ n. 电池，蓄电池
+resist/rɪ'zɪst/
+vt. & vi. 使用武力阻止(某事)发生[取得成功]；抵抗；对抗
+vt. 不受(某事物的)损害[影响]；抗；耐
+不屈从(某事物或某人)；经得住
+
+dozen/'dʌzn/ n. 十二个，一打 adj. 一打的
+demand/dɪ'mænd/ vt. 要求;需要; 想要知道, 查问 n. 要求, 所需求之物; 需求, 需要
+constantly/'kɑnstəntli/ adv. 不断地;时常地
+decent/'disnt/ adj. 得体的；正派的；相当好的
+```
+## 📖 What‘s your major?
+
+* What subject do you study？
+* What‘s your major？
+```
+I‘m an English major.
+I‘m a business major. 
+I‘m an engineering major.
+```
+
 ## 📖 Jackie Chan
 Jackie Chan began studying martial arts and acrobatics at age seven. People thought he would be the next Bruce Lee in Hong Kong, but he instead developed his own style of martial arts mixed with comedy. He became a huge star throughout Asia and went on to have hits in the United States as well. His first "kung fu comedy" came out in 1978, and he became increasingly successful in the 1980s and beyond. His first English film, called Rush Hour, was released in the United States in 1998.
 ```
@@ -6,6 +65,29 @@ instead/ɪn'stɛd/ adv. 代替; 顶替
 increasingly/ɪn'krisɪŋli/ adv. 日益, 越来越多地
 ```
 
+## 📖 My Grandfather
+
+My grandfather was a painter.
+He painted as a hobby, and he eventually got so good at it that he was hired to do enormous paintings for different businesses around the state.
+The paintings were huge - about thirty feet long by ten feet tall.
+I think most of his paintings were of the ocean or of small towns near the sea.
+It usually took him a couple of months to do each painting.
+I think he did that job for more than thirty years, but he`d already retired by the time I was born.
+
+**Vocabulary /vǝ'kæbjǝlɛri/**
+```
+painter /'pentɚ/
+hobby /'hɑbi/
+eventually /ɪ'vɛntʃuǝli/ adv. 最后，终于
+hired/haird/ v. 租用；雇用（hire的过去式及过去分词形式）
+enormous /ɪ'nɔrmǝs/ adj. 巨大的，极大的，庞大的
+feet /fit/ foot的复数形式
+ten feet tall 十英尺高
+thirty feet long 三十英尺长
+towns /taʊns/
+took /tʊk/ take的过去式
+born /bɔrn/
+```
 
 ## 📖 A friend's success
 
@@ -65,42 +147,4 @@ public funding 公共资助; 公共资金; 公共基金;
 improvement  /ɪm'prʊvmənt/
 1. n. 增加或修改
 2. 改进, 改善, 改良
-```
-
-## 📖 My Grandfather
-
-My grandfather was a painter.
-He painted as a hobby, and he eventually got so good at it that he was hired to do enormous paintings for different businesses around the state.
-The paintings were huge - about thirty feet long by ten feet tall.
-I think most of his paintings were of the ocean or of small towns near the sea.
-It usually took him a couple of months to do each painting.
-I think he did that job for more than thirty years, but he`d already retired by the time I was born.
-
-**Vocabulary /vǝ'kæbjǝlɛri/**
-```
-painter /'pentɚ/
-hobby /'hɑbi/
-eventually /ɪ'vɛntʃuǝli/ adv. 最后，终于
-hired/haird/ v. 租用；雇用（hire的过去式及过去分词形式）
-enormous /ɪ'nɔrmǝs/ adj. 巨大的，极大的，庞大的
-feet /fit/ foot的复数形式
-ten feet tall 十英尺高
-thirty feet long 三十英尺长
-towns /taʊns/
-took /tʊk/ take的过去式
-born /bɔrn/
-```
-## 📖 Public Transport
-
-The cost of public transport is definitely important. I believe that cities should subsidize public transport to make it as cheap as possible, or even free in some cases. 
- If they do that, people without cars could easily get to the other side of town without worrying about the cost. That way they could get access to new 
-job opportunities or just spend money outside their own neighborhoods. Even people with cars might take public transport when it fits their schedules. That would be great for the environment.
-```
-cost /kɔst/ n. 价格，成本，费用
-believe /bɪ'liv/
-subsidize /'sʌbsə'daɪz/ vt. 给…津贴或补贴；资助或补助…
-opportunity /ˌɑpɚ'tunəti/ n. 机会, 时机
-spend /spɛnd/ vi. 花钱；用尽，耗尽 n. 预算
-neighborhoods /'nebɚ,hʊd/ n. 地区;某地区的人;与某处邻近的地区
-environment /ɪn'vaɪrənmənt/ n. 环境, 周围状况, 自然环境
 ```
