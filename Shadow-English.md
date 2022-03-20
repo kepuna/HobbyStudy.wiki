@@ -1,3 +1,6 @@
+## 📖 Family member 
+
+Well, when I was young, of course, I spent a lot of time with my parents, When I was about four or five, though, I met my cousin Ben for the first time at a family reunion and we became best friends really quickly. Later on, he moved closer to me and we started hanging out a lot more. We went to the same high school, and I used to bike to school early in the morning to meet him before class. These days we both have jobs in town, but we still keep in touch and hang out with each other when we’re free.
 
 ## 📖 Vacation
 
