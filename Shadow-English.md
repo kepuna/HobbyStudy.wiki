@@ -1,4 +1,20 @@
 
+
+
+
+
+
+
+
+## 📖 Sunscreen
+
+Hi, are you looking for sunscreens?
+Great. I can recommend this one right here. It’s waterproof, and it’s also designed for sensitive skin. Usually you’ll just have to apply it in the morning before you go out. Or if you’re looking for something cheaper,  you can try this one. It’s also waterproof, but it’s a little bit oilier, and you might need to put it on twice during the day. Both are SPF 45, and both are on sale for ten percent off.
+
+## 📖 Backpack
+
+I’d like to get a new backpack. The one I have is a couple years old, and right now the strap is broken. I prefer a small and light bag that I can wear while I’m biking. I don’t need many pockets, but I’d like to be able to fit my laptop and my lunch in  it when I go to work. I also don’t need a very stylish one with lots of logos.  Just a simple one is enough for me.
+
 ## 📖 Stay up late
 
 **Situations when people are tired but have to stay awake**
