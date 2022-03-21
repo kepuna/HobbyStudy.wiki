@@ -11,9 +11,6 @@ When I was fourteen, my family and I went to Italy on vacation. I had a great ti
 When I was about nine years old, my teacher loved taking us on field trips. She always worked extremely hard to make the trips exciting and educational. My favorite one was when we got up really early, like four or five o’clock in the morning, and drove to the coast to look at the tidepools by the ocean. When it’s that early, the water’s super low and you can see all kinds of animals living in the rocks. We spent about two hours there learning about everything that lived in those tidepools. I think that showed how dedicated my teacher was: to wake up so early just to show her students something special.
 
 
-
-
-
 ## 📖 Ted Talk 
 
 Everyone, please think of your biggest personal goal. For real — you can take a second. You’ve got to feel this to learn it. Take a few seconds and think of your personal biggest goal, okay? Imagine deciding right now that you’re going to do it. Imagine telling someone that you meet today what you’re going to do. Imagine their congratulations and their high image of you. Doesn’t it feel good to say it out loud? Don’t you feel one step closer already, like it’s already becoming part of our identity?
@@ -30,9 +27,6 @@ Gones like this: A hundred and sixty-three(163) people across four separate test
 So if this is true, what can we do? Well, you could resist the temptation to announce your goal. You can delay the gratification that the social acknowledgment brings, and you can understand that your mind mistakes the talking for the doing. But if you do need to talk about something, you can state it in a way that gives you no satisfaction, such as, “I really want to run this marathon, so I need to train five times a week and kick my ass if I don’t, okay?” 
 
 So audience, next time you’re tempted to tell someone your goal, what will you say? Exactly! Well done.
-
-
-
 
 ## 📖 Sunscreen
 
@@ -95,6 +89,7 @@ decent/'disnt/ adj. 得体的；正派的；相当好的
 
 * What subject do you study？
 * What‘s your major？
+
 ```
 I‘m an English major.
 I‘m a business major. 
@@ -103,6 +98,7 @@ I‘m an engineering major.
 
 ## 📖 Jackie Chan
 Jackie Chan began studying martial arts and acrobatics at age seven. People thought he would be the next Bruce Lee in Hong Kong, but he instead developed his own style of martial arts mixed with comedy. He became a huge star throughout Asia and went on to have hits in the United States as well. His first "kung fu comedy" came out in 1978, and he became increasingly successful in the 1980s and beyond. His first English film, called Rush Hour, was released in the United States in 1998.
+
 ```
 martial/'mɑrʃəl/ adj. 战争的；军事的；尚武的
 instead/ɪn'stɛd/ adv. 代替; 顶替 
