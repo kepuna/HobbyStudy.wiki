@@ -1,4 +1,6 @@
 
+* Sight Words https://www.bilibili.com/video/BV1954y1y72F?p=1
+
 ## 📖 Lesson33 over page picture place play
 
 * over
