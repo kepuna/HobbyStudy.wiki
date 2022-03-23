@@ -1,5 +1,5 @@
 
-* 👇 AlexTomas 美音短文跟读系列wiki https://github.com/kepuna/EnglishStudy/wiki/Shadow-English
+* 👇 AlexTomas 美音短文跟读系列 https://www.bilibili.com/video/BV1SX4y157xB?p=1
 
 ## 📖 Family member 
 
