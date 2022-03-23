@@ -8,6 +8,9 @@
 个人喜欢美式发音，主要学习美式发音
 ![image.png](https://upload-images.jianshu.io/upload_images/2470124-5eee69f59f1a908a.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
+* 音标 `/ɪ/，/ə/`  英语中使用频率最高的两个音，也是不容易发的两个音;`/ɛ/，/æ/，/ʊ/，/u/`  不容易区分发音的几个音
+* 赖世雄老师美音教学系列 https://www.bilibili.com/video/BV13f4y1u7kE?p=1
+
 ## 一、元音
 
 ### 1.1 单元音
