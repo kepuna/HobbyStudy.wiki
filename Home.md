@@ -24,6 +24,13 @@
 
 ➡️ 口语(Spoken) 
 
+★ New.method.learning.english （A.J.HOGE ）
+
+* LEVEL 1．＝Flow.English　中的编号为１．
+* LEVEL 2．＝Flow.English　中的编号为２．
+* LEVEL 3．为高级课程．难度大一点，每课的生词量都大．
+* LEVEL 4．为电影片段，成语多．
+
 下面是两个学习英文不错的Youtube频道，可关注持续学习...
 
 * C’s English Corner 英文角落 https://www.youtube.com/channel/UCDHFwAm3jNzA1jyL8_Fb25w
