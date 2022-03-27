@@ -1,4 +1,77 @@
 
+## 17 어떤 영화 좋아해요?(What kind of movie do you like?)
+**Cultural Tip**
+
+A typical date in Korea includes going to see a movie, but a movie date can feel different since most people genuinely enjoy seeing a movie. In fact, people love going to the movies so much that the most popular movie of the year will often draw in 10 million or more viewers, which is about a quarter of the Korean population. The price of a ticket will vary as there are multiple options to consider (which theater, 3D, 4D, Standard, Lounge Seating, VIP, etc.), but the average price is about 10,000KRW.
+
+```
+정석: 민아 씨, 어떤 영화 좋아해요?
+Min-a, what kind of movie do you like?
+민아: 저는 액션 영화 좋아해요. 
+I like action movies.
+정석: 저도 액션 영화 정말 좋아해요. 
+I really like action movies, too.
+민아: 재미있는 액션 영화 하나 개봉했어요. 우리 그거 볼래요?
+An interesting action movie was released. Do you want to watch
+that?
+정석: 네. 좋아요. 그럼 제가 지금 예매할게요.
+Yes. Sounds good. Then, I will reserve the tickets now.
+민아: 네. 고마워요. Ok, thank you.
+정석: 그럼 영화 보기 전에 밥 먹을까요?
+Then, shall we eat before watching the movie?
+민아: 네. 뭐 먹을까요? 정석 씨 좋아하는 삼겹살 먹을까요?
+Ok. What shall we eat? Shall we eat pork belly, which you like?
+정석: 삼겹살 먹고 싶은데 냄새날 것 같아요.
+I want to eat pork belly, but I think we might smell bad.
+민아: 아, 그럼 뭐 먹을까요?
+Oh, then what shall we eat?
+정석: 햄버거 어때요?
+How about hamburgers?
+민아: 좋아요. 햄버거 먹으러 가요. Alright. 
+Let’s go eat hamburgers.
+
+개봉하다 = to be released
+예매하다 = to reserve
+삼겹살 =  pork belly
+```
+
+## 16 취미가 뭐예요?(What is your hobby?)
+**Cultural Tip**
+
+Blind dates are fairly common in Korea due to the societal norm to keep to oneself and not strike up a conversation with a stranger. People in their early 20s may go on a blind date to find a boy/girlfriend, but people who have already graduated from university tend to be a bit more serious about blind dates, so serious that they allow their close friends and relatives to set them up with someone as a marriage prospect.
+
+```
+인성: 선주 씨는 취미가 뭐예요? 
+Seonju, what is your hobby?
+
+선주: 저는 책 읽는 거 좋아해요. 
+I like reading books.
+
+취미 = hobby
+운동 = exercise, workout
+농구 = basketball
+```
+
+## 15 이 책은 지금 없어요.(We don’t have this book now.)
+**Cultural Tip**
+
+Online bookstores in Korea, which usually offered big discounts on new books, were growing in popularity until the government introduced a new “book price control system” in 2014. The new system restricts the discount rate of new books to a maximum of 10 percent of the cover price. As a result, more people started to buy secondhand books. To meet the increase in demand, online booksellers have begun opening up secondhand bookstores in busy areas in Korea.
+
+```
+손님: 이책언제살수있어요? 
+When can I buy this book?
+점원: 다음 주에 다시 오세요. 
+Come again next week.
+손님: 다음주에는책을살수있어요? 
+Can I buy the book next week?
+점원: 그럴 것 같아요. I think so.
+손님: 확실하지 않아요? You are not sure?
+점원: 네. 확실하지 않아요. Right. I’m not sure.
+
+서점 = bookstore
+확실하다 = to be sure
+```
+
 ## 14 영수증 여기 있습니다.(Here is your receipt.)
 **Cultural Tip**
 
