@@ -64,8 +64,7 @@ https://github.com/kepuna/EnglishStudy/wiki/%E8%8B%B1%E8%AF%AD%E4%BB%8E%E5%8F%A5
 
 ➡️ 口语(Spoken)
 * Real-Life_Korean_Conversations-中级
-* 鬼怪(中韩双语字幕) CUT 1 https://www.bilibili.com/video/BV18v411W7mB/?p=3&spm_id_from=pageDriver
-* 鬼怪(中韩双语字幕) CUT 2 https://www.bilibili.com/video/BV1554y1s7Ny/?p=2&spm_id_from=pageDriver
+* 鬼怪片段(中韩双语字幕) https://github.com/kepuna/EnglishStudy/wiki/%E9%AC%BC%E6%80%AA%E5%BD%B1%E8%A7%86%E7%89%87%E6%AE%B5
 * 韩国动漫网剧 https://www.bilibili.com/video/BV11V411r77K?spm_id_from=333.788.top_right_bar_window_history.content.click
 
 ➡️ 听力(Listen)
