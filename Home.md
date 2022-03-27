@@ -61,9 +61,10 @@ https://github.com/kepuna/EnglishStudy/wiki/%E8%8B%B1%E8%AF%AD%E4%BB%8E%E5%8F%A5
 
 ➡️ 发音(Pronunciation)
 * 发音总结 https://github.com/kepuna/EnglishStudy/wiki/%EB%B0%9C%EC%9D%8C
-* 强化练习资料 Real-Life_Korean_Conversations-beginner https://github.com/kepuna/EnglishStudy/wiki/Real-Life_Korean_Conversations-beginner
 
 ➡️ 强化跟读练习(Shadow)
+
+* 强化练习资料 Real-Life_Korean_Conversations-beginner https://github.com/kepuna/EnglishStudy/wiki/Real-Life_Korean_Conversations-beginner
 * 跟读素材 Easy_Korean_Reading https://www.bilibili.com/video/BV12q4y1q7aW?spm_id_from=333.1007.top_right_bar_window_history.content.click
 
 ➡️ 词汇(Vocabulary)
