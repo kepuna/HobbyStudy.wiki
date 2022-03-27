@@ -16,6 +16,8 @@
 ➡️ 词汇(Vocabulary)
 * Sight Words Level1 page https://github.com/kepuna/EnglishStudy/wiki/Sight-Words-Level1
 * Sight Words Level2 page https://github.com/kepuna/EnglishStudy/wiki/Sight-Words-Level2
+* 日常口语中Native Speaker常用词汇 https://github.com/kepuna/EnglishStudy/wiki/%E8%8B%B1%E8%AF%AD%E5%8F%A3%E8%AF%AD%E6%97%A5%E5%B8%B8Top%E8%AF%8D%E6%B1%87
+* 外企必备商务词汇 https://github.com/kepuna/EnglishStudy/wiki/%E5%A4%96%E4%BC%81%E5%BF%85%E5%A4%87%E5%95%86%E5%8A%A1%E8%8B%B1%E8%AF%AD%E8%AF%8D%E6%B1%87
 
 跟读练习完后，可以通过下面的资料复习下发音，学习下英语中的一些发音技巧，顺便可以练习听力，把听不懂的词汇记录下来.
 
@@ -25,8 +27,6 @@
 
 ➡️ 口语(Spoken)
 
-* 日常口语Top词汇(88集全) https://www.bilibili.com/video/BV1YE411B75z?spm_id_from=333.788.top_right_bar_window_history.content.click
-* 外企上班族必备商务英语(40集) https://www.bilibili.com/video/BV1PL4y1v7fd?spm_id_from=333.788.top_right_bar_window_history.content.click
 * 生活情景英语系列(40集) https://www.bilibili.com/video/BV1hq4y1L7d1?spm_id_from=333.788.top_right_bar_window_history.content.click
 
 ➡️ 听力(Listen)
