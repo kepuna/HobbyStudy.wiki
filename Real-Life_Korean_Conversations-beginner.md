@@ -1,4 +1,203 @@
 
+## 14 영수증 여기 있습니다.(Here is your receipt.)
+**Cultural Tip**
+
+You will see a multitude of cosmetic stores while walking down the street in Korea. Most stores have good quality and affordable products. In addition to cosmetic stores, there are also drugstores. Drugstores carry affordable cosmetics and skincare products from Korea as well as other countries, such as Japan, France, or Germany. If you are looking to purchase more luxury or high-end brands of cosmetics or skincare products, visit a department store.
+
+```
+손님: 토너하고 로션 추천해 주세요.
+Please recommend a toner and a lotion.
+점원: 네. 피부가 지성이세요? 건성이세요? Ok. Do you have oily or dry skin?
+손님: 건성이에요.
+I have dry skin.
+점원: 그럼 이거 써 보세요. 촉촉한 로션이에요. Then try using this. It’s a moisturizer.
+손님: 고맙습니다. 이거 세 개 주세요.
+Thank you. Please give me three of these.
+점원: 두 개밖에 없어요. 다 떨어졌어요.
+We only have two. We ran out of the rest.
+손님: 아, 그래요? 그럼 두 개만 주세요. Oh, really? Then, just give me two.
+점원: 네. 삼만 원입니다. Ok. It’s 30,000 won.
+손님: 여기요. Here.
+점원: 삼만 원 받았습니다. 포인트 적립해 드릴까요?
+I’ve received 30,000 won. Shall I add points to your points account?
+손님: 아니요, 괜찮아요. No, it’s ok.
+점원: 네, 영수증 여기 있습니다. 감사합니다. Ok. Here is your receipt. Thank you.
+
+토너 = toner
+로션 = lotion
+추천하다 = to recommend
+피부 = skin
+지성 = oily skin
+건성 = dry skin
+촉촉하다 = to be moist
+떨어지다 = to run out of something
+포인트 = mileage, point
+적립하다 = to accumulate
+영수증 = receipt
+```
+
+## 13 이 침대 얼마예요?(How much is this bed?)
+**Cultural Tip**
+
+Sleeping on a bed only became a common practice in Korea during the 1990s. Older generations of Koreans still find it comfortable to sleep on the heated floor, known as 온 돌 (on-dol). For that reason, many middle-aged Korean people often buy a stone or soil bed with a hard surface (no mattress) that can be heated, just like a traditional Korean floor.
+
+```
+손님: 이 침대 얼마예요? How much is this bed?
+점원: 이건 오백만 원이에요. It’s 5 million won.
+손님: 비싸네요. 더 싼 거 있어요?
+It’s expensive. Do you have something cheaper?
+점원: 네. 있어요. 그럼 이건 어떠세요?
+Yes, we do. Then, how about this one?
+손님: 이건 그것보다 사이즈가 좀 작네요. 가격이 더 싸요? This one is a little smaller than that one. Is it cheaper?
+점원: 네. 아주 싸요. 사백구십만 원이에요.
+Yes, it’s very cheap. It’s 4 million, 9 hundred thousand won.
+손님: 별로안싸네요.세일안해요?
+It’s not that cheap. Is there no sale?
+점원: 지금은 세일 안 해요.
+We are not having a sale yet.
+손님: 언제 세일해요?
+When are you having a sale?
+점원: 아직은 계획이 없어요. 세일하면 연락드릴게요.
+We don’t have any plans yet. I will let you know when we do.
+손님: 네. 침대 배달해 주세요?
+Yes. Do you deliver your beds?
+점원: 네. 배달해 드려요. Yes, we deliver them.
+```
+
+## 12 카메라 사고 싶어요.(I want to buy a camera.)
+**Cultural Tip**
+
+There is a growing trend in Korea to buy electronics online, since there is usually a seller who offers an item for a cheaper price than in a store. Buying electronics via TV home shopping is also quite common since many electronics companies make cheaper products exclusively for home shopping channels.
+
+```
+점원: 어떤 거 찾으세요?
+What kind of thing are you looking for?
+소율: 카메라 찾고 있어요.
+I am looking for a camera.
+점원: 어떤 카메라 사고 싶으세요?
+What kind of camera do you want to buy?
+소율: 작고 귀여운 카메라 사고 싶어요.
+I want to buy a small and cute camera.
+점원: 이건 어때요? How about this?
+소율: 좋아요. 가벼워요. It’s good. It’s light.
+점원: 이것도 작고 가벼워요. 가격도 싸요.
+This one is also small and light. It’s cheap, too.
+소율: 이것보다 아까 그게 더 좋아요.
+I like the one I saw earlier more than this one.
+점원: 그럼 그걸로 드릴까요?
+Then, shall I give you that one?
+소율: 조금 깎아 주세요.
+Give me a small discount, please.
+점원: 삼만 원 깎아 드릴게요.
+I will give you a 30,000 won discount.
+소율: 더 깎아 주시면 살게요.
+If you lower the price a little more, I will buy it.
+```
+
+## 11 이거 살게요.(I will buy this.)
+**Cultural Tip**
+
+If you need speedy shoe repair in Korea, it is best to visit one of the tiny shoe repair shops on the street rather than leaving/sending your shoes off to the brand’s repair service. Some brands offer free repair service for their shoes, but it typically takes 1-2 weeks to get them back.
+
+```
+미선: 와! 이 구두 예쁘다. 그런데 이 구두 다른 색깔은 없어요? 
+Wow! These shoes are pretty. But are there no other
+colors for these shoes?
+점원: 네. 이 색깔밖에 없어요. 
+Yes. Only this color.
+미선: 이거 신어 봐도 돼요? 
+May I try them on?
+점원: 네. 신어 보세요. 사이즈가 어떻게 되세요? 
+Yes, please try them on. What is your size?
+미선: 230mm요. 230mm.
+점원: 아, 230mm는 없어요.
+Oh, we don’t have 230mm.
+미선: 그럼 235mm는 있어요? 
+Then do you have 235mm?
+점원: 네. 있어요. 잠시만요.
+Yes, we do. Wait a moment.
+미선: 조금 커요. 그래도 마음에 들어요. 이거 살게요.
+They are a bit big. But I still like them.
+I’ll buy them.
+```
+
+## 10 더 큰 거 있어요? (Do you have something bigger?)
+**Cultural Tip**
+
+At some small independent clothing stores in Korea, often times you are not allowed to try on clothes before you make a purchase, especially with t-shirts. This is usually because the neck part could get stretched, or your makeup or sweat could wipe off on the t-shirt.
+
+```
+상미: 이거 다른 색깔은 없나요? 
+Do you have any other colors?
+점원: 이건 검은색이랑 빨간색밖에 없어요. 
+This one only comes in black and red.
+상미: 이거입어볼수있어요? 
+Can I try it on?
+점원: 네. 입어 보세요. 
+Yes, please try it on.
+상미: 사이즈가 작아요. 더 큰 거 있어요?
+It’s too small. Do you have something bigger?
+점원: 네, 어떤 사이즈요? 
+Yes. What size?
+상미: 허리 27사이즈요. 
+Waist size 27.
+```
+
+## 09 얼마예요? (How much is it?)
+**Cultural Tip**
+
+In Korea, fruits and vegetables are typically purchased at one of three places: a street market, small grocery shop, or big supermarket. Since street markets are slowly disappearing, people usually go to a small grocery store nearby or a big supermarket to do their grocery shopping. It is common to see people haggling for the price of produce at most places except big supermarkets.
+
+```
+수지: 아저씨, 양파 어디 있어요?
+Sir, where are the onions?
+상인: 양파 여기 있어요. 
+The onions are here.
+수지: 얼마예요?
+How much are they?
+상인: 네 개에 삼천 원이에요. 
+It’s 3,000 won for four.
+```
+## 08 아침에 깨워 주세요. (Please wake me up in the morning.)
+**Cultural Tip**
+
+Since mountains cover almost 70 percent of Korea, many people enjoy hiking as a hobby, especially healthy middle-aged people who have some spare time. Hiking is not as popular with people in their 20-30s, but some bosses like to take their employees on a hike. If you work in Korea and your boss tells you that you are going hiking, Korean work culture makes it difficult to say “no” to your boss, so you just have to join the outing.
+
+```
+철수: 엄마! 저 내일 여섯 시에 깨워 주세요.
+Mom! Please wake me up at 6 o’clock tomorrow.
+엄마: 아침 여섯 시?
+6 o’clock in the morning?
+철수: 네. 아침 여섯 시에 일어나야 돼요.
+Yes. I need to wake up at 6 o’clock in the morning.
+엄마: 왜 그렇게 일찍? Why so early?
+철수: 내일 아침에 등산 갈 거예요.
+I will go hiking up the mountain tomorrow morning.
+엄마: 내일 너무 추워서 힘들 거야.
+It will be difficult because it will be very cold tomorrow.
+철수: 괜찮아요. 할 수 있어요. It’s ok. I can do it.
+```
+
+## 07 오늘 집에 언제 들어와? (When are you coming home today?)
+**Cultural Tip**
+
+In Korea, it is common for unmarried adults to live with their parents. If a person is not yet married and lives by themself, it is typically because their parents live far away from their office or school.
+
+```
+엄마: 오늘 집에 언제 들어와?
+When are you coming home today?
+은비: 늦게 올 거예요.
+I will come home late.
+엄마: 어제보다 더 늦게 올 거야?
+Will you come home later than yesterday?
+은비: 아직 몰라요.
+I don’t know yet.
+엄마: 12시 전에 와.
+Come home before midnight.
+은비: 네. 노력해 볼게요. 
+Yeah. I will try.
+```
+
 ## 06 결혼 축하해!(Congratulations on your wedding!)
 
 **Cultural Tip**
