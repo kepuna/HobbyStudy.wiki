@@ -11,14 +11,14 @@
 
 ➡️ 强化跟读练习(Shadow)
 * AlexTomas 美音短文跟读系列 https://github.com/kepuna/EnglishStudy/wiki/Shadow-English
+* 
+ 英语发音规则、技巧总结 https://github.com/kepuna/EnglishStudy/wiki/%E8%8B%B1%E8%AF%AD%E5%8F%91%E9%9F%B3%E8%A7%84%E5%88%99%E3%80%81%E6%8A%80%E5%B7%A7%E6%80%BB%E7%BB%93
 
 ➡️ 词汇(Vocabulary)
 * Sight Words Level1 page https://github.com/kepuna/EnglishStudy/wiki/Sight-Words-Level1
 * Sight Words Level2 page https://github.com/kepuna/EnglishStudy/wiki/Sight-Words-Level2
 
 跟读练习完后，可以通过下面的资料复习下发音，学习下英语中的一些发音技巧，顺便可以练习听力，把听不懂的词汇记录下来.
-
-* Rachels 英语连读、语音语调教程 https://www.bilibili.com/video/BV1H3411k7Y1?spm_id_from=333.788.top_right_bar_window_history.content.click
 
 ### 第二阶段：中级进阶专项练习
 
