@@ -1,4 +1,7 @@
 
+跟读素材 Real-Life_Korean_Conversations-beginner https://www.bilibili.com/video/BV1uT4y1m75w?p=2&spm_id_from=333.880.my_history.page.click
+
+
 ## 20 사귀기 싫어요.(I don’t want to date you.)
 **Cultural Tip**
 
