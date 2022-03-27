@@ -8,15 +8,12 @@
 ➡️ 发音(Pronunciation)
 * 音标总结 https://github.com/kepuna/EnglishStudy/wiki/Pronunciation
 * 记录有多个发音的字母 https://github.com/kepuna/EnglishStudy/wiki/%E8%AE%B0%E5%BD%95%E6%9C%89%E5%A4%9A%E4%B8%AA%E5%8F%91%E9%9F%B3%E7%9A%84%E5%AD%97%E6%AF%8D
-
-➡️ 强化跟读练习(Shadow)
-* AlexTomas 美音短文跟读系列 https://github.com/kepuna/EnglishStudy/wiki/Shadow-English
+* 【强化跟读练习】AlexTomas 美音短文跟读系列 https://github.com/kepuna/EnglishStudy/wiki/Shadow-English
 * 英语发音规则、技巧总结 https://github.com/kepuna/EnglishStudy/wiki/%E8%8B%B1%E8%AF%AD%E5%8F%91%E9%9F%B3%E8%A7%84%E5%88%99%E3%80%81%E6%8A%80%E5%B7%A7%E6%80%BB%E7%BB%93
 
 ➡️ 词汇(Vocabulary)
 * Sight Words Level1 page https://github.com/kepuna/EnglishStudy/wiki/Sight-Words-Level1
 * Sight Words Level2 page https://github.com/kepuna/EnglishStudy/wiki/Sight-Words-Level2
-* 日常口语中Native Speaker常用词汇 https://github.com/kepuna/EnglishStudy/wiki/%E8%8B%B1%E8%AF%AD%E5%8F%A3%E8%AF%AD%E6%97%A5%E5%B8%B8Top%E8%AF%8D%E6%B1%87
 * 外企必备商务词汇 https://github.com/kepuna/EnglishStudy/wiki/%E5%A4%96%E4%BC%81%E5%BF%85%E5%A4%87%E5%95%86%E5%8A%A1%E8%8B%B1%E8%AF%AD%E8%AF%8D%E6%B1%87
 
 跟读练习完后，可以通过下面的资料复习下发音，学习下英语中的一些发音技巧，顺便可以练习听力，把听不懂的词汇记录下来.
@@ -25,12 +22,7 @@
 
 这个阶段着重练习的是口语和听力，穿插着学习一些必要的语法知识。学习完这个阶段的目标是日常交流、聊天。
 
-➡️ 口语(Spoken)
-
-* 生活情景英语系列(40集) https://www.bilibili.com/video/BV1hq4y1L7d1?spm_id_from=333.788.top_right_bar_window_history.content.click
-
-➡️ 听力(Listen)
-* 每天一个英语听力小练习(107集) https://www.bilibili.com/video/BV1qv411a7m5?spm_id_from=333.788.top_right_bar_window_history.content.click
+➡️ 口语(Spoken) 
 
 下面是两个学习英文不错的Youtube频道，可关注持续学习...
 
@@ -60,32 +52,23 @@ https://github.com/kepuna/EnglishStudy/wiki/%E8%8B%B1%E8%AF%AD%E4%BB%8E%E5%8F%A5
 ### 第一阶段：初级入门
 
 ➡️ 发音(Pronunciation)
-* 发音总结 https://github.com/kepuna/EnglishStudy/wiki/%EB%B0%9C%EC%9D%8C
-
-➡️ 强化跟读练习(Shadow)
-
-* 强化练习资料 Real-Life_Korean_Conversations-beginner https://github.com/kepuna/EnglishStudy/wiki/Real-Life_Korean_Conversations-beginner
-* 跟读素材 Easy_Korean_Reading https://www.bilibili.com/video/BV12q4y1q7aW?spm_id_from=333.1007.top_right_bar_window_history.content.click
-
-➡️ 词汇(Vocabulary)
-* My_Daily_Routine_In_Korean日常词汇 https://www.bilibili.com/video/BV12Z4y1f71k?p=29
+* 音标 https://github.com/kepuna/EnglishStudy/wiki/%EB%B0%9C%EC%9D%8C
+* 强化练习资料 Real-Life_Korean_Conversations-初级 https://github.com/kepuna/EnglishStudy/wiki/Real-Life_Korean_Conversations-beginner
+* 强化跟读素材 Easy_Korean_Reading https://www.bilibili.com/video/BV12q4y1q7aW?spm_id_from=333.1007.top_right_bar_window_history.content.click
+* 韩语一些发音规则总结 https://github.com/kepuna/EnglishStudy/wiki/%E9%9F%A9%E8%AF%AD%E4%B8%80%E4%BA%9B%E5%8F%91%E9%9F%B3%E8%A7%84%E5%88%99
+* 韩语语法-初级 https://github.com/kepuna/EnglishStudy/wiki/%E9%9F%A9%E8%AF%AD%E8%AF%AD%E6%B3%95-%E5%88%9D%E7%BA%A7
 
 ### 第二阶段：中级进阶专项练习
 
-这个阶段着重练习的是口语和听力，通过韩国影视剧练口语，穿插着学习一些必要的语法知识。
+这个阶段着重练习的是口语和听力，通过韩国影视剧练口语，穿插着学习一些必要的中高级语法知识。
 
 ➡️ 口语(Spoken)
-
+* Real-Life_Korean_Conversations-中级
 * 鬼怪(中韩双语字幕) CUT 1 https://www.bilibili.com/video/BV18v411W7mB/?p=3&spm_id_from=pageDriver
 * 鬼怪(中韩双语字幕) CUT 2 https://www.bilibili.com/video/BV1554y1s7Ny/?p=2&spm_id_from=pageDriver
 * 韩国动漫网剧 https://www.bilibili.com/video/BV11V411r77K?spm_id_from=333.788.top_right_bar_window_history.content.click
 
 ➡️ 听力(Listen)
-
-即复习发音又练习听力
-* Youtube韩国播音员SoyoungAnnouncer发音教学  https://www.youtube.com/watch?v=7JQhNtBWwMo
-* 小姐姐SoyoungAnnouncer发音B站搬运版 https://www.bilibili.com/video/BV1WP4y177BZ?spm_id_from=333.1007.top_right_bar_window_history.content.click 
-
 * [韩语字幕 sellev人物采访专辑] https://space.bilibili.com/436035591/channel/seriesdetail?sid=325125
 * [韩语字幕 改变世界的时间-15min] https://space.bilibili.com/436035591/channel/seriesdetail?sid=296310
 
