@@ -1,4 +1,92 @@
 
+## 20 사귀기 싫어요.(I don’t want to date you.)
+**Cultural Tip**
+
+The native Korean word, 사귀다 [sa-gwi-da], commonly translates as “to go out” or “to date” in English. However, there are also the loanwords 데이트 [de-i-teu], which means “a date”, and 데이트하다, meaning “to go on a date”. Although these three words seem to be interchangeable, they are definitely used in specific situations to imply different things. 데이트 or 데이트하다 are used when two people are meeting one-on-one or are not officially a couple, while 사귀다 is used to indicate that two people are a couple and have gone out on dates before.
+
+```
+준서: 주희 씨, 남자 친구 있어요? 
+Ju-hee, do you have a boyfriend?
+주희: 아니요. 없어요. No, I don’t.
+준서: 그래요? 그럼 저는 어때요? 
+Really? Well, how about me?
+주희: 네? 무슨 말이에요?
+What? What are you talking about?
+준서: 저주희씨좋아해요.주희씨랑만나고싶어요. 
+Ju-hee, I like you. I want to go out with you.
+주희: 네?우리아직한번밖에안만났어요. 
+What? We’ve only met once so far.
+준서: 알아요.그래도전주희씨가너무좋아요.주희씨는제가싫어요? 
+I know. But still, I like you very much, Ju-hee. Do you not like me?
+주희: 아니요. 싫지 않아요. 
+No, I don’t dislike you.
+준서: 그럼 우리 사귀어요. 
+Then, let’s see each other.
+주희: 저는아직준서씨잘몰라요. 
+Jun-seo, I don’t know you that well yet.
+준서: 천천히 알게 될 거예요.
+You will slowly get to know me.
+주희: 아니요. 저는 아직 사귀기 싫어요. 
+No, I don’t want to date you yet.
+
+사귀다 = todate,togoout
+```
+
+## 19 나 할 말이 있어.(I have something to tell you.)
+**Cultural Tip**
+
+In Korean, if a speaker does not end their sentence with -요, they are using 반말[ban-mal], or casual language. Children use 반말 when talking to each other, but adults rarely use 반말 unless they have a close and casual relationship with one another.
+
+```
+준호: 미선아, 지금 시간 있어?
+Mi-seon, do you have some time right now (to talk)?
+미선: 왜? Why?
+준호: 나할말이있어.
+I have something to tell you.
+미선: 뭔데? What is it?
+준호: 나 너 좋아해. I like you.
+미선: 장난치지 마.
+Don’t mess with me.
+준호: 장난 아니야. 진심이야. 친구 말고 남자 친구 하고 싶어.
+I’m not kidding. I mean it. I want to be your boyfriend instead of a friend.
+미선: 정말이야? Really?
+준호: 응. 너 처음 봤을 때부터 좋아했어.
+Yes. I’ve liked you since the first time that I saw you.
+미선: 정말 몰랐어.
+I really didn’t know.
+준호: 너는 나 어때?
+What do you think about me?
+미선: 사실 나도 너 좋아하고 있었어. Actually, I’ve liked you too.
+준호: 정말? 고마워. Really? Thank you.
+
+장난치다 = to mess with someone
+진심 = sincerity, honest feeling
+사실 = actually
+```
+
+## 18 우리 공원에서 자전거 탈까요?(Shall we ride bicycles in the park?)
+**Cultural Tip**
+
+The Han River runs through the middle of Seoul and has twelve riverside parks along its banks. There are bicycle lanes, pedestrian walkways, and a few restaurants in the parks. Many people gather by the Han River when the weather is nice and have a picnic or ride a bike. Bike rentals are plentiful along the Han River, so don’t worry if you don’t own one!
+
+```
+민수: 오늘 날씨 정말 좋네요. Today’s weather is so nice.
+지연: 네. 그러네요. Yes, it is.
+민수: 날씨도 좋은데, 우리 공원에서 자전거 탈까요?
+Since the weather is nice, shall we ride bicycles in the park?
+지연: 저 자전거 없어요. I don’t have a bike.
+민수: 한강에서 자전거 빌릴 수 있어요. You can rent a bike at the Han River.
+지연: 아, 그래요? 그런데 저 자전거 못 타요. Oh, really? But, I can’t ride a bike.
+민수: 괜찮아요. 제 뒤에 타세요. It’s ok. Ride behind me.
+지연: 정말요? 좋아요. 그럼 한강에 가요.
+Really? Sounds good. Then, let’s go to the Han River.
+민수: 자전거 빌리려면, 한 시간쯤 기다려야 돼요. To rent a bike, we have to wait about an hour.
+지연: 그럼 우리 자전거 타기 전에 점심 먹어요. Then let’s eat lunch before we ride bicycles.
+민수: 네. 라면 먹을까요?
+Ok. Shall we eat ramen?
+지연: 좋아요. Sounds good.
+```
+
 ## 17 어떤 영화 좋아해요?(What kind of movie do you like?)
 **Cultural Tip**
 
