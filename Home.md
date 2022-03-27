@@ -19,7 +19,6 @@
 跟读练习完后，可以通过下面的资料复习下发音，学习下英语中的一些发音技巧，顺便可以练习听力，把听不懂的词汇记录下来.
 
 * Rachels 英语连读、语音语调教程 https://www.bilibili.com/video/BV1H3411k7Y1?spm_id_from=333.788.top_right_bar_window_history.content.click
-* Rachels 发音教程(注意口型) https://www.bilibili.com/video/BV1qF411p7oA?spm_id_from=333.1007.top_right_bar_window_history.content.click
 
 ### 第二阶段：中级进阶专项练习
 
@@ -63,13 +62,10 @@ https://github.com/kepuna/EnglishStudy/wiki/%E8%8B%B1%E8%AF%AD%E4%BB%8E%E5%8F%A5
 
 ➡️ 发音(Pronunciation)
 * 发音总结 https://github.com/kepuna/EnglishStudy/wiki/%EB%B0%9C%EC%9D%8C
+* 强化练习资料 Real-Life_Korean_Conversations-beginner https://github.com/kepuna/EnglishStudy/wiki/Real-Life_Korean_Conversations-beginner
 
 ➡️ 强化跟读练习(Shadow)
-
-* 跟读素材 Real-Life_Korean_Conversations-beginner https://www.bilibili.com/video/BV1uT4y1m75w?p=2&spm_id_from=333.880.my_history.page.click
 * 跟读素材 Easy_Korean_Reading https://www.bilibili.com/video/BV12q4y1q7aW?spm_id_from=333.1007.top_right_bar_window_history.content.click
-* 韩国新闻跟读练习01 https://www.bilibili.com/video/BV1mR4y1n7NL?spm_id_from=333.788.top_right_bar_window_history.content.click
-* 韩国新闻跟读练习02 https://www.bilibili.com/video/BV1Xq4y1V7fz?spm_id_from=333.788.top_right_bar_window_history.content.click
 
 ➡️ 词汇(Vocabulary)
 * My_Daily_Routine_In_Korean日常词汇 https://www.bilibili.com/video/BV12Z4y1f71k?p=29
