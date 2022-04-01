@@ -5,9 +5,34 @@
 
 Well, when I was young, of course, I spent a lot of time with my parents, When I was about four or five, though, I met my cousin Ben for the first time at a family reunion and we became best friends really quickly. Later on, he moved closer to me and we started hanging out a lot more. We went to the same high school, and I used to bike to school early in the morning to meet him before class. These days we both have jobs in town, but we still keep in touch and hang out with each other when we’re free.
 
+```
+cousin /ˈkʌzən/
+n. 堂[表]兄弟[姊妹]
+远亲, 同辈, 同胞
+distant cousin 远表兄妹
+
+family reunion /riˈjunjən/ 家庭团聚
+```
+
 ## 📖 Vacation
 
-When I was fourteen, my family and I went to Italy on vacation. I had a great time. Back then I didn’t have a phone, so I’d go to internet cafes and pay a couple of euros to send emails to my friends about the places I visited. I’d just gotten a nice new camera, and I ended up taking more than three thousand photos in just three weeks. After the trip, I compiled the photos and the stories into a little book as a souvenir.
+When I was fourteen, my family and I went to Italy on vacation. I had a great time. Back then I didn’t have a phone, so I’d go to internet cafes and pay a couple of euros to send emails to my friends about the places I visited. I’d just gotten a nice new camera, and I ended up taking more than three thousand photos in just three weeks. After the trip, I compiled/kəm'paɪl/ the photos and the stories into a little book as a souvenir.
+
+```
+cafes /kə'fe/ n. 咖啡馆（cafe的复数）
+euros /'ju:rəus/ n. 欧元；欧洛斯风；
+the euro 欧元
+euro cup 欧洲杯
+Euro area 欧元区
+
+compiled 
+souvenir
+n. 纪念品；礼物
+vt. 把…留作纪念
+souvenir shop n. 纪念品店
+Expo Souvenir: 世博会留念品
+souvenir stand/stænd/: 纪念品柜
+```
 
 ## 📖 Tidepool
 
