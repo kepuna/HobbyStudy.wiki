@@ -131,7 +131,26 @@ oily soil 油性污渍
 
 ## 📖 Backpack
 
-I’d like to get a new backpack. The one I have is a couple years old, and right now the strap is broken. I prefer a small and light bag that I can wear while I’m biking. I don’t need many pockets, but I’d like to be able to fit my laptop and my lunch in  it when I go to work. I also don’t need a very stylish one with lots of logos.  Just a simple one is enough for me.
+I’d like to get a new backpack. The one I have is a couple years old, and right now the strap is broken. I prefer a small and light bag that I can wear while I’m biking. I don’t need many pockets/'pɑkɪt/, but I’d like to be able to fit my laptop and my lunch in  it when I go to work. I also don’t need a very stylish one with lots of logos.  Just a simple one is enough for me.
+
+```
+strap /stræp/
+vt. 用带捆绑；用皮条抽打；约束
+n. 皮带；带；磨刀皮带；鞭打
+vi. 精力旺盛地工作；受束缚
+
+watch strap: 表带；手表上的手镯式的带或皮带
+metal strap: 铁箍；金属条；金属带条；金属带
+Shoulder Strap: 肩带；包带宽；肩章；包带高
+
+stylish /'staɪlɪʃ/
+adj. 时髦的；潇洒的；现代风格的
+
+stylish man 型男
+modern/'mɑdɚn/ stylish 现代时尚
+Stylish Girl 时尚女孩; 索女; 时髦女郎; 不安于室的个性女孩;
+Stylish Headset/'hɛd'sɛt/ 时尚耳机
+```
 
 ## 📖 Stay up late
 
