@@ -16,7 +16,7 @@ family reunion /riˈjunjən/ 家庭团聚
 
 ## 📖 Vacation
 
-When I was fourteen, my family and I went to Italy on vacation. I had a great time. Back then I didn’t have a phone, so I’d go to internet cafes and pay a couple of euros to send emails to my friends about the places I visited. I’d just gotten a nice new camera, and I ended up taking more than three thousand photos in just three weeks. After the trip, I compiled/kəm'paɪl/ the photos and the stories into a little book as a souvenir.
+When I was fourteen, my family and I went to Italy/'itəli/ on vacation. I had a great time. Back then I didn’t have a phone, so I’d go to internet cafes and pay a couple of euros to send emails to my friends about the places I visited. I’d just gotten a nice new camera, and I ended up taking more than three thousand photos in just three weeks. After the trip, I compiled/kəm'paɪl/ the photos and the stories into a little book as a souvenir.
 
 ```
 cafes /kə'fe/ n. 咖啡馆（cafe的复数）
@@ -38,6 +38,32 @@ souvenir stand/stænd/: 纪念品柜
 
 When I was about nine years old, my teacher loved taking us on field trips. She always worked extremely hard to make the trips exciting and educational. My favorite one was when we got up really early, like four or five o’clock in the morning, and drove to the coast to look at the tidepools by the ocean. When it’s that early, the water’s super low and you can see all kinds of animals living in the rocks. We spent about two hours there learning about everything that lived in those tidepools. I think that showed how dedicated my teacher was: to wake up so early just to show her students something special.
 
+```
+extremely /ɪk'strimli/ adv. 极端;极其;非常
+drove /drov/ n. 移动的人群或大批东西
+coast /kost/ n. 海岸
+rock /rɑk/
+1.n. 岩石
+2.岩块，石块；礁；暗礁
+3.石头，石子
+4.摇滚乐
+5.vt. & vi. (使)来回摆动
+6.vt. 使震惊；使受震动
+
+rock mass 岩体；岩块，岩块体；岩石层
+rock music 摇滚乐
+rock type 岩石类型；岩石型态
+rock climbing 攀岩运动；岩石作业
+
+dedicated /'dɛdə'ketɪd/
+adj. 专注的;献身的
+<电脑>专用的
+
+dedicated line 专线；专用线路
+dedicated team 特别小组；专门小组
+dedicated computer 专用电脑
+dedicated channel [计]专用信道
+```
 
 ## 📖 Ted Talk 
 
@@ -59,7 +85,49 @@ So audience, next time you’re tempted to tell someone your goal, what will you
 ## 📖 Sunscreen
 
 Hi, are you looking for sunscreens?
-Great. I can recommend this one right here. It’s waterproof, and it’s also designed for sensitive skin. Usually you’ll just have to apply it in the morning before you go out. Or if you’re looking for something cheaper,  you can try this one. It’s also waterproof, but it’s a little bit oilier, and you might need to put it on twice during the day. Both are SPF 45, and both are on sale for ten percent off.
+Great. I can recommend this one right here. It’s waterproof, and it’s also designed for sensitive skin. Usually you’ll just have to apply it in the morning before you go out. Or if you’re looking for something cheaper,  you can try this one. It’s also waterproof, but it’s a little bit oilier, and you might need to put it on twice/twaɪs/ during the day. Both are SPF 45, and both are on sale for ten percent off.
+
+```
+Sunscreen /'sʌnskrin/
+> a cream or lotion rubbed on to the skin to protect it from the sun.
+
+rub /rʌb/
+vt. 擦；摩擦；惹怒
+vi. 摩擦；擦；擦破
+n. 摩擦；障碍；磨损处
+
+rub off 擦掉；使显得暗淡
+rub shoulders with 与……接触，并肩
+rub in v. 用力擦入；反复讲
+rub up vt. 擦亮；揉和；激起
+rub on 勉强度过
+rub out 擦掉，擦去
+
+waterproof /'wɔtɚpruf/
+adj. 不透水的，防水的 impervious to water
+vt. 使防水；使不透水 make impervious to water
+
+waterproof paint 防水涂料；防水漆
+waterproof agent 防水剂
+waterproof fabric 防水布；防水织物
+
+impervious/ɪm'pɝvɪəs/
+adj. 不可渗透的,透不过的
+无动于衷的,不受影响的
+
+sensitive /'sɛnsətɪv/
+
+sensitive skin 敏感性皮肤
+highly sensitive 高灵敏度的
+sensitive area 敏感地区，敏感区
+case sensitive 区分大小写
+light sensitive 光敏的
+sensitive period 感应期，敏感期
+
+oily /'ɔɪli/
+oily skin 油性皮肤；油性肌肤
+oily soil 油性污渍
+```
 
 ## 📖 Backpack
 
