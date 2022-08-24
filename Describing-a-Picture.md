@@ -1,6 +1,30 @@
 
+## White Umbrella Walk
+
+![image](https://user-images.githubusercontent.com/9129983/186341792-fc78f35b-393a-4a92-8f58-24ef66d26278.png)
+
+In this photo, we can see a father walking with his daughter `on the beach`.
+The Dad is holding a white umbrella to **protect them from the hot sun**.
+He's wearing a t-shirt and blue shorts.
+His daughter is wearing a light blue dress.
+There are many ways to name her `hairstyle`. 
+Some would call these two `ponytails`.
+Some would say `bunches` or... `pigtails`.
+but... I'm not an expert on hairstyle.
+They are walking away from the camera and they are both `barefoot`.
+In the background, we can see a beautiful, calm ocean without waves and a white sandy beach.
+
+在这张照片中，我们可以看到一位父亲和他的女儿在沙滩上散步.
+父亲拿着一把白色的伞来保护他们免受烈日
+他穿着一件T恤和蓝色短裤.他的女儿穿着一件浅蓝色的连衣裙.
+她的发型有很多种命名方式.有人会称这为两个马尾辫,有人会说成束,或……辮子
+但是……我不是发型专家
+他們正離開鏡頭，兩人都是赤腳。
+在背景中，我們可以看到美麗平靜的海洋，沒有波浪，還有白色沙灘。
+
 ## Senior by Brick Wall
 
+![image](https://user-images.githubusercontent.com/9129983/186341898-f95e74da-415d-4a66-87f1-de2fd9e5211d.png)
 
 In this photo, we can see a senior citizen leaning against an aged brick wall, looking at a smartphone.
 Based on his clothes, I'd guess that he is European. He has a beard and is holding the phone with both hands.
