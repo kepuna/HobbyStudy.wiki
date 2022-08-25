@@ -1,4 +1,18 @@
 
+##  Kittens in a Basket
+
+![image](https://user-images.githubusercontent.com/9129983/186581923-3c1913de-3753-4a1e-8e9b-c0b941d91e26.png)
+
+在这张照片中，我们可以看到两只小猫。它们在一个木制的......或者更好......（吊籃、 柳條籃子）
+他們站起來，前爪放在籃子的頂部。貓和狗的腳叫PAWS（左邊的小猫是灰白色的，右邊的小猫是灰黑色的）。
+它们的耳朵朝上（竖了起来）……或多或少……我们可以看到它们的胡须，胡须... 背景很模糊，但我想它们在花园里两只小猫都非常可爱。
+
+In this photo, we can see two kittens。 They are inside a wooden... or better... whicker basket， whicker basket。
+They are standing up and have their front paws on the top of the basket。The feet on cats and dogs are called PAWS。The kitten on the left is grey and white and the kitten on the right is a grayish black。
+Their ears are pointing up...... more or less... and we can see their whiskers，whiskers。
+The background is blurry，but I suppose they are in a garden。
+Both of the kittens are very cute。
+
 ## White Umbrella Walk
 
 ![image](https://user-images.githubusercontent.com/9129983/186341792-fc78f35b-393a-4a92-8f58-24ef66d26278.png)
