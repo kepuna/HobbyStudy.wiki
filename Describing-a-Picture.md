@@ -1,4 +1,21 @@
 
+## watering can
+
+![image](https://user-images.githubusercontent.com/9129983/188370476-ccbd4efd-784f-4ed9-9553-a7e736b7aa69.png)
+
+
+In this photo, we can see a woman in a garden. There is a `fern`/fɝn/ in the foreground of the bottom left corner and we can see grass in the background. The woman is wearing a white shirt and a jean jacket and she has a red and green `headscarf`/'hɛdskɑrf/ on her head.
+
+She is holding a watering can and is watering some `plants`/plɑ:nt/. There are some pink flowers in front of her and we also can see five small `pots`/pɔts/.
+
+我们可以看到花园里的一个女人 左下角的前景中有一棵蕨类植物，我们可以看到背景中的草， 女人穿着一件白衬衫
+和一件牛仔夹克，她头上戴着一个红绿相间的头巾.她拿着一个喷壶, 正在给一些植物浇水 她面前有一些粉红色的花，我们还可以看到五个小花盆
+
+* fern/fɝn/ n.蕨类植物
+* grass /ɡræs/ n. 草；草地，草坪 vt. 使……长满草；使……吃草；放牧
+* headscarf/'hɛdskɑrf/ n. 女人的头巾
+* pot /pɑt/ n. 罐；壶；盆 vt. 把…装罐；射击；节略 vi. 随手射击
+
 ##  Kittens in a Basket
 
 ![image](https://user-images.githubusercontent.com/9129983/186581923-3c1913de-3753-4a1e-8e9b-c0b941d91e26.png)
