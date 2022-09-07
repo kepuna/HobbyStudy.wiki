@@ -1,3 +1,23 @@
+## Currywurst
+![image](https://user-images.githubusercontent.com/9129983/188797764-cd3c1deb-6a78-49e1-ba23-49788ab14b5d.png)
+
+In this picture, I can see a typical dish from Germany called Currywurst咖喱香肠. 
+In the center of the photo, we can see a `paper plate`, or... a hard paper `tray`/tre/ which is holding the food. There's a wooden table top in the background, and in the top right of the photo I can see a white and green napkin or... `serviette`. There are also two wooden forks/fɔ:k/... or eating `utensils` to help someone eat this.
+One of these is in the top right of the photo, and the other one is at the bottom of the photo, pointing to the left. I'm not an expert on currywurst, but I know that it's a popular fast food dish in Germany。It's normally made from pork `sausage`, and then cut into BITE-SIZED CHUNKS chunks (little pieces)。Then it is `seasoned` with a special type of curry ketchup。It's not very healthy but as a quick lunch on a busy day。it's quite YUMMY。
+Mmmmmm... yummy currywurst!
+If I remember correctly, this tasty street `snack` originated/ə'rɪdʒɪnet/ in Berlin/bɝ'lɪn/, and that is where you can find the best currywurst in Germany.
+
+在这张照片中，我可以看到一道典型的德国菜，叫做 Currywurst. 在照片的中心，我们可以看到一个纸盘，或者......盛着食物的纸盘. 背景是木制的桌面，在照片的右上角，我可以看到一张白色和绿色的餐巾或...餐巾纸,还有两个木制叉子...或餐具帮别人吃这个，其中一个在照片的右上角，另一个在照片的底部，指着左边 我不是咖喱香肠专家，但我知道这是一种流行的快餐 德国的美食。 它通常是用猪肉香肠制成的，然后切成一口大小的块（小块），然后用一种特殊的咖喱番茄、酱调味 不是很健康，但作为忙碌的一天的快速午餐，它是相当不错的 YUMMY Mmmmmm... 美味的咖喱香肠！如果我没记错的话，这种美味的街头小吃起源于柏林，在那里您可以找到德国最好的咖喱香肠
+
+* tray/tre/ n. 盘子, 托盘
+* serviette /ˌsə..viˈɛt/ n. 餐巾
+* utensils /ju:'tensəl/ n. 器具；餐具；炊具（utensil的复数）
+* sausage/'sɔsɪdʒ/ n. 香肠；腊肠；装香肠的碎肉
+* seasoned /'siznd/ adj. 经验丰富的；老练的；调过味的
+* curry /ˈkɚri/ n. 咖喱食品 vt. 用咖喱粉烹调(食物)
+* snack /snæk/ n. 小吃；点心；快餐 vi. 吃快餐；吃点心
+* originated/ə'rɪdʒɪnet/ vi. 起源于，来自，产生 vt. 创造，创始，开创；发明
+
 
 ## watering can
 
