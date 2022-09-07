@@ -1,3 +1,21 @@
+
+## Christmas Shopping 2020
+![image](https://user-images.githubusercontent.com/9129983/188798949-83e403a8-2e4b-44b5-a209-eedfea55836e.png)
+
+我们可以看到一个女人在做圣诞购物。在这张照片中，显然是2020年圣诞购物季，她戴着口罩。
+她站在照片的中央，看着她的智能手机，双手握着戴着手套。这些是手套。外面一定很冷。因为她还有一条白围巾，围巾上她的一只前臂上挂着一个购物袋，还有她的钱包
+钱包或手提包，手提包挂在她的肩上。在背景中，我们可以看到一些圣诞灯饰和一棵圣诞树，它们全都失焦了，您今年会亲自购买礼物，还是像在线购物一样方便地在线订购所有东西。
+我想我们中的许多人都会错过今年的圣诞购物之旅
+
+We can see a woman doing Christmas shopping in this photo. It's clearly the 2020 Christmas shopping season as she is wearing a mask.
+she's in the center of the photo looking at her smartphone which she's holding in both of her gloved hands. These are gloves. it must be cold outside. as she's also got a white `scarf`/skɑrf/, on scarf she has a shopping bag hanging from one of her `forearms`/fɔrˈɑrm/ and has her purse
+purse or handbag, handbag hanging over her shoulder/'ʃoldɚ/. 
+In the background, we can see some Christmas lights and a Christmas tree which is all out of focus , will you be shopping for gifts this year in person or will you be ordering everything online as convenient as shopping online is. I imagine many of us will miss those Christmas shopping trips this year. 
+
+* scarf/skɑrf/ n. 围巾; 披肩; 领巾
+* forearms/fɔrˈɑrm/ n. 前臂 vt. 预先武装；准备
+
+
 ## Currywurst
 ![image](https://user-images.githubusercontent.com/9129983/188797764-cd3c1deb-6a78-49e1-ba23-49788ab14b5d.png)
 
