@@ -1,4 +1,60 @@
 
+## a doctor
+![image](https://user-images.githubusercontent.com/9129983/189894910-746d222a-fb33-40b6-affd-fec15595c0f2.png)
+
+In this photo, we can see a doctor in his office, He is looking at an x-ray...or scan... of a patient's lungs on a computer monitor. The computer is on a desk in a dark room, 
+There is a small teapot on the desk along with a computer, mouse and keyboard. The doctor is wearing a white lab coat and has a stethoscope around his neck
+STETHOSCOPE
+He is also wearing a surgical mask and glasses Due to this mask, I believe the photo is recent and may have to do with Covid-19
+
+
+在这张照片中，我们可以看到他办公室的医生,他正在查看 X 光片……或扫描……在计算机显示器上对患者的肺部进行扫描, 电脑在黑暗房间的桌子上 桌子上放着一个小茶壶，还有电脑、鼠标和键盘 ,医生穿着白色的实验室外套，脖子上挂着听诊器 ,听诊器, 他还戴着外科口罩，眼镜由于这个面具，我相信这张照片是最近的，可能与 Covid-19
+
+## workday
+![image](https://user-images.githubusercontent.com/9129983/189894756-131681d4-1bea-4b7b-95a8-f958f54f00c7.png)
+
+We can see a normal workday scene of a father at home working remotely. The father is lying face down on the bed, with his elbows on the mattress and his laptop in front of him. He's doing his best to concentrate on whatever he is working on.
+Maybe he's typing an email. He's got a brown T-shirt and a beard and is ignoring his daughter who is the star of this photo .The camera caught her flying in the air as she jumps onto the bed, All four of her limbs.
+LIMBS: That means her two legs and two arms are sticking out in opposite directions. She has curly blonde hair and her mouth is open as she surely screams... OHHHHHhhhhh...
+In a matter of milliseconds the girl is going to bounce off the bed.
+In the bottom left of the photo, we can see a dark brown blanket scrunched into a ball,while in the background we can see the bed's headboard and a white wall There's a white pillow. in the center right of the photo, behind the laptop. If you have kids, does this picture look familiar to you?
+You gotta love the concentration of the father.
+
+在这张照片中，我们可以看到一个父亲在家远程工作的正常工作日场景， 父亲脸朝下躺在床上，手肘放在床垫上，笔记本电脑在他面前，他正在尽最大努力专注于他正在做的任何事情, 也许他正在输入一封电子邮件.他穿着一件棕色 T 恤 ，留着胡须,并且忽略了他的女儿，她是这张照片的明星,相机拍到她在飞机上飞, 她跳到床上时的空气
+她的四肢
+四肢：这意味着她的两条腿和两条手臂朝相反的方向伸出
+她有一头卷曲的金发，张着嘴，因为她肯定在尖叫 …… 几毫秒的时间女孩就要从床上弹起来. 在照片的左下角，我们可以看到一条深棕色的毯子蜷缩成一个球，而在背景中我们可以看到床的床头板和一堵白色的墙壁。照片中央右侧的枕头，笔记本电脑后面 如果你有孩子，这张照片是不是很眼熟？您一定会喜欢父亲的专注
+
+## young woman
+
+![image](https://user-images.githubusercontent.com/9129983/189894422-cdc9446d-93ac-453e-9f46-ac793429dc61.png)
+
+In this photo, we can see a young woman sitting on a fence. There is a merry-go-round in the background. 
+She is probably at an amusement park waiting for somebody，Maybe she is going to meet a friend or... maybe her friend is in the bathroom. She has black hair pulled back in a ponytail.
+She's wearing a light brown coat, a white shirt, and high-waisted jeans. She's pretty and has hoop earrings. She doesn't really look annoyed, but I get the impression she is waiting for somebody.
+
+在这张照片中，我们可以看到一个年轻女子坐在栅栏上, 背景是一个旋转木马. 她可能正在游乐园等人，也许她要去见一个朋友，或者……也许她的朋友在浴室里,她的黑发挽成马尾辫.
+她穿着浅棕色外套，白色衬衫. 和高腰牛仔裤 她漂亮，有圈形耳环,她看起来并不生气，但我觉得她在等人.
+
+
+
+## The Colosseum 
+
+![image](https://user-images.githubusercontent.com/9129983/189894172-b91682c3-58b7-45f1-ae47-f089af253a19.png)
+
+This is a picture of the Colosseum/ˌkɑlɪˈsiəm/ in Rome. It looks like the photo was taken at `sunrise` and so luckily, we don't see any mobs of tourists/'tuərist/ (angry crowds). 
+in front of this extremely famous oval amphitheater We also don't see any workers dressed up as gladiators, which lets us focus on this magnificent building.
+In the foreground of the photo, we can see a road with large worn stones This lead to a cobblestone pathway in the center of the image We then have the Colosseum with its many arches and entranceways, There are some trees in the far background to the right and left of the building, We can see a few clouds in the sky with the sun rising. To the left of the photo ,This bathes the Roman building in some beautiful light, and also creates some interesting shadows.
+I wonder how many sunrises this archeological treasure. has seen through the centuries, and wonder how many people have walked through those gates, If only those walls could talk...
+
+这是罗马斗兽场的照片 ,看起来照片是在日出时拍的 ，所以幸运的是，我们没有看到任何游客（愤怒的人群 ）,在这个极其著名的椭圆形圆形剧场前我们也没有看到任何打扮成角斗士的工人，这让我们专注于这座宏伟的建筑.
+在照片的前景中，我们可以看到一条铺满大块磨损石头的道路. 这导致了图像中心的鹅卵石小路 然后是斗兽场，有许多拱门和入口, 在建筑物的左右两侧远处背景中有一些树木我们可以看到天空中有几朵云彩，太阳升起, 照片左侧, 这使罗马建筑沐浴在美丽的光线中，也创造了一些有趣的阴影.
+我不知道这个考古宝藏几个世纪以来看到了多少日出,，不知道有多少人走过那些大门, 如果 o 只有那些墙会说话...
+
+* sunrise /'sʌnraɪz/ n. 日出(时分); 黎明
+* Colosseum n. 罗马圆形大剧场(建于公元80年,耗时5年,至今大部分尚存) 角斗场
+* tourists/'tuərist/ n. 旅游者（tourist的复数） v. 旅游；观光（tourist的三单形式）
+
 ## Christmas Shopping 2020
 ![image](https://user-images.githubusercontent.com/9129983/188798949-83e403a8-2e4b-44b5-a209-eedfea55836e.png)
 
