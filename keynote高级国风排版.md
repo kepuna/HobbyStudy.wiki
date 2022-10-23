@@ -1,4 +1,4 @@
-![IMG_9587.PNG](https://upload-images.jianshu.io/upload_images/2470124-94bdf98e0a5f2276.PNG?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
 ![image](https://user-images.githubusercontent.com/9129983/197370839-efceeae4-5705-41b7-a551-e0b2d60f9734.png)
 
 ## 第一招
