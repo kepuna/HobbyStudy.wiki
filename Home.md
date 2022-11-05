@@ -8,3 +8,8 @@
 
 
 ## ✅ 日本语学习整理
+
+
+## xxx
+极简生活主义 https://github.com/kepuna/HobbyStudy/wiki/%E6%9E%81%E7%AE%80%E7%94%9F%E6%B4%BB%E4%B8%BB%E4%B9%89
+
