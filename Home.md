@@ -14,13 +14,14 @@
 ## xxx
 极简生活主义 https://github.com/kepuna/HobbyStudy/wiki/%E6%9E%81%E7%AE%80%E7%94%9F%E6%B4%BB%E4%B8%BB%E4%B9%89
 
-## 素材网站
+## ✅ 收藏网站
 
+### 读书-藏书网 https://github.com/kepuna/HobbyStudy/wiki/Home/_edit
 
-### 图片& 视频
-*  图片-沙沙野 https://www.ssyer.com/
-*  图片-pixabay https://pixabay.com/zh/
-*  图片素材 https://unsplash.com/
+### 素材图片& 视频
+* 图片-沙沙野 https://www.ssyer.com/
+* 图片-pixabay https://pixabay.com/zh/
+* 图片素材 https://unsplash.com/
 * 视频资源 https://www.videvo.net/
 * 视频资源 https://dareful.com/
 * Pexels网站视频资源 https://www.pexels.com/search/videos/life/
@@ -30,9 +31,14 @@
 * 高清插画素材 https://pixabay.com/zh/illustrations/
 * 综合资源 -爱给网 https://www.aigei.com/
 * 三国志-游侠网 https://www.morellan.com/forum.php?mod=forumdisplay&fid=1795&filter=typeid&typeid=13016
+* 女团资源 https://4sashi.com/
+* 音效资源 https://www.jamendo.com/start
+* 音效 https://freepd.com/
+* 音乐音效 https://musopen.org/
+* music https://www.bensound.com/
+
+### 工具类
 * 制作短视频工具 https://biteable.com/
-
-
 * 下载喜马拉雅工具 https://3g.gljlw.com/diy/ximalaya.php
 * 在线视频下载工具 https://very.ninja/?url=https%3A%2F%2Fwww.vlive.tv%2Fvideo%2F171976
 * 消除图片背景 https://www.remove.bg/zh
@@ -40,10 +46,6 @@
 * 影视资源下载 https://www.dytt8.net/index2.htm
 * 高清影视片段素材  https://beta.flim.ai/
 * 可画封面制作 https://www.canva.cn/?display-com-option=true
-* 女团资源 https://4sashi.com/
 
-* 音效资源 https://www.jamendo.com/start
-* 音效 https://freepd.com/
-* 音乐音效 https://musopen.org/
-* music https://www.bensound.com/
+
 
