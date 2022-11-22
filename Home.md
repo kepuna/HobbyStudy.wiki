@@ -2,6 +2,8 @@
 
 * 简谱的调号 https://github.com/kepuna/HobbyStudy/wiki/%E4%B9%90%E7%90%86%E7%AC%94%E8%AE%B0-%E7%AE%80%E8%B0%B1%E7%9A%84%E8%B0%83%E5%8F%B7
 
+* 歌词课1 https://github.com/kepuna/HobbyStudy/wiki/%E6%96%B9%E6%96%87%E5%B1%B1%E6%AD%8C%E8%AF%8D%E8%AF%BE%E5%AD%A6%E4%B9%A01
+
 ## ✅ 诗歌
 * 诗经 https://github.com/kepuna/HobbyStudy/wiki/%E8%AF%97%E7%BB%8F
 * 古诗词 https://github.com/kepuna/HobbyStudy/wiki/%E5%8F%A4%E8%AF%97%E8%AF%8D
