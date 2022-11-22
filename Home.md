@@ -1,3 +1,16 @@
+## ✅ 音乐学习
+
+* 简谱的调号 https://github.com/kepuna/HobbyStudy/wiki/%E4%B9%90%E7%90%86%E7%AC%94%E8%AE%B0-%E7%AE%80%E8%B0%B1%E7%9A%84%E8%B0%83%E5%8F%B7
+
+## ✅ 诗歌
+* 诗经 https://github.com/kepuna/HobbyStudy/wiki/%E8%AF%97%E7%BB%8F
+* 古诗词 https://github.com/kepuna/HobbyStudy/wiki/%E5%8F%A4%E8%AF%97%E8%AF%8D
+* 夏宇的诗 https://github.com/kepuna/HobbyStudy/wiki/%E5%A4%8F%E5%AE%87%E8%AF%97%E6%AD%8C
+
+## ✅ 历史
+
+* 主页 https://github.com/kepuna/HobbyStudy/wiki/%E5%8E%86%E5%8F%B2%E4%B8%BB%E9%A1%B5
+
 ## ✅ 韩国语学习整理
 
 ### 韩语语法
@@ -11,12 +24,14 @@
 ## ✅ 日本语学习整理
 
 
-## xxx
-极简生活主义 https://github.com/kepuna/HobbyStudy/wiki/%E6%9E%81%E7%AE%80%E7%94%9F%E6%B4%BB%E4%B8%BB%E4%B9%89
+## ✅ 读书感悟
+
 
 ## ✅ 收藏网站
 
-### 读书-藏书网 https://github.com/kepuna/HobbyStudy/wiki/Home/_edit
+### 读书-学习
+* 藏书网 https://github.com/kepuna/HobbyStudy/wiki/Home/_edit
+* 极简生活主义 https://github.com/kepuna/HobbyStudy/wiki/%E6%9E%81%E7%AE%80%E7%94%9F%E6%B4%BB%E4%B8%BB%E4%B9%89
 
 ### 素材图片& 视频
 * 图片-沙沙野 https://www.ssyer.com/
