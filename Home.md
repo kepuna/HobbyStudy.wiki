@@ -17,6 +17,7 @@
 ## ✅ 读书籍
 
 * 鲁迅文集 https://github.com/kepuna/HobbyStudy/wiki/%E9%B2%81%E8%BF%85%E6%96%87%E9%9B%86
+* 书单列表 https://github.com/kepuna/HobbyStudy/wiki/%E4%B9%A6%E5%8D%95%E5%88%97%E8%A1%A8
 
 ## ✅ 韩国语学习整理
 
