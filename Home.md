@@ -19,6 +19,12 @@
 * 鲁迅文集 https://github.com/kepuna/HobbyStudy/wiki/%E9%B2%81%E8%BF%85%E6%96%87%E9%9B%86
 * 书单列表 https://github.com/kepuna/HobbyStudy/wiki/%E4%B9%A6%E5%8D%95%E5%88%97%E8%A1%A8
 
+## ✅ 技能学习
+
+* AI软件学习 https://github.com/kepuna/HobbyStudy/wiki/AI%E8%BD%AF%E4%BB%B6%E5%AD%A6%E4%B9%A0
+* keynote高级国风排版 https://github.com/kepuna/HobbyStudy/wiki/keynote%E9%AB%98%E7%BA%A7%E5%9B%BD%E9%A3%8E%E6%8E%92%E7%89%88
+* 许岑Keynote笔记 https://github.com/kepuna/HobbyStudy/wiki/%E8%AE%B8%E5%B2%91Keynote%E7%AC%94%E8%AE%B0
+
 ## ✅ 韩国语学习整理
 
 ### 韩语语法
