@@ -7,6 +7,8 @@
 * 歌词课1 https://github.com/kepuna/HobbyStudy/wiki/%E6%96%B9%E6%96%87%E5%B1%B1%E6%AD%8C%E8%AF%8D%E8%AF%BE%E5%AD%A6%E4%B9%A01
 * 歌词课2 https://github.com/kepuna/HobbyStudy/wiki/%E6%96%B9%E6%96%87%E5%B1%B1%E6%AD%8C%E8%AF%8D%E8%AF%BE%E5%AD%A6%E4%B9%A02
 
+* 视听练耳网站 [MusicTheory](https://www.musictheory.net/) 有单音练习、音程练习、音阶练习、和弦练习循环渐进。练习到可以连续答对20题就可以增加难度
+
 ## ✅ 诗歌
 * 诗经 https://github.com/kepuna/HobbyStudy/wiki/%E8%AF%97%E7%BB%8F
 * 古诗词 https://github.com/kepuna/HobbyStudy/wiki/%E5%8F%A4%E8%AF%97%E8%AF%8D
