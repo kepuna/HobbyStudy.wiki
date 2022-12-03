@@ -3,6 +3,8 @@
 * [乐理1] 大调、小调、音程 https://github.com/kepuna/HobbyStudy/wiki/%5B%E4%B9%90%E7%90%861%5D-%E5%A4%A7%E8%B0%83%E3%80%81%E5%B0%8F%E8%B0%83%E3%80%81%E9%9F%B3%E7%A8%8B
 * [乐理2] 和弦概念、功能、配和弦 https://github.com/kepuna/HobbyStudy/wiki/%5B%E4%B9%90%E7%90%862%5D-%E5%92%8C%E5%BC%A6%E6%A6%82%E5%BF%B5%E3%80%81%E5%8A%9F%E8%83%BD%E3%80%81%E9%85%8D%E5%92%8C%E5%BC%A6
 * [乐理3]那些年不知道的7种调式 https://github.com/kepuna/HobbyStudy/wiki/%5B%E4%B9%90%E7%90%863%5D%E9%82%A3%E4%BA%9B%E5%B9%B4%E4%B8%8D%E7%9F%A5%E9%81%93%E7%9A%847%E7%A7%8D%E8%B0%83%E5%BC%8F
+* [乐理4]和弦级数、调性、转调 https://github.com/kepuna/HobbyStudy/wiki/%5B%E4%B9%90%E7%90%864%5D%E5%92%8C%E5%BC%A6%E7%BA%A7%E6%95%B0%E3%80%81%E8%B0%83%E6%80%A7%E3%80%81%E8%BD%AC%E8%B0%83
+* 五声音阶 https://github.com/kepuna/HobbyStudy/wiki/%E4%BA%94%E5%A3%B0%E9%9F%B3%E9%98%B6
 
 * 简谱的调号、拍号、正文 https://github.com/kepuna/HobbyStudy/wiki/%E4%B9%90%E7%90%86%E7%AC%94%E8%AE%B0-%E7%AE%80%E8%B0%B1%E7%9A%84%E8%B0%83%E5%8F%B7%E3%80%81%E6%8B%8D%E5%8F%B7%E3%80%81%E6%AD%A3%E6%96%87
 * 五线谱的谱号、拍号、调号 https://github.com/kepuna/HobbyStudy/wiki/%E4%B9%90%E7%90%86%E7%AC%94%E8%AE%B0-%E4%BA%94%E7%BA%BF%E8%B0%B1%E7%9A%84%E8%B0%B1%E5%8F%B7%E3%80%81%E6%8B%8D%E5%8F%B7%E3%80%81%E8%B0%83%E5%8F%B7
