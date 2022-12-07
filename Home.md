@@ -26,6 +26,7 @@
 ## ✅ 历史
 
 * 主页 https://github.com/kepuna/HobbyStudy/wiki/%E5%8E%86%E5%8F%B2%E4%B8%BB%E9%A1%B5
+* 中国通史 https://github.com/kepuna/HobbyStudy/wiki/%E4%B8%AD%E5%9B%BD%E9%80%9A%E5%8F%B2
 
 ## ✅ 读书籍
 
