@@ -38,6 +38,7 @@
 * AI软件学习 https://github.com/kepuna/HobbyStudy/wiki/AI%E8%BD%AF%E4%BB%B6%E5%AD%A6%E4%B9%A0
 * keynote高级国风排版 https://github.com/kepuna/HobbyStudy/wiki/keynote%E9%AB%98%E7%BA%A7%E5%9B%BD%E9%A3%8E%E6%8E%92%E7%89%88
 * 许岑Keynote笔记 https://github.com/kepuna/HobbyStudy/wiki/%E8%AE%B8%E5%B2%91Keynote%E7%AC%94%E8%AE%B0
+* 摄影学习 https://github.com/kepuna/HobbyStudy/wiki/%E6%91%84%E5%BD%B1%E5%AD%A6%E4%B9%A0 
 
 ## ✅ 韩国语学习整理
 
