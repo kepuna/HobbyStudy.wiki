@@ -42,6 +42,15 @@
 
 ## ✅ 韩国语学习整理
 
+* 音标 https://github.com/kepuna/EnglishStudy/wiki/%EB%B0%9C%EC%9D%8C
+* 韩语一些发音规则总结 https://github.com/kepuna/EnglishStudy/wiki/%E9%9F%A9%E8%AF%AD%E4%B8%80%E4%BA%9B%E5%8F%91%E9%9F%B3%E8%A7%84%E5%88%99
+* 强化跟读素材 Easy_Korean_Reading https://www.bilibili.com/video/BV12q4y1q7aW?spm_id_from=333.1007.top_right_bar_window_history.content.click
+
+* 韩国动漫网剧 https://www.bilibili.com/video/BV11V411r77K?spm_id_from=333.788.top_right_bar_window_history.content.click
+* [韩语字幕 sellev人物采访专辑] https://space.bilibili.com/436035591/channel/seriesdetail?sid=325125
+* [韩语字幕 改变世界的时间-15min] https://space.bilibili.com/436035591/channel/seriesdetail?sid=296310
+* 드림텔러(DreamTeller) https://www.youtube.com/channel/UCpCiIDf9UrfRqte55FHWlYQ
+
 ### 韩语语法
 * 地点助词에、에서、에다가 https://github.com/kepuna/HobbyStudy/wiki/%E5%9C%B0%E7%82%B9%E5%8A%A9%E8%AF%8D%EC%97%90%E3%80%81%EC%97%90%EC%84%9C%E3%80%81%EC%97%90%EB%8B%A4%EA%B0%80
 
@@ -49,6 +58,20 @@
 ## ✅ 英语学习整理
 
 * 单词游戏网站 https://qwerty-learner.vercel.app/gallery
+* 音标总结 https://github.com/kepuna/EnglishStudy/wiki/Pronunciation
+* 记录有多个发音的字母 https://github.com/kepuna/EnglishStudy/wiki/%E8%AE%B0%E5%BD%95%E6%9C%89%E5%A4%9A%E4%B8%AA%E5%8F%91%E9%9F%B3%E7%9A%84%E5%AD%97%E6%AF%8D
+
+*【强化跟读练习】AlexTomas 美音短文跟读系列 https://github.com/kepuna/EnglishStudy/wiki/Shadow-English
+* 美国人教你培养英文写作思维 https://www.bilibili.com/video/BV1tV411i7Df?p=1
+
+* 重塑完整英语语法体系 https://github.com/kepuna/EnglishStudy/wiki/%E9%87%8D%E5%A1%91%E5%AE%8C%E6%95%B4%E8%8B%B1%E8%AF%AD%E8%AF%AD%E6%B3%95%E4%BD%93%E7%B3%BB
+* 句子成分&句子分类 https://github.com/kepuna/EnglishStudy/wiki/%E5%8F%A5%E5%AD%90%E6%88%90%E5%88%86&%E5%8F%A5%E5%AD%90%E5%88%86%E7%B1%BB
+* 英语从句原理 & 从句分类 https://github.com/kepuna/EnglishStudy/wiki/%E8%8B%B1%E8%AF%AD%E4%BB%8E%E5%8F%A5%E5%8E%9F%E7%90%86-&-%E4%BB%8E%E5%8F%A5%E5%88%86%E7%B1%BB
+* 名词从句 https://github.com/kepuna/EnglishStudy/wiki/%E5%90%8D%E8%AF%8D%E4%BB%8E%E5%8F%A5
+* 形容词从句 https://github.com/kepuna/EnglishStudy/wiki/%E5%BD%A2%E5%AE%B9%E8%AF%8D%E4%BB%8E%E5%8F%A5(or%E5%AE%9A%E8%AF%AD%E4%BB%8E%E5%8F%A5)
+* 副词从句 https://github.com/kepuna/EnglishStudy/wiki/%E5%89%AF%E8%AF%8D%E4%BB%8E%E5%8F%A5
+* 非-谓语动词 https://github.com/kepuna/HobbyStudy/wiki/%E9%9D%9E-%E8%B0%93%E8%AF%AD%E5%8A%A8%E8%AF%8D
+* 副词 https://github.com/kepuna/HobbyStudy/wiki/%E5%89%AF%E8%AF%8D
 
 ## ✅ 日本语学习整理
 
