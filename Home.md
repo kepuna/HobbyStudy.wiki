@@ -12,6 +12,7 @@
 * 简谱的调号、拍号、正文 https://github.com/kepuna/HobbyStudy/wiki/%E4%B9%90%E7%90%86%E7%AC%94%E8%AE%B0-%E7%AE%80%E8%B0%B1%E7%9A%84%E8%B0%83%E5%8F%B7%E3%80%81%E6%8B%8D%E5%8F%B7%E3%80%81%E6%AD%A3%E6%96%87
 * 五线谱的谱号、拍号、调号 https://github.com/kepuna/HobbyStudy/wiki/%E4%B9%90%E7%90%86%E7%AC%94%E8%AE%B0-%E4%BA%94%E7%BA%BF%E8%B0%B1%E7%9A%84%E8%B0%B1%E5%8F%B7%E3%80%81%E6%8B%8D%E5%8F%B7%E3%80%81%E8%B0%83%E5%8F%B7
 * 音程篇-大、小、纯、增、减 https://github.com/kepuna/HobbyStudy/wiki/%E4%B9%90%E7%90%86%E7%AC%94%E8%AE%B0%5B%E9%9F%B3%E7%A8%8B%E7%AF%87%5D%E5%A4%A7%E3%80%81%E5%B0%8F%E3%80%81%E7%BA%AF%E3%80%81%E5%A2%9E%E3%80%81%E5%87%8F
+* 和弦篇 https://github.com/kepuna/HobbyStudy/wiki/%E4%B9%90%E7%90%86%E7%AC%94%E8%AE%B0-%E5%92%8C%E5%BC%A6
 
 * 歌词课1 https://github.com/kepuna/HobbyStudy/wiki/%E6%96%B9%E6%96%87%E5%B1%B1%E6%AD%8C%E8%AF%8D%E8%AF%BE%E5%AD%A6%E4%B9%A01
 * 歌词课2 https://github.com/kepuna/HobbyStudy/wiki/%E6%96%B9%E6%96%87%E5%B1%B1%E6%AD%8C%E8%AF%8D%E8%AF%BE%E5%AD%A6%E4%B9%A02
