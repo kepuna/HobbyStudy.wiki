@@ -58,6 +58,7 @@
 
 ## ✅ 英语学习整理
 
+* 美丽中国 https://github.com/kepuna/HobbyStudy/wiki/%E7%BE%8E%E4%B8%BD%E4%B8%AD%E5%9B%BD
 * 单词游戏网站 https://qwerty-learner.vercel.app/gallery
 * 音标总结 https://github.com/kepuna/EnglishStudy/wiki/Pronunciation
 * 记录有多个发音的字母 https://github.com/kepuna/EnglishStudy/wiki/%E8%AE%B0%E5%BD%95%E6%9C%89%E5%A4%9A%E4%B8%AA%E5%8F%91%E9%9F%B3%E7%9A%84%E5%AD%97%E6%AF%8D
